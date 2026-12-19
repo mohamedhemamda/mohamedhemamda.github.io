@@ -1,0 +1,205 @@
+/* Thème « Baie de brassage » — chargé en dernier sur chaque page.
+   Tôle grise, encre quasi noire, jaune des câbles fibre OS2, vert-de-gris pour le texte actif.
+   Les couleurs de câblage (VLAN) ne servent que dans les maquettes. */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Chivo+Mono:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{
+  color-scheme:light;
+  --paper:#e4e7e1; --panel-face:#f6f7f3; --ink:#11181a; --ink-2:#47524f; --rule:rgba(17,24,26,.18);
+  --accent:#0a6b5f; --accent-deep:#075248; --accent-soft:rgba(10,107,95,.10);
+  --signal:#f2c200; --signal-deep:#c99f00; --steel:#2a3335; --grid:rgba(17,24,26,.05);
+  --led-ok:#2fd673; --led-warn:#ffb020;
+  --cable-admin:#7a4fc0; --cable-srv:#2b6cb0; --cable-usr:#d9822b; --cable-dmz:#c2273d; --cable-lab:#4c8f2f;
+  --f-head:'Archivo','Arial Narrow',system-ui,sans-serif; --f-body:'Hanken Grotesk',system-ui,sans-serif; --f-mono:'Chivo Mono',ui-monospace,monospace;
+
+  /* index */
+  --bg:var(--paper); --card:var(--panel-face); --text:var(--ink); --dim:var(--ink-2); --border:var(--rule);
+  --purple:var(--accent); --pink:var(--accent); --orange:var(--accent); --green:#0b7a45;
+  /* pages projets / architecture */
+  --surface:var(--panel-face); --surface-2:#eceee8; --bg-soft:#dcdfd8; --line:var(--rule); --line-bright:rgba(17,24,26,.34);
+  --sub:var(--ink-2); --blue:var(--accent); --violet:var(--accent); --amber:#8a5a00;
+  /* glpi + missions */
+  --panel:var(--panel-face); --txt:var(--ink); --secondary:var(--ink-2); --muted:var(--ink-2);
+}
+html{color-scheme:light}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body)}
+h1,h2,h3,.wordmark{font-family:var(--f-head)}
+a{color:var(--accent)} a:hover{color:var(--ink)}
+::selection{background:var(--signal);color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+/* ——— Rails de baie 19″ (fixes, de chaque côté de la page) ——— */
+body::before,body::after{content:'';position:fixed;top:0;bottom:0;width:30px;z-index:0;pointer-events:none;
+  background:
+    linear-gradient(#3a4346 0 15px,transparent 15px) 50% 0/12px 38px repeat-y,
+    linear-gradient(90deg,#c3c8bf,#d6dad2 60%,#b8beb5);
+  border:0 solid #8d958d}
+body::before{left:0;border-right-width:2px}
+body::after{right:0;border-left-width:2px}
+@media(max-width:1000px){body::before,body::after{width:12px;background:linear-gradient(90deg,#c3c8bf,#d6dad2)}}
+body>*{position:relative;z-index:1}
+
+/* ——— Navigation (index) : bandeau noir de baie ——— */
+nav,.site-nav{background:var(--ink);border-bottom:4px solid var(--signal);backdrop-filter:none;color:#dfe5e0}
+.badge-sq{background:var(--signal);color:var(--ink);border-radius:3px;font-family:var(--f-head);font-weight:800}
+.wordmark{color:#fff}
+.wordmark span{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--signal)}
+.site-nav .links a,.site-nav .nav-details>summary{color:#c7d0ca}
+.site-nav .nav-details>summary::after{color:#c7d0ca}
+.site-nav .links a:hover,.site-nav .links a:focus-visible,.site-nav .nav-details>summary:hover,.site-nav .nav-details>summary:focus-visible{color:#fff}
+.site-nav .links a.active,.site-nav .nav-details.is-active>summary{color:var(--signal)}
+.site-nav .nav-submenu{background:var(--steel);border:1px solid #4a5559;border-radius:4px;box-shadow:0 18px 38px rgba(0,0,0,.4)}
+.site-nav .nav-submenu a:hover,.site-nav .nav-submenu a.active{background:rgba(242,194,0,.16);color:#fff}
+.site-nav .langtoggle{border:1px solid #56626a;border-radius:3px;overflow:hidden}
+.site-nav .langtoggle button{color:#c7d0ca;font-family:var(--f-mono)}
+.site-nav .langtoggle button.active{background:var(--signal);color:var(--ink)}
+.site-nav .langtoggle button:focus-visible{outline-color:#fff}
+.site-nav .navright .btn.grad{background:var(--signal);color:var(--ink);border-radius:3px}
+.site-nav .navright .btn.grad:hover{background:#fff}
+.site-nav .menu-toggle{border-color:#56626a;color:#fff;background:var(--steel)}
+.site-nav .menu-toggle[aria-expanded="true"]{border-color:var(--signal)}
+.site-nav :focus-visible{outline-color:var(--signal)}
+@media(max-width:1140px){
+  .site-nav .nav-collapse{background:var(--ink);border-color:#4a5559;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+  .site-nav .links a:hover,.site-nav .nav-details>summary:hover{background:rgba(242,194,0,.14)}
+  .site-nav .nav-submenu{background:var(--steel);box-shadow:none}
+}
+
+/* ——— Boutons ——— */
+.btn{border-radius:3px;font-family:var(--f-head);font-weight:700}
+.btn.grad,.cform button{background:var(--ink);color:var(--signal);border-radius:3px}
+.btn.grad:hover,.cform button:hover{background:var(--signal);color:var(--ink)}
+.btn.ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn.ghost:hover{background:var(--ink);color:var(--signal);border-color:var(--ink)}
+
+/* ——— Étiquettes façon titreuse ——— */
+.kicker,.section-kicker,.projectcard .cat,.veilletopic{
+  font-family:var(--f-mono);font-weight:600;color:var(--ink);background:var(--signal);border:0;border-radius:2px;
+  padding:5px 16px 5px 10px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,0 100%);letter-spacing:.02em}
+
+/* ——— Accueil ——— */
+.hero{padding-top:54px}
+.greet b{color:var(--accent)}
+.hero h1{font-weight:900;font-stretch:112%;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.avail{color:var(--accent-deep)}
+.avatar{border-radius:4px;background:var(--ink);color:var(--signal);font-family:var(--f-head);box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink),10px 10px 0 5px var(--signal)}
+.schoolbadge{background:var(--panel-face);border:2px solid var(--ink);border-radius:3px}
+.schoolbadge b{color:var(--accent-deep)}
+.statuspill{color:var(--ink);background:var(--panel-face);border:2px solid var(--ink);border-radius:3px;font-family:var(--f-mono)}
+.statuspill::before{background:var(--led-ok);box-shadow:0 0 0 2px var(--ink)}
+.about{border-top:0;position:relative}
+.about::before{content:'';display:block;height:6px;margin:0 0 34px;background:repeating-linear-gradient(90deg,var(--ink) 0 18px,transparent 18px 26px);opacity:.9}
+.about h2{font-weight:800;font-stretch:108%;text-wrap:balance}
+.about h2 .hl,.statcard .num{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--accent)}
+
+/* faces avant : fines vis dans les coins */
+.statcard,.skillcat,.ccard,.cform,.certcard,.veilleitem,.langpill,.document-item,.card,.notice,.panel,.box{
+  background-color:var(--panel-face);border:1px solid rgba(17,24,26,.34);border-top:3px solid var(--ink);border-radius:3px;
+  background-image:radial-gradient(circle at 9px 9px,#6a746f 0 2px,transparent 2.5px),radial-gradient(circle at calc(100% - 9px) 9px,#6a746f 0 2px,transparent 2.5px)}
+.notice{border-left:4px solid var(--signal)}
+.skillcat h3,.tlitem .date,.langpill span,.certcard a.viewlink,.certcard__action{color:var(--accent)}
+.tlitem::before{background:var(--signal);box-shadow:0 0 0 3px var(--ink);border-radius:1px}
+.ccard .icon,.certcard .icon{background:var(--ink);color:var(--signal);border-radius:3px}
+.skillcat .tag,.tlitem .tag,.tag{background:var(--surface-2);color:var(--ink-2);border:1px solid var(--rule);border-radius:2px;font-family:var(--f-mono)}
+.cform input,.cform textarea{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:2px}
+.cform input:focus,.cform textarea:focus{outline:3px solid var(--signal);outline-offset:0}
+
+/* ——— Projets : chaque projet est une unité de rack ——— */
+.projectgrid{gap:0;max-width:980px;background:var(--ink);padding:0 34px;border:4px solid var(--ink);border-radius:6px;
+  box-shadow:0 0 0 3px #aab0a7,0 24px 40px -26px rgba(17,24,26,.6);position:relative}
+.projectgrid::before,.projectgrid::after{content:'';position:absolute;top:0;bottom:0;width:34px;
+  background:linear-gradient(#e4e7e1 0 14px,transparent 14px) 50% 0/12px 40px repeat-y,linear-gradient(#3a4346,#2a3335)}
+.projectgrid::before{left:0}.projectgrid::after{right:0}
+.projectcard{position:relative;background-color:#eceee8;border:0;border-radius:0;border-bottom:3px solid #0a0f10;margin:0;
+  padding:24px 26px 24px 86px;
+  background-image:linear-gradient(180deg,#fbfcf8 0,#f0f2ec 8%,#e6e9e2 100%)}
+.projectcard::before{content:'';position:absolute;left:0;top:0;bottom:0;width:62px;
+  background:
+    radial-gradient(circle at 50% 50%,var(--led-ok) 0 4px,#0a0f10 4.5px 6.5px,transparent 7px) 0 calc(50% - 20px)/100% 14px no-repeat,
+    radial-gradient(circle at 50% 50%,var(--led-warn) 0 4px,#0a0f10 4.5px 6.5px,transparent 7px) 0 50%/100% 14px no-repeat,
+    radial-gradient(circle at 50% 50%,#56626a 0 4px,#0a0f10 4.5px 6.5px,transparent 7px) 0 calc(50% + 20px)/100% 14px no-repeat,
+    radial-gradient(circle at 50% 20px,#0a0f10 0 5px,#8a948f 5.5px 7.5px,transparent 8px),
+    radial-gradient(circle at 50% calc(100% - 20px),#0a0f10 0 5px,#8a948f 5.5px 7.5px,transparent 8px),
+    linear-gradient(90deg,#4a5559,#2a3335 70%,#1d2527)}
+.projectcard::after{content:'';position:absolute;right:26px;top:24px;width:96px;height:14px;opacity:.9;
+  background:repeating-linear-gradient(90deg,#11181a 0 9px,transparent 9px 12px);border-bottom:3px solid var(--signal)}
+.projectcard h3{font-weight:800;font-stretch:106%;font-size:1.3rem;line-height:1.2;margin:10px 110px 10px 0;color:var(--ink)}
+.projectcard p{max-width:68ch;color:var(--ink-2)}
+.projectcard .cat{margin-bottom:0}
+.projectcard .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 22px}
+.projectcard .steps li{color:var(--ink);font-size:.86rem}
+.projectcard .steps li::before{content:'';top:.55em;width:7px;height:7px;background:var(--signal);outline:2px solid var(--ink);border-radius:1px}
+.projectcard .tags .tag{background:var(--panel-face)}
+.projectcard a.viewlink{color:var(--accent)}
+.projectcard a.project-open,.project-open{display:inline-flex;align-items:center;gap:9px;border:2px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--signal);
+  font-family:var(--f-head);font-weight:700;letter-spacing:.01em;box-shadow:4px 4px 0 var(--signal)}
+.projectcard a.project-open:hover,.projectcard a.project-open:focus-visible,.project-open:hover{background:var(--signal);border-color:var(--ink);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.projectcard a.project-open span{color:inherit}
+@media(max-width:700px){
+  .projectgrid{padding:0 16px}.projectgrid::before,.projectgrid::after{width:16px;background:linear-gradient(#3a4346,#2a3335)}
+  .projectcard{padding:20px 16px 20px 50px}.projectcard::before{width:38px}.projectcard::after{display:none}.projectcard h3{margin-right:0}
+}
+
+/* code et terminal */
+.codecard,.terminal{background:var(--ink);border:2px solid var(--ink);color:#e8eef0;border-radius:3px}
+.codecard .bar,.terminal .prompt-row{border-color:rgba(255,255,255,.16)}
+.codecard .fname{color:#b2bdb8}
+.codecard pre,.terminal .body{color:#cdeee2}
+.codecard .k,.terminal .prompt-row .ps{color:var(--signal)}
+.terminal input{color:#fff}
+.aboutgrid strong{color:var(--ink)}
+
+/* ——— Bande de ports (accueil) ——— */
+.patch{grid-column:1/-1;display:flex;align-items:center;gap:14px;background:var(--ink);border-radius:4px;padding:12px 16px;border:3px solid #0a0f10;box-shadow:0 0 0 2px #aab0a7;overflow:hidden}
+.patch b{font:600 .72rem var(--f-mono);color:var(--signal);white-space:nowrap}
+.patch .ports{display:flex;gap:6px;flex:1;justify-content:space-between}
+.patch .ports i{position:relative;width:100%;max-width:34px;height:26px;border-radius:2px;background:#0a0f10;border:2px solid #56626a;border-top-color:#3a4346}
+.patch .ports i::before{content:'';position:absolute;left:5px;right:5px;bottom:3px;height:10px;background:repeating-linear-gradient(90deg,#c99f00 0 2px,transparent 2px 4px);opacity:.8}
+.patch .ports i::after{content:'';position:absolute;top:3px;left:4px;width:5px;height:5px;border-radius:50%;background:#3a4346}
+.patch .ports i.on::after{background:var(--led-ok);box-shadow:0 0 6px var(--led-ok)}
+.patch .ports i.act::after{background:var(--led-warn);box-shadow:0 0 6px var(--led-warn)}
+@media(prefers-reduced-motion:no-preference){.patch .ports i.act::after{animation:blink 1.6s steps(2,jump-none) infinite}}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:700px){.patch b{display:none}.patch .ports i:nth-child(n+13){display:none}}
+
+/* ——— Veille ——— */
+.veillefilter{background:var(--panel-face);color:var(--ink-2);border:2px solid var(--ink);border-radius:3px;font-family:var(--f-mono)}
+.veillefilter:hover,.veillefilter[aria-pressed="true"]{background:var(--ink);color:var(--signal)}
+.veillemore{color:var(--ink)}
+.veillemore:hover{border-color:var(--ink);background:var(--signal)}
+.veillesources a:hover{color:var(--accent)}
+.certcard__preview:hover h3,.certcard__preview:focus-visible h3,.veilleitem a:hover{color:var(--accent)}
+
+/* ——— Fenêtre de document ——— */
+.doc-modal{background:var(--panel-face);color:var(--ink);border:3px solid var(--ink);border-radius:4px}
+.doc-modal::backdrop{background:rgba(17,24,26,.7)}
+.doc-modal__head{border-bottom:3px solid var(--signal);background:var(--ink)}
+.doc-modal__eyebrow{color:var(--signal)}
+.doc-modal__heading h2{color:#fff}
+.doc-modal__close,.doc-modal__action{background:var(--panel-face);color:var(--ink);border:2px solid var(--ink);border-radius:3px}
+.doc-modal__close:hover,.doc-modal__close:focus-visible,.doc-modal__action:hover{background:var(--signal);color:var(--ink)}
+.doc-modal__action--solid{background:var(--signal);color:var(--ink);border:2px solid var(--ink)}
+.doc-modal__viewer{background:var(--surface-2)}
+.doc-modal__hint,.document-item p{color:var(--ink-2)}
+.document-item h3{color:var(--ink)}
+.document-item__type,.document-item__links a,.doc-modal-launch{color:var(--accent)}
+
+/* ——— Pages projets, missions, architecture : bandeau de baie ——— */
+body>header{background:var(--ink);border-bottom:4px solid var(--signal);color:#dfe5e0}
+body>header .back,body>header a{color:#dfe5e0}
+body>header .back:hover,body>header a:hover{color:var(--signal)}
+body>header .eyebrow{color:var(--signal)}
+body>header .sys-badge{background:var(--signal);color:var(--ink);border-color:var(--ink);border-radius:3px}
+.back{color:var(--ink-2)}
+.back:hover{color:var(--accent)}
+strong{color:var(--ink)}
+code{background:var(--accent-soft);color:var(--accent-deep);border-radius:2px}
+th{color:var(--ink)} td{color:var(--ink-2)}
+.eyebrow{color:var(--accent)}
+footer{border-top-color:var(--rule)}
+.hero .pill,.pill{background:var(--signal);color:var(--ink);border:0;border-radius:2px;font-family:var(--f-mono)}
+.grad{background:none;color:var(--ink);-webkit-text-fill-color:currentcolor}
+.kpi{border-top:3px solid var(--ink)}
+
+@media print{body{background:#fff}body::before,body::after{display:none}}
+span.pending{color:#7a5200}

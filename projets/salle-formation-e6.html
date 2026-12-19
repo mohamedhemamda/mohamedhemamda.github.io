@@ -5,10 +5,10 @@
 <title>Salle de formation E6 — Projet Debian 13 | Mohamed Hemamda</title>
 <meta name="description" content="Documentation du projet Salle de formation E6 : infrastructure virtualisée Debian 13, migration VMware vers Proxmox, DHCP, DNS, LDAP, Samba, intranet GLPI et supervision Bash.">
 <style>
-:root{color-scheme:dark;--bg:#090b12;--surface:#10141f;--line:#293243;--text:#f1f5fa;--sub:#adb8c9;--blue:#38bdf8;--violet:#a855f7;}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 'IBM Plex Sans',system-ui,-apple-system,Arial,sans-serif}
+:root{color-scheme:dark;--bg:#08100f;--surface:#0f1c1a;--line:#263d3a;--text:#d5efeb;--sub:#9cbcb8;--blue:#26f2d7;--violet:#a855f7;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 'Hanken Grotesk',system-ui,-apple-system,Arial,sans-serif}
 header,main,footer{max-width:1040px;margin:auto;padding:30px 25px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
-a{color:#125b7d}a:hover{color:#0f1b2d}.back{color:var(--sub);text-decoration:none}.pill{display:inline-block;background:#e8ecf5;border:1px solid #c8d3de;border-radius:30px;padding:3px 11px;color:#0d3d58;font-size:12px}
+a{color:#137164}a:hover{color:#0e2925}.back{color:var(--sub);text-decoration:none}.pill{display:inline-block;background:#cee9e5;border:1px solid #b4d1cd;border-radius:30px;padding:3px 11px;color:#0e4f46;font-size:12px}
 h1{font-size:clamp(27px,5vw,44px);line-height:1.2;letter-spacing:-.025em;margin:18px 0 14px}h2{font-size:23px;margin:0 0 16px}h3{font-size:17px;margin:15px 0 6px}
 .lead{color:var(--sub);font-size:17px;max-width:760px}.hero{padding:25px 0 34px;border-bottom:1px solid var(--line)}
 section{padding:25px 0;border-bottom:1px solid var(--line)}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -17,19 +17,19 @@ section{padding:25px 0;border-bottom:1px solid var(--line)}.cols{display:grid;gr
 .label{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);font-weight:700}
 table{width:100%;border-collapse:collapse;background:var(--surface);overflow:hidden;border-radius:12px;font-size:14px}
 th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--blue)}td{color:var(--sub)}
-pre{overflow-x:auto;padding:17px;border-radius:10px;background:#f7f8fc;color:#092a3e;font-size:13px;line-height:1.65}
+pre{overflow-x:auto;padding:17px;border-radius:10px;background:#dbf1ee;color:#093832;font-size:13px;line-height:1.65}
 .alert{border-left:3px solid #fbbf24;padding:15px 20px;background:rgba(251,191,36,.06);color:#4a380b}
-.good{border-left:3px solid #38bdf8;padding:15px 20px;background:rgba(56,189,248,.05)}
+.good{border-left:3px solid #26f2d7;padding:15px 20px;background:rgba(38,242,215,0.05)}
 .foot{font-size:13px;color:var(--sub)}
-.topo-box{margin:20px 0;background:#f7f8fc;border:1px solid var(--line);border-radius:16px;padding:18px;overflow-x:auto}
+.topo-box{margin:20px 0;background:#dbf1ee;border:1px solid var(--line);border-radius:16px;padding:18px;overflow-x:auto}
 .topo-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .topo-legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;font-size:12.5px}
 .topo-legend div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--sub)}
 @media(max-width:700px){.cols,.topo-legend{grid-template-columns:1fr}th,td{padding:8px;font-size:12px}header{padding:15px}}
-@media print{:root{color-scheme:light;--bg:white;--surface:#f6f7fa;--line:#cbd5e1;--text:#111827;--sub:#374151;--blue:#075985;--violet:#6d28d9}header,button,dialog{display:none!important}.card,tr{break-inside:avoid}.alert{color:#854d0e}.pill{color:#075985;background:#edf4fa}a{color:#075985}pre{background:#f1f5f9;color:#111827}}
+@media print{:root{color-scheme:light;--bg:white;--surface:#ddebea;--line:#b6d4d0;--text:#102321;--sub:#374151;--blue:#097769;--violet:#28c5b0}header,button,dialog{display:none!important}.card,tr{break-inside:avoid}.alert{color:#854d0e}.pill{color:#097769;background:#cff1ec}a{color:#097769}pre{background:#d6edea;color:#102321}}
 </style>
 <link rel="stylesheet" href="../assets/document-popup.css"><script defer src="../assets/document-popup.js"></script>
-<link rel="stylesheet" href="../assets/theme-clair.css">
+<link rel="stylesheet" href="../assets/theme-baie.css">
 </head>
 <body>
 <header><a class="back" href="../#projects">← Revenir aux projets du portfolio</a><span>MOHAMED HEMAMDA · BTS SIO SISR</span></header>
@@ -92,10 +92,10 @@ pre{overflow-x:auto;padding:17px;border-radius:10px;background:#f7f8fc;color:#09
     <span class="label">Maquette d'architecture · Topologie Proxmox VE & pfSense (SALLETP)</span>
     <span style="font-size:12px;color:var(--sub)">Réseau isolé : 192.168.198.0/24 · Domaine : madrid.local</span>
   </div>
-  <svg viewBox="0 0 920 390" width="100%" style="min-width:680px;display:block;font-family:'IBM Plex Sans',system-ui,sans-serif" role="img" aria-label="Schéma d'architecture réseau Proxmox pfSense SRV-INFRA et CLIENT-01">
+  <svg viewBox="0 0 920 390" width="100%" style="min-width:680px;display:block;font-family:'Hanken Grotesk',system-ui,sans-serif" role="img" aria-label="Schéma d'architecture réseau Proxmox pfSense SRV-INFRA et CLIENT-01">
     <defs>
       <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#26f2d7"/>
       </marker>
       <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
@@ -104,51 +104,51 @@ pre{overflow-x:auto;padding:17px;border-radius:10px;background:#f7f8fc;color:#09
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
       </marker>
     </defs>
-    <rect x="215" y="16" width="685" height="356" rx="16" fill="#f3f5fa" stroke="#dadfe8" stroke-width="1.5" stroke-dasharray="6 4"/>
-    <text x="235" y="42" fill="#384960" font-size="12" font-weight="700" letter-spacing="1">HÔTE VIRTUALISATION · PROXMOX VE + PBS (SAUVEGARDES VM)</text>
-    <rect x="20" y="95" width="150" height="82" rx="12" fill="#f1f3f8" stroke="#c8d3de" stroke-width="1.5"/>
-    <text x="95" y="128" text-anchor="middle" fill="#132235" font-size="14" font-weight="700">Internet / WAN</text>
-    <text x="95" y="148" text-anchor="middle" fill="#384960" font-size="11">Mises à jour APT</text>
-    <text x="95" y="163" text-anchor="middle" fill="#384960" font-size="11">Forwarder DNS / HTTPS</text>
-    <rect x="20" y="245" width="150" height="86" rx="12" fill="#f1f3f8" stroke="#dfc9c9" stroke-width="1.5"/>
+    <rect x="215" y="16" width="685" height="356" rx="16" fill="#d8eeeb" stroke="#c4dad7" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="235" y="42" fill="#345753" font-size="12" font-weight="700" letter-spacing="1">HÔTE VIRTUALISATION · PROXMOX VE + PBS (SAUVEGARDES VM)</text>
+    <rect x="20" y="95" width="150" height="82" rx="12" fill="#d7eae8" stroke="#b4d1cd" stroke-width="1.5"/>
+    <text x="95" y="128" text-anchor="middle" fill="#12302c" font-size="14" font-weight="700">Internet / WAN</text>
+    <text x="95" y="148" text-anchor="middle" fill="#345753" font-size="11">Mises à jour APT</text>
+    <text x="95" y="163" text-anchor="middle" fill="#345753" font-size="11">Forwarder DNS / HTTPS</text>
+    <rect x="20" y="245" width="150" height="86" rx="12" fill="#d7eae8" stroke="#dfc9c9" stroke-width="1.5"/>
     <text x="95" y="275" text-anchor="middle" fill="#510c0c" font-size="13" font-weight="700">VLANs Projet 1</text>
-    <text x="95" y="294" text-anchor="middle" fill="#384960" font-size="11">Mise en conformité E6</text>
+    <text x="95" y="294" text-anchor="middle" fill="#345753" font-size="11">Mise en conformité E6</text>
     <text x="95" y="311" text-anchor="middle" fill="#821313" font-size="11" font-weight="600">Flux bloqués (2 sens)</text>
-    <rect x="240" y="135" width="185" height="145" rx="14" fill="#edeff6" stroke="#5580f7" stroke-width="2"/>
-    <text x="332" y="162" text-anchor="middle" fill="#091942" font-size="11" font-weight="700">PARE-FEU & ROUTAGE</text>
-    <text x="332" y="183" text-anchor="middle" fill="#0f1b2d" font-size="16" font-weight="700">pfSense</text>
-    <text x="332" y="205" text-anchor="middle" fill="#1e2834" font-size="12">Interface SALLETP</text>
-    <rect x="262" y="216" width="140" height="24" rx="6" fill="#f5f7fb" stroke="#d0d8e3"/>
-    <text x="332" y="232" text-anchor="middle" fill="#1983b3" font-size="12" font-weight="600">GW : 192.168.198.2</text>
-    <text x="332" y="262" text-anchor="middle" fill="#384960" font-size="11">Filtrage DNS / HTTP / HTTPS</text>
-    <rect x="470" y="120" width="90" height="175" rx="12" fill="#ecf0f8" stroke="#38bdf8" stroke-width="1.5"/>
-    <text x="515" y="188" text-anchor="middle" fill="#115474" font-size="13" font-weight="700">vmbr2</text>
-    <text x="515" y="206" text-anchor="middle" fill="#384960" font-size="11">Switch virtuel</text>
-    <text x="515" y="222" text-anchor="middle" fill="#384960" font-size="11">192.168.198</text>
-    <text x="515" y="236" text-anchor="middle" fill="#384960" font-size="11">.0/24</text>
-    <rect x="615" y="65" width="260" height="135" rx="14" fill="#f1f3f8" stroke="#38bdf8" stroke-width="2"/>
-    <text x="633" y="88" fill="#1983b3" font-size="11" font-weight="700">VM 200 · DEBIAN 13 (ens18)</text>
-    <text x="633" y="109" fill="#0f1b2d" font-size="16" font-weight="700">SRV-INFRA.madrid.local</text>
-    <text x="633" y="129" fill="#092c3e" font-size="12" font-weight="600">IP fixe : 192.168.198.10 /24</text>
-    <text x="633" y="149" fill="#384960" font-size="11.5">• DHCP (.100–.150) & DNS BIND9</text>
-    <text x="633" y="166" fill="#384960" font-size="11.5">• OpenLDAP & Samba (Eleves / Profs)</text>
-    <text x="633" y="183" fill="#384960" font-size="11.5">• Apache / GLPI · Cron 5m · Backup tar.gz</text>
-    <rect x="615" y="220" width="260" height="125" rx="14" fill="#f1f3f8" stroke="#34d399" stroke-width="2"/>
+    <rect x="240" y="135" width="185" height="145" rx="14" fill="#d4e9e6" stroke="#40f1da" stroke-width="2"/>
+    <text x="332" y="162" text-anchor="middle" fill="#0a3b35" font-size="11" font-weight="700">PARE-FEU & ROUTAGE</text>
+    <text x="332" y="183" text-anchor="middle" fill="#0e2925" font-size="16" font-weight="700">pfSense</text>
+    <text x="332" y="205" text-anchor="middle" fill="#1c2f2d" font-size="12">Interface SALLETP</text>
+    <rect x="262" y="216" width="140" height="24" rx="6" fill="#d9efec" stroke="#bbd5d2"/>
+    <text x="332" y="232" text-anchor="middle" fill="#1ba18f" font-size="12" font-weight="600">GW : 192.168.198.2</text>
+    <text x="332" y="262" text-anchor="middle" fill="#345753" font-size="11">Filtrage DNS / HTTP / HTTPS</text>
+    <rect x="470" y="120" width="90" height="175" rx="12" fill="#d0ede9" stroke="#26f2d7" stroke-width="1.5"/>
+    <text x="515" y="188" text-anchor="middle" fill="#12685d" font-size="13" font-weight="700">vmbr2</text>
+    <text x="515" y="206" text-anchor="middle" fill="#345753" font-size="11">Switch virtuel</text>
+    <text x="515" y="222" text-anchor="middle" fill="#345753" font-size="11">192.168.198</text>
+    <text x="515" y="236" text-anchor="middle" fill="#345753" font-size="11">.0/24</text>
+    <rect x="615" y="65" width="260" height="135" rx="14" fill="#d7eae8" stroke="#26f2d7" stroke-width="2"/>
+    <text x="633" y="88" fill="#1ba18f" font-size="11" font-weight="700">VM 200 · DEBIAN 13 (ens18)</text>
+    <text x="633" y="109" fill="#0e2925" font-size="16" font-weight="700">SRV-INFRA.madrid.local</text>
+    <text x="633" y="129" fill="#093832" font-size="12" font-weight="600">IP fixe : 192.168.198.10 /24</text>
+    <text x="633" y="149" fill="#345753" font-size="11.5">• DHCP (.100–.150) & DNS BIND9</text>
+    <text x="633" y="166" fill="#345753" font-size="11.5">• OpenLDAP & Samba (Eleves / Profs)</text>
+    <text x="633" y="183" fill="#345753" font-size="11.5">• Apache / GLPI · Cron 5m · Backup tar.gz</text>
+    <rect x="615" y="220" width="260" height="125" rx="14" fill="#d7eae8" stroke="#34d399" stroke-width="2"/>
     <text x="633" y="243" fill="#24a878" font-size="11" font-weight="700">VM 201 · DEBIAN 13 (ens18)</text>
-    <text x="633" y="264" fill="#0f1b2d" font-size="16" font-weight="700">CLIENT-01</text>
+    <text x="633" y="264" fill="#0e2925" font-size="16" font-weight="700">CLIENT-01</text>
     <text x="633" y="284" fill="#0c5735" font-size="12" font-weight="600">Bail DHCP : 192.168.198.103 /24</text>
-    <text x="633" y="304" fill="#384960" font-size="11.5">• Tests résolution DNS & accès Intranet/GLPI</text>
-    <text x="633" y="321" fill="#384960" font-size="11.5">• Validation montage Samba & droits groupes</text>
-    <line x1="170" y1="145" x2="236" y2="175" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
-    <text x="196" y="142" text-anchor="middle" fill="#115474" font-size="10">NAT</text>
+    <text x="633" y="304" fill="#345753" font-size="11.5">• Tests résolution DNS & accès Intranet/GLPI</text>
+    <text x="633" y="321" fill="#345753" font-size="11.5">• Validation montage Samba & droits groupes</text>
+    <line x1="170" y1="145" x2="236" y2="175" stroke="#26f2d7" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
+    <text x="196" y="142" text-anchor="middle" fill="#12685d" font-size="10">NAT</text>
     <line x1="170" y1="285" x2="236" y2="245" stroke="#f87171" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowRed)" marker-start="url(#arrowRed)"/>
     <text x="196" y="283" text-anchor="middle" fill="#510c0c" font-size="10" font-weight="700">DROP</text>
-    <line x1="425" y1="207" x2="466" y2="207" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
-    <line x1="560" y1="165" x2="611" y2="138" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
+    <line x1="425" y1="207" x2="466" y2="207" stroke="#26f2d7" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
+    <line x1="560" y1="165" x2="611" y2="138" stroke="#26f2d7" stroke-width="2" marker-end="url(#arrowBlue)" marker-start="url(#arrowBlue)"/>
     <line x1="560" y1="250" x2="611" y2="278" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
   </svg>
   <div class="topo-legend">
-    <div><strong style="color:#115474">Flux bleu :</strong> Sortie WAN (DNS 53, HTTP/HTTPS 80/443) et administration infrastructure.</div>
+    <div><strong style="color:#12685d">Flux bleu :</strong> Sortie WAN (DNS 53, HTTP/HTTPS 80/443) et administration infrastructure.</div>
     <div><strong style="color:#0f7b4b">Flux vert :</strong> Attribution DHCP, résolution DNS locale, authentification LDAP, partages SMB et GLPI.</div>
     <div><strong style="color:#510c0c">Flux rouge (DROP) :</strong> Isolation pfSense interdisant tout trafic entre SALLETP et le <a href="mise-en-conformite-e6.html">projet 1</a>.</div>
   </div>
