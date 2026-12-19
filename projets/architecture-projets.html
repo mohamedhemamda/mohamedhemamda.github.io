@@ -26,22 +26,22 @@ body{
   margin:0;
   background:
     radial-gradient(900px 420px at 12% -5%,rgba(56,189,248,.11),transparent 60%),
-    radial-gradient(760px 380px at 88% 4%,rgba(168,85,247,.11),transparent 60%),
+    radial-gradient(760px 380px at 88% 4%,rgba(85,128,247,0.11),transparent 60%),
     var(--bg);
   color:var(--text);
-  font:15px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font:15px/1.65 'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
 }
 header,main,footer{max-width:1160px;margin:auto;padding:26px 24px}
 header{
   display:flex;justify-content:space-between;align-items:center;gap:16px;
   border-bottom:1px solid var(--line);
 }
-a{color:#7dd3fc}a:hover{color:#fff}
+a{color:#115474}a:hover{color:#0f1b2d}
 .back{color:var(--sub);text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:500}
 .sys-badge{
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-  font-size:12px;letter-spacing:.08em;color:#cbd5e1;
-  background:rgba(16,20,31,.9);border:1px solid var(--line);
+  font-size:12px;letter-spacing:.08em;color:#0f1b2d;
+  background:#fff;border:1px solid var(--line);
   padding:5px 11px;border-radius:999px;
 }
 .sys-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);margin-right:7px}
@@ -50,10 +50,10 @@ a{color:#7dd3fc}a:hover{color:#fff}
 .pill{
   display:inline-flex;align-items:center;gap:8px;
   background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.35);
-  border-radius:999px;padding:4px 12px;color:#bae6fd;font-size:12px;font-weight:600;
+  border-radius:999px;padding:4px 12px;color:#092c3e;font-size:12px;font-weight:600;
 }
 h1{font-size:clamp(28px,4.5vw,44px);line-height:1.15;letter-spacing:-.03em;margin:14px 0 12px}
-.grad{background:linear-gradient(95deg,#f8fafc 15%,#7dd3fc 60%,#c084fc 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad{background:none;color:var(--accent);-webkit-text-fill-color:currentcolor}
 .lead{color:var(--sub);font-size:16px;max-width:720px;margin:0}
 
 .kpi-box{
@@ -63,7 +63,7 @@ h1{font-size:clamp(28px,4.5vw,44px);line-height:1.15;letter-spacing:-.03em;margi
   background:linear-gradient(180deg,var(--surface-2),var(--surface));
   border:1px solid var(--line);border-radius:14px;padding:14px 16px;
 }
-.kpi strong{display:block;font-size:22px;line-height:1.2;color:#fff}
+.kpi strong{display:block;font-size:22px;line-height:1.2;color:#0f1b2d}
 .kpi span{font-size:12px;color:var(--sub)}
 
 section{padding:30px 0;border-bottom:1px solid var(--line)}
@@ -74,7 +74,7 @@ h2{font-size:22px;margin:0;letter-spacing:-.015em}
 /* Topologie interactive */
 .arch-layout{display:grid;grid-template-columns:1.35fr .85fr;gap:16px;align-items:stretch}
 .diagram-wrap{
-  background:linear-gradient(180deg,#070a12,#0b101d);
+  background:linear-gradient(180deg,#f7f8fc,#f2f4fa);
   border:1px solid var(--line);border-radius:18px;padding:18px;
   position:relative;overflow:hidden;
 }
@@ -98,7 +98,7 @@ h2{font-size:22px;margin:0;letter-spacing:-.015em}
 .node-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
 .node-code{
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;
-  padding:2px 8px;border-radius:6px;background:#070b14;border:1px solid var(--line);color:#93c5fd;
+  padding:2px 8px;border-radius:6px;background:#f6f8fc;border:1px solid var(--line);color:#0e3560;
 }
 .node-dot{width:8px;height:8px;border-radius:50%}
 .arch-node h3{margin:0 0 4px;font-size:16px}
@@ -113,11 +113,11 @@ h2{font-size:22px;margin:0;letter-spacing:-.015em}
 .inspector p{margin:0 0 12px;color:var(--sub);font-size:14px}
 .spec-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .spec-list li{
-  background:#090d17;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
-  font-size:13px;color:#dbeafe;display:flex;justify-content:space-between;gap:10px;
+  background:#f5f6fb;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+  font-size:13px;color:#09203e;display:flex;justify-content:space-between;gap:10px;
 }
 .spec-list li span:first-child{color:var(--sub)}
-.spec-list li strong{color:#fff;font-weight:600;text-align:right}
+.spec-list li strong{color:#0f1b2d;font-weight:600;text-align:right}
 
 /* Filtres & Catalogue */
 .filters{display:flex;flex-wrap:wrap;gap:8px}
@@ -126,8 +126,8 @@ h2{font-size:22px;margin:0;letter-spacing:-.015em}
   border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;cursor:pointer;
   transition:all .15s ease;
 }
-.filter-btn:hover{color:#fff;border-color:var(--line-bright)}
-.filter-btn.active{color:#fff;border-color:var(--blue);background:rgba(56,189,248,.16)}
+.filter-btn:hover{color:#0f1b2d;border-color:var(--line-bright)}
+.filter-btn.active{color:#0f1b2d;border-color:var(--blue);background:rgba(56,189,248,.16)}
 
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .card{
@@ -141,32 +141,32 @@ h2{font-size:22px;margin:0;letter-spacing:-.015em}
 .label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700}
 .status{
   font-size:11px;padding:2px 8px;border-radius:999px;
-  background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.35);color:#6ee7b7;
+  background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.35);color:#0f6b43;
 }
 .card h3{margin:0 0 8px;font-size:17px}
 .card p{margin:0 0 12px;font-size:13.5px;color:var(--sub)}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;
-  padding:2px 8px;border-radius:6px;background:#080c15;border:1px solid var(--line);color:#cbd5e1;
+  padding:2px 8px;border-radius:6px;background:#f6f7fb;border:1px solid var(--line);color:#1e2834;
 }
 .btn-row{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px;border-top:1px solid rgba(38,48,68,.7)}
 .btn{
   display:inline-flex;align-items:center;gap:6px;
   padding:7px 12px;border-radius:9px;border:1px solid var(--line);
-  background:#0a0e18;color:var(--text);text-decoration:none;font-size:13px;font-weight:500;cursor:pointer;
+  background:#f4f6fb;color:var(--text);text-decoration:none;font-size:13px;font-weight:500;cursor:pointer;
 }
-.btn:hover{border-color:var(--blue);color:#fff}
-.btn--primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.45);color:#bae6fd}
+.btn:hover{border-color:var(--blue);color:#0f1b2d}
+.btn--primary{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.45);color:#092c3e}
 
 /* Matrice récapitulative */
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left}
-th{color:var(--blue);background:#0c101b;font-weight:600}
+th{color:var(--blue);background:#f3f5fa;font-weight:600}
 td{color:var(--sub)}
 tr:last-child td{border-bottom:none}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:#bae6fd;background:#070b14;padding:2px 6px;border-radius:5px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:#092c3e;background:#f6f8fc;padding:2px 6px;border-radius:5px}
 
 .foot{font-size:13px;color:var(--sub);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .hidden{display:none!important}
@@ -188,6 +188,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
 </style>
 <link rel="stylesheet" href="../assets/document-popup.css">
 <script defer src="../assets/document-popup.js"></script>
+<link rel="stylesheet" href="../assets/theme-clair.css">
+<link rel="stylesheet" href="../assets/maquette-3d.css">
+<script defer src="../assets/maquette-3d.js"></script>
 </head>
 <body>
 
@@ -211,11 +214,115 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
     </div>
   </div>
 
+  <!-- SECTION 0 : MAQUETTE 3D -->
+  <section id="m3d" aria-labelledby="m3d-title">
+    <div class="sec-head">
+      <div>
+        <h2 id="m3d-title">1. Maquette 3D de la plateforme</h2>
+        <p class="sec-sub">La plateforme du dossier E6 : un hôte Proxmox, 13 machines virtuelles, un pare-feu pfSense et quatre VLAN. Faites glisser pour tourner, cliquez sur un bloc pour le détailler.</p>
+      </div>
+    </div>
+    <div class="m3d-tabs" role="tablist" aria-label="Mode d'affichage">
+      <button type="button" role="tab" data-tab="3d" aria-selected="true">Maquette 3D</button>
+      <button type="button" role="tab" data-tab="2d" aria-selected="false">Plan 2D</button>
+    </div>
+    <div class="m3d-3d">
+      <div class="m3d">
+        <div>
+          <div class="m3d-wrap">
+            <div class="m3d-stage" tabindex="0" aria-label="Maquette 3D de l'infrastructure. Flèches du clavier pour tourner.">
+              <div class="m3d-scene"></div>
+              <div class="m3d-hint">Glisser pour tourner · cliquer sur un bloc</div>
+            </div>
+            <div class="m3d-bar">
+              <button type="button" data-view="iso">Vue isométrique</button>
+              <button type="button" data-view="top">Vue de dessus</button>
+              <button type="button" data-view="front">Vue de face</button>
+              <button type="button" data-explode aria-pressed="false">Éclater les couches</button>
+              <button type="button" data-reset>Réinitialiser</button>
+            </div>
+          </div>
+          <ul class="m3d-legend">
+            <li><i style="--c:var(--cable-admin)"></i>VLAN 10 Admin</li>
+            <li><i style="--c:var(--cable-srv)"></i>VLAN 20 Serveurs</li>
+            <li><i style="--c:var(--cable-usr)"></i>VLAN 30 Utilisateurs</li>
+            <li><i style="--c:var(--cable-dmz)"></i>VLAN 40 DMZ</li>
+            <li><i style="--c:var(--cable-lab)"></i>Salle de formation</li>
+          </ul>
+        </div>
+        <aside class="m3d-panel" aria-live="polite"></aside>
+      </div>
+    </div>
+    <div class="m3d-plan" hidden>
+      <svg viewBox="0 0 940 560" role="img" aria-label="Plan 2D de la plateforme : pfSense, deux ponts virtuels, quatre VLAN et la salle de formation">
+        <rect x="10" y="10" width="920" height="540" rx="14" fill="#f7f9fc" stroke="#9fb0c6" stroke-width="2"/>
+        <text x="28" y="40" font-size="15" font-weight="700">Hôte Proxmox · pve-sio</text>
+        <text x="28" y="58" font-size="12" fill="#4a5a70">13 machines virtuelles</text>
+        <rect x="360" y="76" width="220" height="50" rx="8" fill="#0f1b2d"/>
+        <text x="470" y="98" font-size="14" font-weight="700" text-anchor="middle" style="fill:#fff">FW-01 · pfSense</text>
+        <text x="470" y="116" font-size="11" text-anchor="middle" style="fill:#c9d3e0">VM 100 · routage, NAT, filtrage</text>
+        <line class="flow" x1="470" y1="126" x2="470" y2="170" stroke="#0f1b2d" stroke-width="2"/>
+        <rect x="40" y="170" width="640" height="14" rx="7" fill="#1b4ed8"/>
+        <text x="48" y="164" font-size="12" class="mono">vmbr1 · trunk VLAN 802.1Q</text>
+        <rect x="720" y="170" width="190" height="14" rx="7" fill="#2f7d3f"/>
+        <text x="720" y="164" font-size="12" class="mono">vmbr2 · SALLE_TP</text>
+        <path class="flow" d="M580 101 H815 V170" fill="none" stroke="#2f7d3f" stroke-width="2"/>
+
+        <g>
+          <rect x="40" y="210" width="140" height="300" rx="10" fill="#fff" stroke="#0e8a8a" stroke-width="3"/>
+          <rect x="40" y="210" width="140" height="30" rx="10" fill="#0e8a8a"/>
+          <text x="110" y="230" font-size="12" font-weight="700" text-anchor="middle" style="fill:#fff">VLAN 10 · ADMIN</text>
+          <rect x="55" y="262" width="110" height="52" rx="6" fill="#e3f4f4" stroke="#0e8a8a"/>
+          <text x="110" y="285" font-size="12" font-weight="600" text-anchor="middle">ADMIN-01</text>
+          <text x="110" y="302" font-size="10" text-anchor="middle" fill="#3b4b60">Ansible · Rsyslog TLS</text>
+          <line x1="110" y1="184" x2="110" y2="210" stroke="#0e8a8a" stroke-width="3"/>
+        </g>
+        <g>
+          <rect x="200" y="210" width="230" height="300" rx="10" fill="#fff" stroke="#1b4ed8" stroke-width="3"/>
+          <rect x="200" y="210" width="230" height="30" rx="10" fill="#1b4ed8"/>
+          <text x="315" y="230" font-size="12" font-weight="700" text-anchor="middle" style="fill:#fff">VLAN 20 · SERVEURS</text>
+          <rect x="214" y="256" width="94" height="56" rx="6" fill="#e8eefc" stroke="#1b4ed8"/><text x="261" y="280" font-size="12" font-weight="600" text-anchor="middle">SRV-AD01</text><text x="261" y="297" font-size="10" text-anchor="middle" fill="#3b4b60">AD DS · DNS · CA</text>
+          <rect x="322" y="256" width="94" height="56" rx="6" fill="#e8eefc" stroke="#1b4ed8"/><text x="369" y="280" font-size="12" font-weight="600" text-anchor="middle">GLPI-01</text><text x="369" y="297" font-size="10" text-anchor="middle" fill="#3b4b60">Parc · tickets</text>
+          <rect x="214" y="326" width="94" height="56" rx="6" fill="#e8eefc" stroke="#1b4ed8"/><text x="261" y="350" font-size="12" font-weight="600" text-anchor="middle">ZABBIX-01</text><text x="261" y="367" font-size="10" text-anchor="middle" fill="#3b4b60">Supervision</text>
+          <rect x="322" y="326" width="94" height="56" rx="6" fill="#e8eefc" stroke="#1b4ed8"/><text x="369" y="350" font-size="12" font-weight="600" text-anchor="middle">NEXTCLOUD-01</text><text x="369" y="367" font-size="10" text-anchor="middle" fill="#3b4b60">Partage</text>
+          <line x1="315" y1="184" x2="315" y2="210" stroke="#1b4ed8" stroke-width="3"/>
+        </g>
+        <g>
+          <rect x="450" y="210" width="110" height="300" rx="10" fill="#fff" stroke="#c98a00" stroke-width="3"/>
+          <rect x="450" y="210" width="110" height="30" rx="10" fill="#c98a00"/>
+          <text x="505" y="230" font-size="11" font-weight="700" text-anchor="middle" style="fill:#1a1200">VLAN 30 · UTIL.</text>
+          <rect x="462" y="262" width="86" height="52" rx="6" fill="#fbf1d9" stroke="#c98a00"/>
+          <text x="505" y="285" font-size="12" font-weight="600" text-anchor="middle">PC-ELEVE01</text>
+          <text x="505" y="302" font-size="10" text-anchor="middle" fill="#3b4b60">Win 11 · domaine</text>
+          <line x1="505" y1="184" x2="505" y2="210" stroke="#c98a00" stroke-width="3"/>
+        </g>
+        <g>
+          <rect x="580" y="210" width="110" height="300" rx="10" fill="#fff" stroke="#b42352" stroke-width="3"/>
+          <rect x="580" y="210" width="110" height="30" rx="10" fill="#b42352"/>
+          <text x="635" y="230" font-size="12" font-weight="700" text-anchor="middle" style="fill:#fff">VLAN 40 · DMZ</text>
+          <rect x="592" y="252" width="86" height="44" rx="6" fill="#f9e3ea" stroke="#b42352"/><text x="635" y="272" font-size="11" font-weight="600" text-anchor="middle">HAPROXY 1 + 2</text><text x="635" y="287" font-size="10" text-anchor="middle" fill="#3b4b60">VIP partagée</text>
+          <rect x="592" y="308" width="86" height="40" rx="6" fill="#f9e3ea" stroke="#b42352"/><text x="635" y="332" font-size="11" font-weight="600" text-anchor="middle">WEB 1 · WEB 2</text>
+          <text x="635" y="380" font-size="10" text-anchor="middle" fill="#3b4b60">Nginx</text>
+          <line x1="635" y1="184" x2="635" y2="210" stroke="#b42352" stroke-width="3"/>
+        </g>
+        <g>
+          <rect x="720" y="210" width="190" height="300" rx="10" fill="#fff" stroke="#2f7d3f" stroke-width="3"/>
+          <rect x="720" y="210" width="190" height="30" rx="10" fill="#2f7d3f"/>
+          <text x="815" y="230" font-size="12" font-weight="700" text-anchor="middle" style="fill:#fff">SALLE DE FORMATION</text>
+          <rect x="740" y="258" width="150" height="70" rx="6" fill="#e5f3e8" stroke="#2f7d3f"/><text x="815" y="282" font-size="11" font-weight="600" text-anchor="middle">SRV-INFRA-SALLE</text><text x="815" y="298" font-size="10" text-anchor="middle" fill="#3b4b60">Debian 13 · DHCP · BIND9</text><text x="815" y="313" font-size="10" text-anchor="middle" fill="#3b4b60">OpenLDAP · Samba</text>
+          <rect x="740" y="352" width="150" height="48" rx="6" fill="#e5f3e8" stroke="#2f7d3f"/><text x="815" y="380" font-size="11" font-weight="600" text-anchor="middle">CLT-01 · client Debian 13</text>
+          <line x1="815" y1="184" x2="815" y2="210" stroke="#2f7d3f" stroke-width="3"/>
+        </g>
+        <text x="40" y="535" font-size="11" fill="#4a5a70">Projet 1 : VLAN 10 à 40 · Projet 2 : salle de formation, isolée par un pont dédié.</text>
+      </svg>
+    </div>
+  </section>
+
   <!-- SECTION 1 : MAQUETTE INTERACTIVE -->
   <section>
     <div class="sec-head">
       <div>
-        <h2>1. Maquette logique interactive</h2>
+        <h2>2. Maquette logique interactive</h2>
         <p class="sec-sub">Cliquez sur un bloc d'infrastructure pour inspecter son plan d'adressage, ses rôles et ses fiches associées.</p>
       </div>
       <button type="button" class="btn" onclick="window.print()">Exporter la vue en PDF</button>
@@ -301,7 +408,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
   <section>
     <div class="sec-head">
       <div>
-        <h2>2. Réalisations techniques & maquettes associées</h2>
+        <h2>3. Réalisations techniques & maquettes associées</h2>
         <p class="sec-sub">Accès direct aux fiches HTML détaillées et aux supports PDF (ouverture intégrée).</p>
       </div>
       <div class="filters" role="group" aria-label="Filtrer par domaine">
@@ -436,7 +543,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
   <section>
     <div class="sec-head">
       <div>
-        <h2>3. Matrice synthétique des composants</h2>
+        <h2>4. Matrice synthétique des composants</h2>
         <p class="sec-sub">Vue rapide des sous-réseaux, serveurs et protocoles clés pour l'entretien technique.</p>
       </div>
     </div>
