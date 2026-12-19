@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiches de réalisation E4 – Mohamed HEMAMDA</title>
+<meta name="description" content="Trois fiches de réalisation professionnelle E4 (BTS SIO SISR, missions 2026) : sécurisation de l'infrastructure, renouvellement du parc, outils internes en Python.">
+<link rel="stylesheet" href="../assets/theme-baie.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 var(--f-body)}
+main{max-width:980px;margin:0 auto;padding:34px 5vw 70px}
+.crumb{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+h1{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.05;font-weight:900;font-stretch:112%;margin:22px 0 10px;text-wrap:balance}
+.lead{max-width:62ch;color:var(--ink-2);margin:0 0 26px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px;padding:0;list-style:none}
+.toc a{display:inline-block;padding:9px 14px;border:2px solid var(--ink);border-radius:3px;color:var(--ink);text-decoration:none;font:700 .9rem var(--f-head);background:var(--panel-face)}
+.toc a:hover{background:var(--ink);color:var(--signal)}
+.unit{position:relative;background:var(--ink);border-radius:6px;padding:0 0 0 0;margin:0 0 40px;border:4px solid var(--ink);box-shadow:0 0 0 3px #aab0a7}
+.unit>header{display:flex;gap:16px;align-items:center;padding:16px 22px;color:#fff;border-bottom:4px solid var(--signal)}
+.unit>header .n{font:800 2.4rem/1 var(--f-head);color:var(--signal)}
+.unit>header h2{margin:0;font-size:1.2rem;line-height:1.25;font-weight:800;color:#fff}
+.unit>header p{margin:2px 0 0;font-size:.86rem;color:#c7d0ca}
+.body{background:var(--panel-face);padding:24px 22px 8px}
+dl.meta{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 22px;font-size:.92rem}
+dl.meta dt{font:600 .78rem var(--f-mono);color:var(--accent-deep);padding-top:3px}
+dl.meta dd{margin:0}
+.body h3{font-size:1.05rem;font-weight:800;margin:26px 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.body h3 .col{font:600 .72rem var(--f-mono);background:var(--signal);color:var(--ink);padding:3px 9px;border-radius:2px}
+.body ul{margin:0 0 14px;padding-left:20px}
+.body li{margin-bottom:6px}
+.scroll{overflow-x:auto;margin:10px 0 18px;border:2px solid var(--ink);border-radius:3px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.88rem}
+th{background:var(--ink);color:var(--signal);text-align:left;padding:9px 12px;font:600 .78rem var(--f-mono)}
+td{padding:9px 12px;border-top:1px solid var(--rule);vertical-align:top;color:var(--ink)}
+.ok{font:700 .78rem var(--f-mono);color:#0b6b3c}
+.note{border-left:4px solid var(--signal);background:#fffbe6;padding:10px 14px;font-size:.88rem;margin:0 0 20px;color:var(--ink)}
+footer{max-width:980px;margin:0 auto;padding:0 5vw 50px;font-size:.84rem;color:var(--ink-2)}
+@media(max-width:600px){dl.meta{grid-template-columns:1fr}dl.meta dt{padding:0}}
+</style></head><body>
+<main>
+<div class="crumb"><a class="back" href="../#e4">← Retour au portfolio</a><span class="pill" style="padding:4px 12px">BTS SIO · option SISR · E4</span></div>
+<h1>Fiches de réalisation professionnelle E4</h1>
+<p class="lead">Trois fiches tirées de mes missions 2026 en alternance. Chaque fiche indique la situation de départ, ce que j'ai produit et les compétences E4 couvertes. Le nom de l'entreprise, les captures et les éléments internes ne sont pas publiés ; les originaux restent à disposition lors de l'épreuve.</p>
+<ul class="toc"><li><a href="#f1">1 · Sécurisation, AD et continuité</a></li><li><a href="#f2">2 · Renouvellement du parc</a></li><li><a href="#f3">3 · Outils internes en Python</a></li></ul>
+
+<section class="unit" id="f1" aria-labelledby="t1">
+<header><span class="n">1</span><div><h2 id="t1">Sécurisation de l'infrastructure, refonte Active Directory et maintien en condition opérationnelle</h2><p>Sauvegardes, plan de la salle serveur, nettoyage de l'annuaire, durcissement des postes, sensibilisation</p></div></header>
+<div class="body">
+<dl class="meta"><dt>Contexte</dt><dd>Alternant SISR, entreprise du secteur de l'énergie et du génie climatique</dd><dt>Période</dt><dd>Année 2026, missions récurrentes et jalons planifiés</dd><dt>Compétences E4</dt><dd>Patrimoine · Support · Mode projet · Mise à disposition</dd></dl>
+<h3>Situation de départ <span class="col">Mode projet</span></h3>
+<ul><li>L'annuaire Active Directory contenait de nombreux groupes obsolètes, avec un risque de droits excessifs.</li><li>La salle serveur et les serveurs de sauvegarde demandaient une mise à jour de la documentation et une vérification de la continuité.</li><li>Plusieurs postes avaient des applications à risque ou des versions dépassées.</li></ul>
+<p><b>Objectifs :</b> assainir les habilitations AD, fiabiliser les sauvegardes, cartographier le réseau de la salle serveur et réduire la surface d'attaque des postes.</p>
+<div class="scroll"><table><thead><tr><th>Chantier</th><th>Livrable</th><th>Point d'attention</th></tr></thead><tbody>
+<tr><td>Audit et nettoyage des groupes Active Directory</td><td>Matrice des droits par profil métier</td><td>Validation des responsables de service avant toute suppression</td></tr>
+<tr><td>Mise en place physique et test des serveurs de sauvegarde</td><td>Procès-verbal de test de restauration</td><td>Câblage réseau dédié et alertes de fin de job à vérifier</td></tr>
+<tr><td>Dossier technique de la salle serveur</td><td>Plan de brassage et schéma réseau</td><td>Câbles non étiquetés repérés puis corrigés pendant le relevé</td></tr>
+<tr><td>Suppression des applications à risque, mises à jour OS et Office 365</td><td>Tableau de suivi de conformité du parc</td><td>Redémarrages planifiés hors des heures de production</td></tr></tbody></table></div>
+<h3>Patrimoine, habilitations, continuité <span class="col">Patrimoine</span></h3>
+<ul><li><b>Salle serveur :</b> relevé des baies, du brassage (switchs, serveurs, stockage) et des ports, pour produire le plan de brassage et le schéma réseau.</li><li><b>Active Directory :</b> extraction des groupes vides ou inactifs, suppression après validation, création de groupes par profil métier selon le moindre privilège, et procédure de retrait des accès lors des départs ou mutations.</li><li><b>Sauvegardes :</b> installation en rack et brassage des serveurs de sauvegarde, contrôle quotidien des sauvegardes et tests de restauration.</li><li><b>Postes :</b> désinstallation des applications à risque et déploiement des mises à jour critiques de Windows et d'Office 365.</li></ul>
+<h3>Accompagnement et support <span class="col">Support · Mise à disposition</span></h3>
+<ul><li>Campagne de sensibilisation à la cybersécurité : phishing, mots de passe, verrouillage de session.</li><li>Traitement des tickets liés aux droits d'accès après la refonte AD et des blocages rencontrés lors des mises à jour.</li></ul>
+<p class="note">Le plan de brassage et les captures de l'annuaire sont conservés hors ligne : ils contiennent des informations internes.</p>
+</div></section>
+
+<section class="unit" id="f2" aria-labelledby="t2">
+<header><span class="n">2</span><div><h2 id="t2">Renouvellement, remastérisation et logistique du parc informatique</h2><p>Windows 11, nouveaux arrivants, déménagements, recyclage responsable</p></div></header>
+<div class="body">
+<dl class="meta"><dt>Période</dt><dd>Année 2026, campagne de migration et mouvements internes</dd><dt>Compétences E4</dt><dd>Patrimoine et normes · Mode projet · Mise à disposition</dd></dl>
+<h3>Planification <span class="col">Mode projet</span></h3>
+<ul><li><b>Contexte :</b> plusieurs postes tournaient sous Windows 11 en version 22H2 ou antérieure, en fin de support ou vieillissants, pendant que l'entreprise connaissait des déménagements, des aménagements de bureaux et des arrivées de collaborateurs.</li><li><b>Plan de changement :</b> recensement des postes par ancienneté et version d'OS, puis calendrier de remplacement par vagues, sans interrompre l'activité.</li><li><b>Logistique :</b> anticipation des besoins réseau (prises RJ45, brassage en baie d'étage, téléphonie IP) et coordination des déplacements de postes.</li></ul>
+<h3>Déploiement et mise à disposition <span class="col">Mise à disposition</span></h3>
+<ul><li><b>Remastérisation :</b> mise à jour de l'image système vers une version récente et supportée de Windows 11, avec les pilotes, les logiciels métiers et les agents de sécurité. Version constatée sur les postes après remastérisation : Windows 11 Entreprise 25H2.</li><li><b>Nouveaux arrivants :</b> préparation complète du poste (jonction au domaine, convention de nommage, Outlook et OneDrive) et remise en main propre avec contrôle de fonctionnement.</li></ul>
+<h3>Cahier de recettes avant remise à l'utilisateur</h3>
+<div class="scroll"><table><thead><tr><th>N°</th><th>Point de contrôle</th><th>Résultat attendu</th><th>Statut</th></tr></thead><tbody>
+<tr><td>T01</td><td>Version de l'OS après remastérisation</td><td>Windows 11 à jour (au-delà de 22H2) et activé</td><td class="ok">OK</td></tr>
+<tr><td>T02</td><td>Jonction au domaine et application des GPO</td><td>Lecteurs réseau et imprimantes montés automatiquement</td><td class="ok">OK</td></tr>
+<tr><td>T03</td><td>Connectivité après déménagement</td><td>Internet, intranet et téléphonie fonctionnels sur la prise RJ45</td><td class="ok">OK</td></tr>
+<tr><td>T04</td><td>Conformité logicielle</td><td>Office 365 fonctionnel, aucune application à risque</td><td class="ok">OK</td></tr></tbody></table></div>
+<h3>Fin de vie et démarche RSE <span class="col">Patrimoine</span></h3>
+<ul><li>Sélection d'une association spécialisée dans le reconditionnement informatique, dans une logique d'économie circulaire.</li><li>Sortie des machines de l'inventaire et de l'Active Directory, effacement sécurisé des disques durs (conformité RGPD) et bordereau de traçabilité.</li></ul>
+</div></section>
+
+<section class="unit" id="f3" aria-labelledby="t3">
+<header><span class="n">3</span><div><h2 id="t3">Outils internes en Python et optimisation du support applicatif</h2><p>Application d'inventaire et de mouvements, reprise de PhiCalculator, formulaires de demande, support BI</p></div></header>
+<div class="body">
+<dl class="meta"><dt>Période</dt><dd>Année 2026, amélioration continue des outils internes</dd><dt>Compétences E4</dt><dd>Patrimoine · Support et incidents · Services en ligne · Mise à disposition</dd></dl>
+<h3>Collecte des demandes et support applicatif <span class="col">Support</span></h3>
+<ul><li><b>Formulaires différenciés :</b> les demandes libres et incomplètes sont remplacées par des formulaires selon le besoin (arrivée d'un collaborateur, déménagement de poste, incident matériel, accès applicatif), avec des champs obligatoires qui orientent le ticket.</li><li><b>Incidents sur les outils décisionnels (BI) :</b> analyse des erreurs d'extraction, vérification des droits d'accès aux bases, rafraîchissement des connecteurs et accompagnement des utilisateurs.</li></ul>
+<h3>Applications internes <span class="col">Patrimoine · Services en ligne · Mise à disposition</span></h3>
+<p><b>Application d'inventaire et de suivi des mouvements (Python).</b> Elle trace les changements d'affectation et les déménagements de matériel pour garder l'inventaire à jour. L'interface est claire et respecte le RGPD : seuls le nom, le prénom et le service de la personne affectée sont collectés.</p>
+<p><b>Reprise de PhiCalculator.</b> J'ai analysé le code existant pour comprendre la logique métier et les formules de calcul, puis adapté le code pour obtenir une version interne maintenable. Des tests de calcul (cahier de recettes) ont précédé la mise à disposition des utilisateurs.</p>
+<p class="note">Captures de l'interface et extraits de code conservés hors ligne.</p>
+</div></section>
+</main>
+<footer>Document de consultation lié au tableau de synthèse E4. Version complète et pièces justificatives : sur demande, lors de l'épreuve.</footer>
+</body></html>
