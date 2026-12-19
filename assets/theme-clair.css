@@ -1,0 +1,135 @@
+/* Thème clair « plan de baie » — chargé en dernier sur chaque page.
+   Papier gris-bleu, encre marine, un seul accent bleu câble.
+   Les couleurs de câblage (VLAN) ne servent que dans les maquettes. */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+:root{
+  color-scheme:light;
+  --paper:#f2f4f7; --ink:#0f1b2d; --ink-2:#455468; --rule:rgba(15,27,45,.14);
+  --accent:#1b4ed8; --accent-deep:#1a3fa8; --accent-soft:rgba(27,78,216,.09); --grid:rgba(27,78,216,.055);
+  --cable-admin:#0e8a8a; --cable-srv:#1b4ed8; --cable-usr:#c98a00; --cable-dmz:#b42352; --cable-lab:#2f7d3f;
+
+  /* index */
+  --bg:var(--paper); --card:#fff; --text:var(--ink); --dim:var(--ink-2); --border:var(--rule);
+  --purple:var(--accent); --pink:var(--accent); --orange:var(--accent); --green:#0f7b4b;
+  /* pages projets / architecture */
+  --surface:#fff; --surface-2:#f7f8fa; --bg-soft:#e9edf2; --line:var(--rule); --line-bright:rgba(15,27,45,.28);
+  --sub:var(--ink-2); --blue:var(--accent); --violet:var(--accent); --amber:#a86a00;
+  /* glpi + missions */
+  --panel:#fff; --txt:var(--ink); --secondary:var(--ink-2); --muted:var(--ink-2);
+}
+
+html{color-scheme:light}
+body{
+  background:
+    linear-gradient(var(--grid) 1px,transparent 1px) 0 0/32px 32px,
+    linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/32px 32px,
+    var(--paper);
+  color:var(--ink);
+  font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+a{color:var(--accent)}
+a:hover{color:var(--accent-deep)}
+::selection{background:rgba(27,78,216,.22)}
+
+/* ——— Navigation (index) ——— */
+nav,.site-nav{background:rgba(242,244,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.badge-sq{background:var(--ink);color:#fff}
+.wordmark span{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--accent)}
+.langtoggle,.site-nav .langtoggle{border-color:var(--rule)}
+.langtoggle span.active,.site-nav .langtoggle button.active{background:var(--ink);color:#fff}
+.site-nav .links a:hover,.site-nav .links a:focus-visible,.site-nav .nav-details>summary:hover,.site-nav .nav-details>summary:focus-visible{color:var(--ink)}
+.site-nav .nav-submenu{background:#fff;border:1px solid var(--rule);box-shadow:0 16px 36px -18px rgba(15,27,45,.35)}
+.site-nav .nav-submenu a:hover,.site-nav .nav-submenu a.active{background:var(--accent-soft)}
+.site-nav .menu-toggle{border-color:var(--rule);color:var(--ink);background:#fff}
+.site-nav .menu-toggle[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft)}
+@media(max-width:1140px){
+  .site-nav .nav-collapse{background:rgba(255,255,255,.98);border-color:var(--rule);box-shadow:0 20px 40px -20px rgba(15,27,45,.35)}
+  .site-nav .links a:hover,.site-nav .nav-details>summary:hover{background:var(--accent-soft)}
+  .site-nav .nav-submenu{background:var(--surface-2);box-shadow:none}
+}
+
+/* ——— Boutons ——— */
+.btn.grad,.cform button{background:var(--ink);color:#fff}
+.btn.grad:hover,.cform button:hover{background:var(--accent)}
+.btn.ghost{border-color:rgba(15,27,45,.3);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ——— Accueil ——— */
+.kicker,.section-kicker{color:var(--accent);border-color:rgba(27,78,216,.35);background:var(--accent-soft)}
+.greet b{color:var(--accent)}
+.avail{color:var(--accent-deep)}
+.avatar{background:#fff;color:var(--ink);box-shadow:0 0 0 2px var(--ink),8px 8px 0 var(--accent)}
+.schoolbadge b{color:var(--accent)}
+.statuspill{color:var(--green);background:#fff}
+.statuspill::before{box-shadow:none}
+.about h2 .hl,.statcard .num{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--accent)}
+.statcard,.skillcat,.projectcard,.ccard,.cform,.certcard,.veilleitem,.langpill,.document-item{background:#fff;border:1px solid var(--rule);border-radius:10px}
+.projectcard{border-left:4px solid var(--accent)}
+.skillcat h3,.tlitem .date,.langpill span,.certcard a.viewlink,.certcard__action,.projectcard a.viewlink{color:var(--accent)}
+.tlitem::before{background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.projectcard .steps li::before{color:var(--accent)}
+.projectcard .cat{color:var(--accent-deep);background:var(--accent-soft);border-color:transparent}
+.ccard .icon,.certcard .icon{background:var(--ink);color:#fff}
+.skillcat .tag,.tlitem .tag,.projectcard .tags .tag{background:var(--surface-2);color:var(--ink-2);border-color:var(--rule)}
+.cform input,.cform textarea{background:#fff;color:var(--ink);border-color:rgba(15,27,45,.25)}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.projectcard a.project-open{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-deep)}
+.projectcard a.project-open:hover,.projectcard a.project-open:focus-visible{background:var(--accent);border-color:var(--accent);color:#fff}
+.projectcard a.project-open span{color:inherit}
+.certcard__preview:hover h3,.certcard__preview:focus-visible h3,.veilleitem a:hover{color:var(--accent)}
+.certcard__preview:hover .certcard__action{color:var(--ink)}
+
+/* code et terminal : seuls panneaux sombres, pour garder l'effet console */
+.codecard,.terminal{background:var(--ink);border-color:var(--ink);color:#e8eef8}
+.codecard .bar,.terminal .prompt-row{border-color:rgba(255,255,255,.14)}
+.codecard .fname{color:#aab8cc}
+.codecard pre,.terminal .body{color:#bfe0ff}
+.codecard .k,.terminal .prompt-row .ps{color:#ffd166}
+.terminal input{color:#fff}
+.aboutgrid strong{color:var(--ink)}
+
+/* ——— Veille ——— */
+.veillefilter{background:#fff;color:var(--ink-2)}
+.veillefilter:hover,.veillefilter[aria-pressed="true"]{border-color:var(--accent);color:var(--accent-deep);background:var(--accent-soft)}
+.veilletopic{border-color:rgba(27,78,216,.35);color:var(--accent-deep);background:var(--accent-soft)}
+.veillemore{color:var(--ink)}
+.veillemore:hover{border-color:var(--accent)}
+.veillesources a:hover{color:var(--accent)}
+
+/* ——— Fenêtre de document ——— */
+.doc-modal{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+.doc-modal::backdrop{background:rgba(15,27,45,.55)}
+.doc-modal__head{border-bottom:1px solid var(--rule)}
+.doc-modal__eyebrow{color:var(--accent)}
+.doc-modal__heading h2{color:var(--ink)}
+.doc-modal__close{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+.doc-modal__close:hover,.doc-modal__close:focus-visible{background:var(--accent-soft)}
+.doc-modal__action{background:#fff;color:var(--ink);border:1px solid var(--rule)}
+.doc-modal__action:hover{border-color:var(--accent);color:var(--accent)}
+.doc-modal__action--solid{background:var(--ink);color:#fff;border:0}
+.doc-modal__viewer{background:var(--surface-2)}
+.doc-modal__hint,.document-item p{color:var(--ink-2)}
+.document-item h3{color:var(--ink)}
+.document-item__type,.document-item__links a,.doc-modal-launch{color:var(--accent)}
+
+/* ——— Pages projets, missions, architecture ——— */
+header{border-bottom-color:var(--rule)}
+.back{color:var(--ink-2)}
+.back:hover{color:var(--accent)}
+strong{color:var(--ink)}
+code{background:var(--accent-soft);color:var(--accent-deep)}
+.card,.notice,.panel,.box{background:#fff;border-color:var(--rule)}
+.notice{border-left-color:var(--accent)}
+.tag{background:var(--surface-2);color:var(--ink-2);border-color:var(--rule)}
+th{color:var(--ink)}
+td{color:var(--ink-2)}
+.eyebrow{color:var(--accent)}
+footer{border-top-color:var(--rule)}
+
+@media print{
+  body{background:#fff}
+}
+
+/* Corrections de contraste (contrôle automatique) */
+span.pending{color:#7a5200}
