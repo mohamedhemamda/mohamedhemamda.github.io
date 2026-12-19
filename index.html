@@ -185,12 +185,6 @@
   .projectcard .tags .tag{font-family:'Chivo Mono',monospace; font-size:.74rem; color:var(--dim); border:1px solid var(--border); padding:5px 10px; border-radius:6px;}
   .projectcard a.viewlink{font-family:'Chivo Mono',monospace; font-size:.8rem; color:var(--orange); text-decoration:underline;}
 
-  .terminal{max-width:720px; margin:40px auto 0; background:#d9edea; border:1px solid var(--border); border-radius:14px; overflow:hidden; font-family:'Chivo Mono',monospace;}
-  .terminal .body{padding:16px 18px; height:240px; overflow-y:auto; font-size:.8rem; color:#0c473f; line-height:1.7;}
-  .terminal .line{white-space:pre-wrap; word-break:break-word;}
-  .terminal .prompt-row{display:flex; align-items:center; gap:8px; padding:0 18px 16px; border-top:1px solid var(--border); padding-top:12px;}
-  .terminal .prompt-row .ps{color:var(--orange); font-size:.8rem; white-space:nowrap;}
-  .terminal input{flex:1; background:transparent; border:none; outline:none; color:var(--text); font-family:'Chivo Mono',monospace; font-size:.8rem;}
 
   /* Navigation responsive : pas de chevauchement ni de retour à la ligne */
   html{scroll-padding-top:82px;}
@@ -287,11 +281,12 @@
         <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
         <li><a href="#certifications" data-i18n="nav.cert">Certifications</a></li>
         <li><a href="#veille" data-i18n="nav.veille">Veille techno</a></li>
-        <li><a href="#terminal" data-i18n="nav.term">Terminal</a></li>
+        <li><a href="#missions" data-i18n="nav.missions">Missions</a></li>
         <li class="mobile-contact"><a href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
     </div>
     <div class="navright">
+      <a class="iconbtn" href="https://github.com/mohamedhemamda/mohamedhemamda.github.io/archive/refs/heads/main.zip" download title="Télécharger le portfolio hors ligne (ZIP)" aria-label="Télécharger le portfolio hors ligne (ZIP)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></a>
       <div class="langtoggle" role="group" aria-label="Langue du portfolio">
         <button type="button" data-lang="fr" class="active" aria-pressed="true">FR</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -338,36 +333,29 @@
       <div class="section-kicker" data-i18n="about.kicker">À PROPOS</div>
       <h2 data-i18n="about.h2">Une administration <span class="hl">fiable, sécurisée</span>, opérationnelle</h2>
     </div>
-    <div class="stats">
-      <div class="statcard"><div class="num">6</div><div class="label" data-i18n="stat.projects">Projets réalisés</div></div>
-      <div class="statcard"><div class="num">1</div><div class="label" data-i18n="stat.cert">Certification PIX</div></div>
-      <div class="statcard"><div class="num">5</div><div class="label" data-i18n="stat.skills">Domaines de compétences</div></div>
-      <div class="statcard"><div class="num">SISR</div><div class="label">BTS SIO · 2025–2027</div></div>
-    </div>
-    <div class="aboutgrid">
-      <div>
+    <div class="aboutcv">
+      <div class="aboutcv__text">
         <p data-i18n="about.p1">Apprenti <strong>Technicien Systèmes & Réseaux</strong> chez Tunzini, je travaille
         au quotidien sur l'administration d'infrastructures Windows Server et la
         sécurisation d'annuaires Active Directory.</p>
         <p data-i18n="about.p2">Mon BTS SIO SISR m'a donné une base solide en réseaux, virtualisation et
         support — je cherche aujourd'hui à approfondir la partie sécurité et
         supervision d'infrastructure.</p>
+        <ul class="facts">
+          <li><b data-i18n="facts.now">En poste</b><span data-i18n="facts.now.v">Apprenti chez Tunzini · depuis janvier 2026</span></li>
+          <li><b data-i18n="facts.school">En formation</b><span>BTS SIO SISR · ESUP La Défense · 2025–2027</span></li>
+          <li><b data-i18n="facts.next">Je cherche</b><span data-i18n="facts.next.v">Une alternance Bac+3 dès septembre 2027</span></li>
+        </ul>
       </div>
-      <div class="codecard">
-        <div class="bar"><i></i><i></i><i></i><span class="fname">profil.json</span></div>
-        <pre>{
-  <span class="k">"name"</span>: "Mohamed Hemamda",
-  <span class="k">"role"</span>: "Technicien Systèmes & Réseaux",
-  <span class="k">"apprenti_chez"</span>: "Tunzini",
-  <span class="k">"formation"</span>: "BTS SIO SISR",
-  <span class="k">"focus"</span>: [
-    "Active Directory",
-    "Windows Server",
-    "Virtualisation",
-    "Sécurité réseau"
-  ]
-}</pre>
-      </div>
+      <figure class="cvsheet">
+        <a class="cvsheet__page" href="documents/CV_Mohamed_Hemamda.pdf" data-document-popup data-document-title="CV – Mohamed Hemamda" aria-label="Ouvrir mon CV en fenêtre pop-up">
+          <img src="assets/cv-apercu.jpg" width="993" height="1404" alt="Aperçu de la première page de mon CV" loading="lazy">
+        </a>
+        <figcaption>
+          <a class="project-open" href="documents/CV_Mohamed_Hemamda.pdf" data-document-popup data-document-title="CV – Mohamed Hemamda"><span aria-hidden="true">▣</span> <span data-i18n="about.cv.view">Voir mon CV</span></a>
+          <a class="dl" href="documents/CV_Mohamed_Hemamda.pdf" download="CV_Mohamed_Hemamda.pdf" data-i18n="about.cv.dl">↓ Télécharger (PDF)</a>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -377,23 +365,25 @@
       <div class="section-kicker" data-i18n="formation.kicker">FORMATION</div>
       <h2 data-i18n="formation.h2">Mon <span class="hl">parcours académique</span></h2>
     </div>
-    <div class="projectgrid" style="margin-top:36px">
-      <article class="projectcard">
-        <span class="cat">2025–2027</span>
-        <h3>ESUP La Défense</h3>
-        <p data-i18n="formation.bts">BTS Services informatiques aux organisations, option SISR (solutions d’infrastructure, systèmes et réseaux) – en cours.</p>
-      </article>
-      <article class="projectcard">
-        <span class="cat">2024–2025</span>
-        <h3>Université Paris Nanterre</h3>
-        <p data-i18n="formation.staps">Année d’études en licence STAPS.</p>
-      </article>
-      <article class="projectcard">
-        <span class="cat">2024</span>
+    <ol class="path">
+      <li class="path__node">
+        <span class="path__year">2024</span>
         <h3>Lycée Joliot-Curie</h3>
         <p data-i18n="formation.bac">Baccalauréat général.</p>
-      </article>
-    </div>
+      </li>
+      <li class="path__node is-now">
+        <span class="path__year">2025 – 2027</span>
+        <h3>ESUP La Défense</h3>
+        <p data-i18n="formation.bts">BTS Services informatiques aux organisations, option SISR (solutions d’infrastructure, systèmes et réseaux) – en cours.</p>
+        <em class="path__flag" data-i18n="path.now">en cours</em>
+      </li>
+      <li class="path__node is-next">
+        <span class="path__year">2027</span>
+        <h3 data-i18n="path.next.h">Cycle Bac+3 en alternance</h3>
+        <p data-i18n="path.next.p">Je vise une formation en cloud et cybersécurité, en alternance, pour continuer à pratiquer en entreprise.</p>
+        <em class="path__flag" data-i18n="path.next.flag">objectif</em>
+      </li>
+    </ol>
   </section>
 
   <section class="about" id="skills">
@@ -401,37 +391,18 @@
       <div class="section-kicker" data-i18n="skills.kicker">COMPÉTENCES</div>
       <h2 data-i18n="skills.h2">Une <span class="hl">boîte à outils</span> systèmes & réseaux</h2>
     </div>
-    <div class="skillsgrid">
-      <div class="skillcat">
-        <h3 data-i18n="skillcat.1">Systèmes & Support</h3>
-        <div class="tags">
-          <span class="tag">Windows 10/11</span><span class="tag">Microsoft 365</span><span class="tag">Windows Server</span><span class="tag">Debian</span><span class="tag">GLPI</span><span class="tag">Zabbix</span><span class="tag">Ansible</span>
-          <span class="tag" data-i18n="tag.supportinfo">Support informatique</span><span class="tag" data-i18n="tag.maintinfo">Maintenance informatique</span>
-        </div>
+    <div class="console" role="group" aria-label="Tableau de supervision de mes compétences">
+      <div class="console__bar">
+        <span class="console__title">supervision · compétences</span>
+        <ul class="console__legend"><li class="ok"><i aria-hidden="true"></i><span data-i18n="legend.ok">pratiqué</span></li><li class="warn"><i aria-hidden="true"></i><span data-i18n="legend.warn">notions</span></li></ul>
       </div>
-      <div class="skillcat">
-        <h3 data-i18n="skillcat.2">Réseaux</h3>
-        <div class="tags">
-          <span class="tag">TCP/IP</span><span class="tag" data-i18n="tag.reseauxlocaux">Réseaux locaux</span><span class="tag">Wireshark</span><span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN</span><span class="tag">ACL</span>
-        </div>
+      <div class="console__grid">
+      <section class="host"><h3 data-i18n="skillcat.1">Systèmes & Support</h3><ul><li class="ok"><i aria-hidden="true"></i>Windows 10/11</li><li class="ok"><i aria-hidden="true"></i>Microsoft 365</li><li class="ok"><i aria-hidden="true"></i>Windows Server</li><li class="ok"><i aria-hidden="true"></i>Debian</li><li class="ok"><i aria-hidden="true"></i>GLPI</li><li class="ok"><i aria-hidden="true"></i>Zabbix</li><li class="ok"><i aria-hidden="true"></i><span data-i18n="tag.supportinfo">Support informatique</span></li><li class="warn"><i aria-hidden="true"></i>Ansible</li></ul></section>
+      <section class="host"><h3 data-i18n="skillcat.2">Réseaux</h3><ul><li class="ok"><i aria-hidden="true"></i>TCP/IP</li><li class="ok"><i aria-hidden="true"></i>DHCP · DNS (BIND9)</li><li class="ok"><i aria-hidden="true"></i><span data-i18n="tag.wifi">Wi-Fi Cisco · brassage</span></li><li class="ok"><i aria-hidden="true"></i>Wireshark</li><li class="ok"><i aria-hidden="true"></i>Cisco Packet Tracer</li><li class="ok"><i aria-hidden="true"></i>ACL</li><li class="warn"><i aria-hidden="true"></i>VLAN 802.1Q</li></ul></section>
+      <section class="host"><h3 data-i18n="skillcat.3">Virtualisation</h3><ul><li class="ok"><i aria-hidden="true"></i>Proxmox VE</li><li class="ok"><i aria-hidden="true"></i>VMware</li><li class="ok"><i aria-hidden="true"></i>VirtualBox</li><li class="warn"><i aria-hidden="true"></i>Proxmox Backup Server</li></ul></section>
+      <section class="host"><h3 data-i18n="skillcat.4">Sécurité</h3><ul><li class="ok"><i aria-hidden="true"></i>Active Directory · GPO</li><li class="ok"><i aria-hidden="true"></i>pfSense · NAT, filtrage</li><li class="ok"><i aria-hidden="true"></i><span data-i18n="tag.sensib">Sensibilisation phishing</span></li><li class="warn"><i aria-hidden="true"></i>Suricata</li><li class="warn"><i aria-hidden="true"></i><span data-i18n="tag.cybernotions">Cybersécurité (notions)</span></li></ul></section>
       </div>
-      <div class="skillcat">
-        <h3 data-i18n="skillcat.3">Virtualisation</h3>
-        <div class="tags">
-          <span class="tag">VMware</span><span class="tag">VirtualBox</span><span class="tag">Proxmox VE</span><span class="tag">Proxmox Backup Server</span>
-        </div>
-      </div>
-      <div class="skillcat">
-        <h3 data-i18n="skillcat.4">Sécurité</h3>
-        <div class="tags">
-          <span class="tag">Active Directory</span><span class="tag">pfSense</span><span class="tag">Suricata</span><span class="tag" data-i18n="tag.cybernotions">Cybersécurité (notions)</span>
-        </div>
-      </div>
-    </div>
-    <div class="langrow">
-      <div class="langpill"><b data-i18n="lang.arabe">Arabe</b> <span>C2</span></div>
-      <div class="langpill"><b data-i18n="lang.espagnol">Espagnol</b> <span>C1</span></div>
-      <div class="langpill"><b data-i18n="lang.anglais">Anglais</b> <span>B2</span></div>
+      <div class="console__foot"><span data-i18n="lang.label">Langues</span><b><span data-i18n="lang.arabe">Arabe</span> C2</b><b><span data-i18n="lang.anglais">Anglais</span> B2</b></div>
     </div>
   </section>
 
@@ -577,32 +548,43 @@
       <div class="tags"><span class="tag">Sécurité réseau</span><span class="tag">FTP</span><span class="tag">RSH</span><span class="tag">Photocopieurs</span><span class="tag">Traceurs</span></div>
       <a class="project-open" href="missions/securisation-photocopieurs-ftp-rsh.html" data-document-popup data-document-title="Mission en entreprise – Sécurisation des photocopieurs" aria-label="Voir la fiche sécurisation FTP RSH en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
     </div>
-  </div>
-</section>
-
-<section class="about" id="offline">
-  <div style="text-align:center;max-width:760px;margin:auto">
-    <div class="section-kicker">PRÉPARATION À L'ÉPREUVE</div>
-    <h2>Mon portfolio <span class="hl">sans connexion Internet</span></h2>
-    <p style="color:var(--dim);margin:14px auto 22px">Télécharge une copie complète du portfolio avant l'épreuve. Après extraction, ouvre <code>index.html</code> dans le dossier : projets, fiches, PDF, tableau E4 et veille Wazuh sauvegardée resteront consultables hors ligne.</p>
-    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
-      <a class="btn grad" href="https://github.com/mohamedfanney/mohamedfanney.github.io/archive/refs/heads/main.zip" download>↓ Télécharger le portfolio hors ligne (ZIP)</a>
-      <a class="btn ghost" href="LIRE_AVANT_EPREUVE_HORS_LIGNE.txt" download>Guide d'utilisation</a>
+    <div class="projectcard">
+      <span class="cat">Infrastructure · Sécurité</span>
+      <h3>Refonte Active Directory, sauvegardes et plan de salle serveur</h3>
+      <p>Assainissement des groupes AD, mise en place et contrôle des sauvegardes, relevé du brassage de la salle serveur et réduction de la surface d’attaque des postes.</p>
+      <ul class="steps"><li>Audit et nettoyage des groupes, droits par profil métier</li><li>Installation en rack et contrôle des serveurs de sauvegarde</li><li>Plan de brassage et schéma réseau de la salle serveur</li><li>Sensibilisation aux risques de phishing</li></ul>
+      <div class="tags"><span class="tag">Active Directory</span><span class="tag">Sauvegardes</span><span class="tag">Brassage</span><span class="tag">Sensibilisation</span></div>
+      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f1" data-document-popup data-document-title="Fiche de réalisation – Refonte AD et sauvegardes" aria-label="Voir la fiche : Refonte Active Directory, sauvegardes et plan de salle serveur en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
     </div>
-    <p style="margin:15px auto 0;color:var(--dim);font-size:.8rem">Important : décompresser le ZIP avant d'ouvrir le site. En mode hors ligne, la veille affiche le dernier relevé téléchargé ; les liens externes ne fonctionnent pas.</p>
+    <div class="projectcard">
+      <span class="cat">Parc informatique · Projet</span>
+      <h3>Renouvellement et remastérisation du parc Windows 11</h3>
+      <p>Planification par vagues, image système à jour, préparation des postes des nouveaux arrivants, recette avant remise et recyclage responsable du matériel.</p>
+      <ul class="steps"><li>Recensement des postes par ancienneté et version d’OS</li><li>Remastérisation Windows 11 et cahier de recettes</li><li>Remise en main propre et contrôle de fonctionnement</li><li>Fin de vie : reconditionnement et effacement sécurisé</li></ul>
+      <div class="tags"><span class="tag">Windows 11</span><span class="tag">Remastérisation</span><span class="tag">Recette</span><span class="tag">RSE</span></div>
+      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f2" data-document-popup data-document-title="Fiche de réalisation – Renouvellement du parc" aria-label="Voir la fiche : Renouvellement et remastérisation du parc Windows 11 en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
+    </div>
+    <div class="projectcard">
+      <span class="cat">Développement · Support applicatif</span>
+      <h3>Outils internes en Python et formulaires de demande</h3>
+      <p>Application d’inventaire et de suivi des mouvements, reprise d’un outil de calcul existant, formulaires de demande structurés et support sur les outils décisionnels.</p>
+      <ul class="steps"><li>Inventaire et mouvements de matériel, avec données minimales (RGPD)</li><li>Analyse et reprise du code d’un outil existant, tests de calcul</li><li>Formulaires par type de demande, champs obligatoires</li><li>Diagnostic des erreurs d’extraction côté BI</li></ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Inventaire</span><span class="tag">Formulaires</span><span class="tag">BI</span></div>
+      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f3" data-document-popup data-document-title="Fiche de réalisation – Outils internes en Python" aria-label="Voir la fiche : Outils internes en Python et formulaires de demande en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
+    </div>
   </div>
 </section>
 
-<section class="about" id="e4">
-  <div style="text-align:center"><div class="section-kicker">BTS SIO SISR · SESSION 2027</div>
-  <h2>Mon tableau de <span class="hl">synthèse E4</span></h2>
-  <p style="max-width:720px;margin:14px auto 25px;color:var(--dim)">Retrouvez mes 27 réalisations professionnelles en formation et en entreprise, les années scolaires et les compétences associées. Consultez le tableau dans une fenêtre ou téléchargez le fichier Excel.</p>
-  <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
-    <a class="btn grad" href="documents/tableau-synthese-e4.html" data-document-popup data-document-title="Tableau de synthèse E4 – Session 2027">▣ Consulter le tableau en pop-up</a>
-    <a class="btn ghost" href="documents/fiches-realisations-e4.html" data-document-popup data-document-title="Fiches de réalisation E4">▣ Lire 3 fiches de réalisation</a>
-    <a class="btn ghost" href="documents/tableau-synthese-e4.xlsx" download="tableau-synthese-e4.xlsx">↓ Excel de consultation (.xlsx)</a>
+<section class="about" id="tableau">
+  <div style="text-align:center">
+    <div class="section-kicker" data-i18n="tab.kicker">BTS SIO SISR · SESSION 2027</div>
+    <h2 data-i18n="tab.h2">Mon tableau de <span class="hl">synthèse</span></h2>
+    <p style="max-width:640px;margin:14px auto 25px;color:var(--dim)" data-i18n="tab.p">Tableau de synthèse des réalisations professionnelles de l'épreuve E5, selon le référentiel du BTS SIO. À consulter dans une fenêtre ou à télécharger.</p>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap">
+      <a class="btn grad" href="documents/tableau-synthese-e5.html" data-document-popup data-document-title="Tableau de synthèse E5 – Session 2027" data-i18n="tab.open">▣ Consulter le tableau</a>
+      <a class="btn ghost" href="documents/tableau-synthese-e5.xlsx" download="tableau-synthese-e5.xlsx" data-i18n="tab.dl">↓ Télécharger (.xlsx)</a>
+    </div>
   </div>
-  <p style="text-align:center;font-size:.78rem;color:var(--dim);margin-top:15px">Le tableau en ligne affiche les réalisations et compétences de la version vérifiée. Le classeur officiel original reste la référence pour le dépôt.</p>
 </section>
 
 <section class="about" id="certifications">
@@ -610,15 +592,16 @@
       <div class="section-kicker" data-i18n="cert.kicker">CERTIFICATIONS</div>
       <h2 data-i18n="cert.h2">Des compétences <span class="hl">validées</span></h2>
     </div>
-    <div class="certgrid">
-      <div class="certcard">
-        <a class="certcard__preview" href="certificats/pix.pdf" data-document-popup data-document-title="Document PIX" aria-label="Aperçu du document PIX en pop-up">
-          <div class="icon">🎓</div>
-          <h3>PIX</h3>
-          <div class="meta">169 / 896 · 28/03/2024</div>
-          <span class="certcard__action" data-i18n="cert.popup">▣ Consulter en pop-up</span>
-        </a>
-        <a class="viewlink" href="certificats/pix.pdf" download="pix.pdf" data-i18n="cert.download">↓ Télécharger le document PDF</a>
+    <div class="certframe">
+      <a class="certframe__doc" href="certificats/pix.pdf" data-document-popup data-document-title="Attestation PIX" aria-label="Ouvrir l'attestation PIX en fenêtre pop-up">
+        <img src="assets/pix-apercu.jpg" width="800" height="325" alt="Attestation PIX : score 169 sur 896, délivrée le 28/03/2024" loading="lazy">
+      </a>
+      <div class="certframe__side">
+        <h3>PIX</h3>
+        <p class="certframe__score"><b>169</b> / 896</p>
+        <p class="certframe__meta" data-i18n="cert.meta">Certification du numérique, délivrée le 28/03/2024.</p>
+        <a class="project-open" href="certificats/pix.pdf" data-document-popup data-document-title="Attestation PIX"><span aria-hidden="true">▣</span> <span data-i18n="cert.popup2">Ouvrir l'attestation</span></a>
+        <a class="dl" href="certificats/pix.pdf" download="pix.pdf" data-i18n="cert.download">↓ Télécharger le document PDF</a>
       </div>
     </div>
   </section>
@@ -646,21 +629,6 @@
 <p class="vw-info">La collecte automatique ne remplace pas un relevé personnel daté ni les preuves d'installation et de tests.</p>
 <p class="vw-info">Sources : <a href="https://wazuh.com/feed/">Wazuh RSS</a> · <a href="https://github.com/wazuh/wazuh/releases">GitHub Releases</a> · <a href="https://github.com/wazuh/wazuh/security/advisories">Avis Wazuh</a> · <a href="https://www.cert.cyber.gouv.fr/flux-rss">CERT-FR</a></p></div>
 </section>
-<section class="about" id="terminal">
-    <div style="text-align:center">
-      <div class="section-kicker" data-i18n="term.kicker">POUR LES CURIEUX</div>
-      <h2 data-i18n="term.h2">Un <span class="hl">terminal</span> caché</h2>
-      <p style="color:var(--dim); max-width:520px; margin:14px auto 0; font-size:.95rem;" data-i18n="term.sub">Tape une commande. Essaie "help" pour commencer.</p>
-    </div>
-    <div class="terminal">
-      <div class="bar"><i></i><i></i><i></i><span class="fname">mohamed@portfolio:~</span></div>
-      <div class="body" id="termBody"><div class="line" data-i18n="term.welcome">Bienvenue. Tape "help" pour voir les commandes disponibles.</div></div>
-      <div class="prompt-row">
-        <span class="ps">mohamed@portfolio:~$</span>
-        <input id="termInput" type="text" autocomplete="off" spellcheck="false">
-      </div>
-    </div>
-  </section>
 
   <section class="about" id="contact">
     <div style="text-align:center">
@@ -673,8 +641,8 @@
         <div class="ccard"><div class="icon">✉️</div><div><small>Email</small><a href="mailto:mohamed.hemamda017@gmail.com">mohamed.hemamda017@gmail.com</a></div></div>
         <div class="ccard"><div class="icon">📞</div><div><small data-i18n="contact.phonelabel">Téléphone</small><a href="tel:+33767951346">+33 7 67 95 13 46</a></div></div>
         <div class="ccard"><div class="icon">📍</div><div><small data-i18n="contact.loclabel">Localisation</small><span class="val">Nanterre, France</span></div></div>
-        <div class="ccard"><div class="icon">🐙</div><div><small>GitHub</small><a href="https://github.com/mohamedfanney" target="_blank" rel="noopener">github.com/mohamedfanney</a></div></div>
-        <div class="ccard"><div class="icon">💼</div><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/mohamed-hemamda/" target="_blank" rel="noopener">linkedin.com/in/mohamed-h-7b102032a</a></div></div>
+        <div class="ccard"><div class="icon">🐙</div><div><small>GitHub</small><a href="https://github.com/mohamedhemamda" target="_blank" rel="noopener">github.com/mohamedhemamda</a></div></div>
+        <div class="ccard"><div class="icon">💼</div><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/mohamed-hemamda/" target="_blank" rel="noopener">linkedin.com/in/mohamed-hemamda</a></div></div>
       </div>
       <form class="cform" id="contactForm">
         <div>
@@ -744,6 +712,7 @@ const i18n = {
     'proj3.cat':'Réseau','proj3.title':'Réseau multiservices — Société StratAdvise (niveau intermédiaire)',
     'proj3.desc':"Réseau de trois départements (RH, Finances, IT) isolés en VLAN, avec des serveurs DHCP, DNS, HTTP et SNMP, un contrôle d'accès par ACL et une simulation de panne avec résolution.",
     'proj3.steps':"<li>Trois VLAN (RH, Finances, IT) et routage inter-VLAN par sous-interfaces dot1q</li><li>Quatre serveurs dans le VLAN IT : DHCP (3 pools), DNS, HTTP (site www.stratadvise.com) et SNMP</li><li>ACL étendue : RH et Finances isolés l'un de l'autre, accès aux serveurs IT conservé</li><li>Simulation d'un port coupé, diagnostic avec show interfaces puis remise en service (no shutdown)</li>",
+    'nav.missions':'Missions','facts.now':'En poste','facts.now.v':'Apprenti chez Tunzini · depuis janvier 2026','facts.school':'En formation','facts.next':'Je cherche','facts.next.v':'Une alternance Bac+3 dès septembre 2027','about.cv.view':'Voir mon CV','about.cv.dl':'↓ Télécharger (PDF)','path.now':'en cours','path.next.h':'Cycle Bac+3 en alternance','path.next.p':'Je vise une formation en cloud et cybersécurité, en alternance, pour continuer à pratiquer en entreprise.','path.next.flag':'objectif','legend.ok':'pratiqué','legend.warn':'notions','lang.label':'Langues','tag.wifi':'Wi-Fi Cisco · brassage','tag.sensib':'Sensibilisation phishing','tab.kicker':'BTS SIO SISR · SESSION 2027','tab.h2':'Mon tableau de <span class="hl">synthèse</span>','tab.p':"Tableau de synthèse des réalisations professionnelles de l'épreuve E5, selon le référentiel du BTS SIO. À consulter dans une fenêtre ou à télécharger.",'tab.open':'▣ Consulter le tableau','tab.dl':'↓ Télécharger (.xlsx)','cert.meta':'Certification du numérique, délivrée le 28/03/2024.','cert.popup2':"Ouvrir l'attestation",
     'term.kicker':'POUR LES CURIEUX','term.h2':'Un <span class="hl">terminal</span> caché',
     'term.sub':'Tape une commande. Essaie "help" pour commencer.',
     'term.welcome':'Bienvenue. Tape "help" pour voir les commandes disponibles.'
@@ -796,6 +765,7 @@ const i18n = {
     'proj3.cat':'Networking','proj3.title':'Multi-service network — StratAdvise (intermediate level)',
     'proj3.desc':"Network for three departments (HR, Finance, IT) isolated in VLANs, with DHCP, DNS, HTTP and SNMP servers, ACL-based access control and a simulated outage with troubleshooting.",
     'proj3.steps':"<li>Three VLANs (HR, Finance, IT) with inter-VLAN routing through dot1q sub-interfaces</li><li>Four servers in the IT VLAN: DHCP (3 pools), DNS, HTTP (www.stratadvise.com site) and SNMP</li><li>Extended ACL: HR and Finance isolated from each other, IT servers still reachable</li><li>Simulated a shut-down port, diagnosed it with show interfaces, then restored it (no shutdown)</li>",
+    'nav.missions':'Missions','facts.now':'Current role','facts.now.v':'Apprentice at Tunzini · since January 2026','facts.school':'Studying','facts.next':'Looking for','facts.next.v':'A work-study Bachelor-level programme from September 2027','about.cv.view':'View my CV','about.cv.dl':'↓ Download (PDF)','path.now':'ongoing','path.next.h':'Work-study Bachelor-level programme','path.next.p':'I am aiming for a cloud and cybersecurity programme, work-study, to keep practising in a company.','path.next.flag':'goal','legend.ok':'hands-on','legend.warn':'basics','lang.label':'Languages','tag.wifi':'Cisco Wi-Fi · patching','tag.sensib':'Phishing awareness','tab.kicker':'BTS SIO SISR · 2027 SESSION','tab.h2':'My <span class="hl">summary table</span>','tab.p':'Summary table of professional achievements for the E5 exam, following the BTS SIO framework. View it in a window or download it.','tab.open':'▣ View the table','tab.dl':'↓ Download (.xlsx)','cert.meta':'Digital skills certification, issued 28/03/2024.','cert.popup2':'Open the certificate',
     'term.kicker':'FOR THE CURIOUS','term.h2':'A hidden <span class="hl">terminal</span>',
     'term.sub':'Type a command. Try "help" to get started.',
     'term.welcome':'Welcome. Type "help" to see available commands.'
@@ -899,48 +869,6 @@ if('IntersectionObserver' in window){
   spySections.forEach(function(sec){spy.observe(sec);});
 }
 
-var termCommands = {
-  fr: {
-    help:'Commandes : whoami, skills, contact, projects, sudo, clear',
-    whoami:'Mohamed Hemamda — Technicien Systèmes & Réseaux, apprenti chez Tunzini.',
-    skills:'Active Directory, Windows Server, VMware, TCP/IP, Wireshark, sécurité réseau.',
-    contact:'mohamed.hemamda017@gmail.com — github.com/mohamedfanney',
-    projects:'Descends jusqu\'à la section Projets pour les voir en détail.',
-    sudo:'Permission refusée : gentil essai 😄'
-  },
-  en: {
-    help:'Commands: whoami, skills, contact, projects, sudo, clear',
-    whoami:'Mohamed Hemamda — Systems & Network Technician, apprentice at Tunzini.',
-    skills:'Active Directory, Windows Server, VMware, TCP/IP, Wireshark, network security.',
-    contact:'mohamed.hemamda017@gmail.com — github.com/mohamedfanney',
-    projects:'Scroll down to the Projects section to see them in detail.',
-    sudo:'Permission denied: nice try 😄'
-  }
-};
-var termBody = document.getElementById('termBody');
-var termInput = document.getElementById('termInput');
-function termPrint(text){
-  var div = document.createElement('div');
-  div.className = 'line';
-  div.textContent = text;
-  termBody.appendChild(div);
-  termBody.scrollTop = termBody.scrollHeight;
-}
-if(termInput){
-  termInput.addEventListener('keydown', function(e){
-    if(e.key === 'Enter'){
-      var raw = termInput.value;
-      var cmd = raw.trim().toLowerCase();
-      if(cmd !== ''){ termPrint('mohamed@portfolio:~$ ' + raw); }
-      var dict = termCommands[currentLang] || termCommands.fr;
-      if(cmd === 'clear'){ termBody.innerHTML = ''; }
-      else if(cmd === ''){ /* rien */ }
-      else if(dict[cmd]){ termPrint(dict[cmd]); }
-      else{ termPrint((currentLang === 'en' ? 'Unknown command: ' : 'Commande inconnue : ') + cmd + ' ("help" ?)'); }
-      termInput.value = '';
-    }
-  });
-}
 </script>
 
 <dialog id="documentDialog" class="doc-modal" aria-labelledby="documentDialogTitle">
