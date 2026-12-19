@@ -5,10 +5,10 @@ Mohamed Hemamda
 À FAIRE AVANT L'ÉPREUVE (QUAND INTERNET FONCTIONNE)
 
 1. Ouvrir :
-   https://mohamedfanney.github.io/
-2. Cliquer sur « Télécharger le portfolio hors ligne (ZIP) »
+   https://mohamedhemamda.github.io/
+2. Cliquer sur l'icône de téléchargement dans la barre du haut du site
    ou accéder directement à :
-   https://github.com/mohamedfanney/mohamedfanney.github.io/archive/refs/heads/main.zip
+   https://github.com/mohamedhemamda/mohamedhemamda.github.io/archive/refs/heads/main.zip
 3. Attendre la fin du téléchargement.
 4. Décompresser l'archive ZIP dans un dossier, par exemple :
    Documents\PORTFOLIO_EPREUVE\
@@ -17,7 +17,7 @@ Mohamed Hemamda
 6. Tester chaque rubrique pendant que le Wi-Fi est désactivé :
    - projets Active Directory, VLAN, GLPI et Debian 13
    - missions Tunzini BitLocker et sécurisation FTP/RSH
-   - tableau E4 et fichier Excel
+   - tableau de synthèse E5 et fichier Excel
    - veille Wazuh : recherche, filtres et pop-up
    - CV, PIX et PDF des projets
 7. Copier le dossier décompressé sur une clé USB pour une deuxième sauvegarde.
@@ -48,4 +48,4 @@ IMPORTANT
   de maintenir une connexion le jour de l'épreuve.
 - Les éléments confidentiels de Tunzini ne figurent pas dans ce dossier.
 
-Répertoire principal : https://mohamedfanney.github.io/
+Répertoire principal : https://mohamedhemamda.github.io/
