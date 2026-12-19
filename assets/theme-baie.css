@@ -203,3 +203,12 @@ footer{border-top-color:var(--rule)}
 
 @media print{body{background:#fff}body::before,body::after{display:none}}
 span.pending{color:#7a5200}
+
+/* terminal : barre de titre */
+.terminal .bar{display:flex;align-items:center;gap:7px;padding:11px 16px;border-bottom:1px solid rgba(255,255,255,.16);background:var(--steel)}
+.terminal .bar i{width:11px;height:11px;border-radius:50%;background:#56626a}
+.terminal .bar i:first-child{background:var(--led-warn)}.terminal .bar i:nth-child(2){background:var(--led-ok)}
+.terminal .bar .fname{margin-left:8px;font:500 .8rem var(--f-mono);color:#c7d0ca}
+/* lien d'évitement */
+.skip{position:absolute;left:-999px;top:8px;background:var(--signal);color:var(--ink);padding:8px 14px;border-radius:3px;z-index:99;font-weight:700}
+.skip:focus{left:12px}
