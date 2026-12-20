@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-20T12:16:46.476543Z",
+  "generated_at": "2026-12-20T17:24:24.972542Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-20T12:16:46.476543Z",
+      "checked": "2026-12-20T17:24:24.972542Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-20T12:16:46.476543Z",
+      "checked": "2026-12-20T17:24:24.972542Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-20T12:16:46.476543Z",
+      "checked": "2026-12-20T17:24:24.972542Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -44,7 +44,7 @@
       "description": "",
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVE5IenlqNm0teU9sVTJzaGpleUVkYURpS1VkZ1hJSjZFeks3R1VMOW1ZVTVYN3NrWlhaMzVNT1cweG14YkZGNnQ3Vms1Qm4tWnl4M2V0c1FOeHFTdGZZNUpWODRZSDNtei1KMmVjTmVpU1NoNndfaHVpaFh2dU5xSWJGaWx2VnpiSGlkQS1jYVo5WEZHNEdDeTVmRXpRTkR6ZER3eGtEQ194WTZXR1RYcFFVU0EtWnVKOHNIa0hUQ09ZSzlCemhaVDF5TQ?oc=5",
-      "published": "2026-12-20T11:48:26Z",
+      "published": "2026-12-20T16:18:28Z",
       "category": "email"
     },
     {
@@ -264,6 +264,14 @@
       "category": "email"
     },
     {
+      "title": "Semaine 48 : L’hameçonnage par code d’appareil : Quand des expéditeurs connus se transforment en piège - Bundesamt für Cybersicherheit BACS",
+      "description": "",
+      "source": "Bundesamt für Cybersicherheit BACS",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xZ1ZwNUJURnotWDVERHBfaUkwelpjRnQ3YTNSQXRLdVlwZmdib1dBODhTUlcxNGN6THBGWk5mYzR4TEFtOEtlUEYtLWtSZw?oc=5",
+      "published": "2026-12-01T16:03:01Z",
+      "category": "email"
+    },
+    {
       "title": "MaxOutil : hameçonnage visant ses clients, fuite de données non établie - Fuites Infos",
       "description": "",
       "source": "Fuites Infos",
@@ -336,6 +344,14 @@
       "category": "email"
     },
     {
+      "title": "Faux mail de l’ARS : une campagne de phishing cible les chirurgiens-dentistes - Dentaire365",
+      "description": "",
+      "source": "Dentaire365",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUJYZWZ2MHNaek9FVDhJaTZfQ01rRGFYVTdrLVpNNzJFcnFtaFZxMGdIcjNjbGJld2loaGRka1N6aVBwc1BjVUJvNjRTcUo0UUU0SXpHd0wzellJNDRYRUxfdUFCdUVlV2xyUTNpU2libGZqZ3hPRko4STJzUDllS2pNVEhvWEZaVkFNdm1vcUxZR0pBNVNNdF9Qc2lNUWZZYUpTek0wYndZbWNreHNjSTNhRlU1eXpRV0hnR3NsbTk2eXFSTzNURTVmNmtXVU0?oc=5",
+      "published": "2026-11-16T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "⚠️ Alerte – Campagne de mails frauduleux (phishing) ciblant plus particulièrement les chirurgiens-dentistes et potentiellement les autres professionnels de santé libéraux - Agence régionale de santé Ile-de-France",
       "description": "",
       "source": "Agence régionale de santé Ile-de-France",
@@ -357,6 +373,14 @@
       "source": "ici.fr",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUE13bFVvTXZlZlZKbUthR19IZzF4bVJjRmtLNmNLeHlURENhOWJ1dmVsbm1feVZGcXNLYU5RUDJVcFg0dUdYaFB1M3NTVGVfT1hmMFhUbUtfM1dxa2NYYVlRUmZNRndteFlIaE5OSU9DRjlPOWU1Rl9ZazFETFhMd1plakd6U0FyeDRDVXVPcFozUFlUQ0gyS2tKNTlzdVNNcjVlTmZTZWZUV1BhMjlVSjN5N2dremhZNXItYTlRM3p5RlQxQmsxc1gzWThZQUNNdWVpMUJNalZ1amx3NF83WQ?oc=5",
       "published": "2026-11-06T04:42:08Z",
+      "category": "email"
+    },
+    {
+      "title": "Malvertising et job phishing, à la source du hack de Binance - Silicon.fr",
+      "description": "",
+      "source": "Silicon.fr",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVRzOEtJNl9YbC1DQldhNU42TDRadG9reU1DZXkzYmpFbW5PVkNFeUNCWk0zOXc2Q2lFa3hjMy1NQm94N01YTmxtTzUzYzZBTkN0VmlXRWF1WktMdjVvUlhUQi0tQ2hiUW9CSEREUExKYVVnOFAzVnM4Vnk3UTdYZWNHWGFrZjFDY0HSAY8BQVVfeXFMUG1Dd0VRU1lvWHMxMW9KVmU5dUtUYVZ6QTZ3Y2F3UEM1UWtQdVNLV2RfQ2xvdUM5VWZrUmM0QVg0eWtSUk96WHpPSExWYm5QaGFHWFhTRlNyVTEtU3pHTlFBcTVHUGUxZEZDN3hqVjV1Z0N6enNUeWp4d3Q5WFFISXRIVG1vOFBDeGpZcWdmcFk?oc=5",
+      "published": "2026-11-04T08:00:00Z",
       "category": "email"
     },
     {
@@ -397,6 +421,14 @@
       "source": "La Libre.be",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNT0Y0M2JwYmdBcEJva0hLcDZicW1Dak5HSHFtcTJOQi0wZkdmQ3Q3RkNaR1l3S0RRT2tBVlJKNjd1SUtmVkpTQmZQZU45Y0NLQjluLW5EekZSMndkVk5QWTZQVHdmZFRuMnoxT05YZ1lBWm55TjdTMHFRVjRMRlUybHRXbzh1ZzB0WlBKblc0VW5TWHh2QjBObi1kdDJQbE9JY2lQMUhWUUp4WE1Fc05lOVdtVXZfaE5tZmVVN1NqQkxMOTBKSEs0UTZoMFc2d0JXdGJMZDcyc0d1dDlVVEpvQUYxNFlPU0N2ZWlVV2FNWmZ3TXZKcmJEcHFBQ3RneFR6VkZsM0VNeEptdVljcFE5c0E5ZkVvYVZiQTRpZnNXX2ZDeEpqZXZTLVV6TU8xckdLck1qM0d3?oc=5",
       "published": "2026-10-19T07:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "« Hameçonnage, piratage, escroquerie… Personne n’est à l’abri » : dans l’Orne, une journée dédiée à la cybersécurité - Ouest-France",
+      "description": "",
+      "source": "Ouest-France",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMDJyQUdjSUNkRDFfNEZUOUU1TkdoSlRNclVPSjV1S0ctYkdiaTFzamE4WVFYMFpXWmk3TUF4aE84S055bUZ4SDc4WUsteThHSWpha2E1MVhvek9GYlFkZFYzNGRBTjd1MHhUVjBtcmxtY0FJYnBuejY0Ni1oX3A1OGc5V2ZmbW1pNmJTbC1ucWpqR0NEZHhPcG56VzNFZG5hX3RLMW1GSGRwZGFIWGFENUhyM0hNMVBSSzRiYnB5ZHZLLUY0T2ZmWTFlOE9sY1B0RjRZMW9xZDJmWE5MY0tuOENmdE5zUkZNS2xNWXdBcU9hSjNzNTNLajU4SlJpR2cwUVBkMGxNWUJGdTlFazViNW1qMzdOeTFS?oc=5",
+      "published": "2026-10-16T07:00:00Z",
       "category": "email"
     },
     {
@@ -485,38 +517,6 @@
       "source": "Agence régionale de santé PACA",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFJam1RVkpWcUx4N2daUmVVMTJSZU1qb1YwdWI5RWR6emNTRGN1RThFZ3hhZTdFS1hrbGxJX2hmdGJ1VlZRa1RnUElwekpIcXZaanU3RFN6T1hoQkluenNJSzlSVWV1TXZGSG5rSW9DMVJaenpKWHlGUmkwcDROSHZaQWNwRDhmb2gtQUNtend2SUZrT0JBNzMzM2JVcVFncERTREdoWGgza3k0SVA4YnpMT3BLdDlvc0hjZw?oc=5",
       "published": "2026-07-23T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Remboursement d’impôt : attention aux tentatives d’hameçonnage - Cybermalveillance.gouv.fr",
-      "description": "",
-      "source": "Cybermalveillance.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGJEa3I5SUhkcF9wbW85Y2RYaDk2LXBfOEd5RkpISWNOaDdBN2d1TDFGakJCMXFtWThwVGhSdzJXbW5rVElUaDd3c0FBR2liVm9JNEJEMDZORXJvVWRhXzFtWTBHc0pwSkh0X0h4N3gtX2dMYm9nUkk5SUF4T05xUkpWSFdCQktIY19ZZWUyVi05UDVQY1hFZ2RyWGlKclk?oc=5",
-      "published": "2026-07-15T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Nouvelle tentative d'hameçonnage - MAJ 03/06/2026 - loire gouv",
-      "description": "",
-      "source": "loire gouv",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDFSMjQwUnpuQTB4ZGYxWkhobXI4LVUwbC1nQl94ZXFzMnVvU3RJNnVteUdCcHI2ZThtSHNEM3hoNlFuTS1RazZXdk9jcjZRYmlZSnBLM2ppMjk4Wk5fUFZLVjBELVM5b212VVBiOFRUOWdJZXozczNDa3VPVUZyeXVkYjlrWi1nTHQyNG1XZE9CVmE2Mm9pV3RaTGVuY3ZEdnFPZUlPMUF3YTI4eGI4ZWpiZ1FaXzljU0F3YTNMQ3Q4UlZEUE9tb01kdHZuYmprSmFBeHRpVDBoZlM4QXU2aEJTYkJoR3BteTRJMmVqbmlhWGFrTy1nS3FySGF2QXNxQzZ5Z2plRWxHdw?oc=5",
-      "published": "2026-06-03T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "L’hameçonnage (« phishing ») en 2025 : une menace omniprésente, massive et diversifiée - Cybermalveillance.gouv.fr",
-      "description": "",
-      "source": "Cybermalveillance.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEZDLWZFd1BkNnJYSWlCZGRTMUJaQjdVQXRwMWJpbTFKVm50VE5pU1l4UmVRSFlTOUVwUHd5VW0tZDU3ZGZEbWd3U2I1QVd6OWRiMlZicUJ3UG9EdC1ZaFFMQnJDb094Yi1wYmFvMVVnVE9qMTh3TnRRdGdNYk5EbjlxNzVSb3g2QjFLcmhYVDRiRDdyUDJz?oc=5",
-      "published": "2026-06-01T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Opération Cactus 2026 : une action nationale de sensibilisation face au hameçonnage (phishing) - Cybermalveillance.gouv.fr",
-      "description": "",
-      "source": "Cybermalveillance.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGJ1eHJoQk5ERWJFM0VvTEhJSE1hcG5CLVVnOWlENVdLa1NLY3pIYmhvMHdmQXBIU0FtRWZFOFZGSTNxVXgtUXp5UXpPLXQyNzVJLVJjX043QmE3cG4xd1Nnc3FSakticG1UZnRnSlV6eVNRbmlCbTZ0WU9jMmUtUXZWZFVRd0M2Ml9nMEVkWHRxcWNSXzNKLVdLUkg?oc=5",
-      "published": "2026-04-03T07:00:00Z",
       "category": "email"
     }
   ]
