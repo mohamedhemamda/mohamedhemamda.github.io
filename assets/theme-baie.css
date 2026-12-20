@@ -417,3 +417,4 @@ html[data-theme="rouge"]{--signal:#ff5f52;--signal-deep:#c93a2f;--signal-soft:#f
 @media(max-width:420px){.projectgrid{padding:0 20px}.projectcard{padding-left:56px;padding-right:16px}.projectcard::before{width:40px}.projectcard h3{margin-right:0}.projectcard .cat{max-width:100%;white-space:normal}.projectcard::after{display:none}}
 .projectcard .tags{flex-wrap:wrap}.projectcard .tag{white-space:normal;max-width:100%}
 .projectcard .project-open{max-width:100%;white-space:normal}
+.statnote{max-width:980px;margin:0 auto;padding:18px 24px 30px;font:500 .78rem var(--f-mono);color:var(--ink-2);text-align:center}
