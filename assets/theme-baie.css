@@ -408,3 +408,6 @@ html[data-theme="rouge"]{--signal:#ff5f52;--signal-deep:#c93a2f;--signal-soft:#f
 .job__grid--one{grid-template-columns:1fr}
 .certframe--rev{grid-template-columns:1fr 1.25fr}.certframe--rev .certframe__doc{order:2}
 @media(max-width:820px){.job--small{grid-template-columns:1fr}.certframe--rev{grid-template-columns:1fr}.certframe--rev .certframe__doc{order:0}.job{grid-template-columns:1fr}}
+
+.mypart{margin:18px 0;padding:14px 18px;border:2px solid var(--ink);border-left:8px solid var(--signal);background:var(--panel-face)}
+.mypart h3{margin:0 0 6px;font:800 1rem var(--f-head)}.mypart p{margin:4px 0;font-size:.93rem;line-height:1.55}
