@@ -15,3 +15,4 @@
 @media(prefers-reduced-motion:reduce){.projectcard a.project-open{transition:none;}}
 .projectgrid>*{min-width:0}
 @media(max-width:700px){.projectgrid{grid-template-columns:minmax(0,1fr)!important}.projectcard li{overflow-wrap:anywhere}}
+html,body{overflow-x:clip}
