@@ -253,10 +253,10 @@
   .projectcard a.project-open span{font-size:1.05rem;color:#0b3e37;}
   @media(prefers-reduced-motion:reduce){.projectcard a.project-open{transition:none;}}
 </style>
-<link rel="stylesheet" href="assets/document-popup.css"><script defer src="assets/document-popup.js"></script>
+<link rel="stylesheet" href="assets/document-popup.css"><script defer src="assets/minimap.js"></script><script defer src="assets/document-popup.js"></script>
 <script defer src="data/veille-offline.js"></script><script defer src="assets/veille.js"></script>
 <link rel="stylesheet" href="assets/theme-baie.css">
-</head>
+<script src="assets/palette.js"></script></head>
 <body>
 <a class="skip" href="#about">Aller au contenu</a>
   <nav class="site-nav" id="siteNav" aria-label="Navigation principale">
@@ -287,6 +287,7 @@
     </div>
     <div class="navright">
       <a class="iconbtn" href="https://github.com/mohamedhemamda/mohamedhemamda.github.io/archive/refs/heads/main.zip" download title="Télécharger le portfolio hors ligne (ZIP)" aria-label="Télécharger le portfolio hors ligne (ZIP)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></a>
+      <div class="palette" role="group" aria-label="Palette de couleurs"><button type="button" data-p="jaune" style="--c:#f2c200" title="Noir et jaune" aria-label="Noir et jaune"></button><button type="button" data-p="aqua" style="--c:#2cc4d8" title="Noir et aqua" aria-label="Noir et aqua"></button><button type="button" data-p="rouge" style="--c:#ff5f52" title="Noir et rouge" aria-label="Noir et rouge"></button></div>
       <div class="langtoggle" role="group" aria-label="Langue du portfolio">
         <button type="button" data-lang="fr" class="active" aria-pressed="true">FR</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -331,7 +332,6 @@
   <section class="about" id="about">
     <div style="text-align:center">
       <div class="section-kicker" data-i18n="about.kicker">À PROPOS</div>
-      <h2 data-i18n="about.h2">Une administration <span class="hl">fiable, sécurisée</span>, opérationnelle</h2>
     </div>
     <div class="aboutcv">
       <div class="aboutcv__text">
@@ -411,25 +411,21 @@
       <div class="section-kicker" data-i18n="exp.kicker">EXPÉRIENCE</div>
       <h2 data-i18n="exp.h2">Mon <span class="hl">parcours</span> professionnel</h2>
     </div>
-    <div class="timeline">
-      <div class="tlitem">
-        <div class="date" data-i18n="exp1.date">Janvier 2026 — Aujourd'hui</div>
+    <article class="job">
+      <aside class="job__id">
+        <span class="job__date" data-i18n="exp1.date">Janvier 2026 — Aujourd'hui</span>
         <h3 data-i18n="exp1.title">Apprenti Support Informatique</h3>
-        <div class="org">Tunzini · Nanterre</div>
-        <ul data-i18n="exp1.list"><li>Support N1/N2 des collaborateurs : tickets GLPI, incidents matériels et logiciels</li><li>Gestion des comptes et des accès dans Active Directory et l'IAM</li><li>Déploiement de postes Windows 11 (image maître, Rufus, HP Image Assistant) et brassage / Wi-Fi Cisco</li><li>Désactivation de FTP et RSH sur les photocopieurs et traceurs</li><li>Sessions de sensibilisation au phishing, smishing, vishing et quishing</li><li>Reconditionnement de matériel pour une association partenaire</li></ul>
-        <div class="tags"><span class="tag">Active Directory</span><span class="tag">Windows</span><span class="tag">GLPI</span><span class="tag" data-i18n="exp1.tag3">Support N1</span></div>
+        <p class="job__org">Tunzini · Nanterre</p>
+        <div class="tags"><span class="tag">Active Directory</span><span class="tag">Windows</span><span class="tag">GLPI</span><span class="tag">IAM</span></div>
+      </aside>
+      <div class="job__grid">
+        <section class="job__block"><h4 data-i18n="exp.d1">Support</h4><ul data-i18n="exp.d1.l"><li>Support N1/N2 : tickets GLPI, incidents matériels et logiciels</li><li>Reconditionnement de matériel pour une association partenaire</li></ul></section>
+        <section class="job__block"><h4 data-i18n="exp.d2">Comptes et accès</h4><ul data-i18n="exp.d2.l"><li>Création, modification et retrait de comptes dans Active Directory et l’IAM</li><li>Droits selon le principe du moindre privilège</li></ul></section>
+        <section class="job__block"><h4 data-i18n="exp.d3">Postes et réseau</h4><ul data-i18n="exp.d3.l"><li>Postes Windows 11 : image maître, Rufus, HP Image Assistant</li><li>Brassage en baie et bornes Wi-Fi Cisco</li></ul></section>
+        <section class="job__block"><h4 data-i18n="exp.d4">Sécurité</h4><ul data-i18n="exp.d4.l"><li>Désactivation de FTP et RSH sur photocopieurs et traceurs</li><li>Sessions de sensibilisation : phishing, smishing, vishing, quishing</li></ul></section>
       </div>
-      <div class="tlitem">
-        <div class="date" data-i18n="exp2.date">Novembre 2020</div>
-        <h3 data-i18n="exp2.title">Stage d'observation</h3>
-        <div class="org">École Robespierre · Nanterre</div>
-        <ul data-i18n="exp2.list">
-          <li>Découverte du fonctionnement d'un établissement scolaire</li>
-          <li>Observation du travail administratif</li>
-          <li>Assistance à l'organisation des activités de l'école</li>
-        </ul>
-      </div>
-    </div>
+    </article>
+    <p class="job__before"><b data-i18n="exp2.date">Novembre 2020</b> · <span data-i18n="exp2.title">Stage d'observation</span> · École Robespierre, Nanterre</p>
   </section>
 
   <section class="about" id="projects">
@@ -437,142 +433,38 @@
       <div class="section-kicker" data-i18n="proj.kicker">PROJETS</div>
       <h2 data-i18n="proj.h2">Des infrastructures <span class="hl">montées de A à Z</span></h2>
     </div>
-    <p style="text-align:center;margin:18px 0 26px"><a class="project-open" href="projets/architecture-projets.html" style="display:inline-flex;gap:8px;padding:11px 18px;text-decoration:none"><span aria-hidden="true">◧</span> Explorer la maquette 3D de l'infrastructure</a></p>
-    <div class="projectgrid">
-      <div class="projectcard">
-        <span class="cat" data-i18n="proj1.cat">Infrastructure</span>
-        <h3 data-i18n="proj1.title">Déploiement Active Directory — domaine esup.local</h3>
-        <p data-i18n="proj1.desc">Mise en place complète d'un contrôleur de domaine Windows Server, de la VM jusqu'à la politique de sécurité : création du domaine, gestion des utilisateurs et groupes par import PowerShell, GPO de sécurité et plan d'audit.</p>
-        <ul class="steps" data-i18n="proj1.steps">
-          <li>Installation de Windows Server 2019 sur VM VirtualBox (4 Go RAM, 2 vCPU)</li>
-          <li>Promotion en contrôleur de domaine (domaine esup.local, NetBIOS ESUP)</li>
-          <li>Création des unités d'organisation, groupes et import CSV des utilisateurs via PowerShell</li>
-          <li>GPO de sécurité : politique de mots de passe, verrouillage d'écran, authentification à deux facteurs</li>
-          <li>Plan d'audit des événements de sécurité et veille sur Microsoft Defender for Identity</li>
+    <div class="infra">
+      <figure class="infra__map">
+        <div data-infra-map="all"></div>
+        <figcaption data-i18n="infra.cap">La plateforme de l’épreuve E6 : un hôte Proxmox, un pare-feu pfSense, quatre VLAN et une salle de formation.</figcaption>
+      </figure>
+      <div class="infra__side">
+        <ul class="infra__nums">
+          <li><b>13</b><span data-i18n="infra.vm">machines virtuelles</span></li>
+          <li><b>4</b><span data-i18n="infra.vlan">VLAN de sécurité</span></li>
+          <li><b>6</b><span data-i18n="infra.proj">projets réalisés</span></li>
         </ul>
-        <div class="tags">
-          <span class="tag">Windows Server 2019</span><span class="tag">Active Directory</span><span class="tag">GPO</span><span class="tag">PowerShell</span><span class="tag">DNS</span><span class="tag">VirtualBox</span>
+        <div class="infra__btns">
+          <a class="btn grad" href="projets.html" data-i18n="infra.all">Voir les 6 projets</a>
+          <a class="btn ghost" href="projets/architecture-projets.html" data-i18n="infra.3d">◧ Maquette 3D</a>
         </div>
-        <a class="project-open" href="projets/active-directory.html" data-document-popup data-document-title="Déploiement Active Directory" data-i18n="proj.open" aria-label="Voir Déploiement Active Directory en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
-      </div>
-      <div class="projectcard">
-        <span class="cat" data-i18n="proj2.cat">Réseau</span>
-        <h3 data-i18n="proj2.title">Réseau VLAN — Cabinet Comptafinance (niveau débutant)</h3>
-        <p data-i18n="proj2.desc">Conception sur Cisco Packet Tracer du réseau d'un cabinet comptable : deux services isolés dans leur VLAN, un serveur DHCP et une imprimante partagée accessible depuis les deux.</p>
-        <ul class="steps" data-i18n="proj2.steps">
-          <li>Création des VLAN 10 (Accueil) et 20 (Gestion) sur le switch, avec un lien trunk vers le routeur</li>
-          <li>Routage inter-VLAN par sous-interfaces du routeur (192.168.10.1 et 192.168.20.1)</li>
-          <li>Serveur DHCP avec un pool par VLAN pour l'attribution automatique des adresses IP</li>
-          <li>Imprimante partagée accessible depuis les deux services</li>
-          <li>Tests de ping inter-VLAN et vers l'imprimante : 0 % de perte</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN 802.1Q</span><span class="tag">DHCP</span><span class="tag">Routage inter-VLAN</span><span class="tag">Cisco IOS (CLI)</span>
-        </div>
-        <a class="project-open" href="projets/vlan-comptafinance.html" data-document-popup data-document-title="Réseau VLAN – Comptafinance" data-i18n="proj.open" aria-label="Voir Réseau VLAN – Comptafinance en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
-      </div>
-      <div class="projectcard">
-        <span class="cat" data-i18n="proj3.cat">Réseau</span>
-        <h3 data-i18n="proj3.title">Réseau multiservices — Société StratAdvise (niveau intermédiaire)</h3>
-        <p data-i18n="proj3.desc">Réseau de trois départements (RH, Finances, IT) isolés en VLAN, avec des serveurs DHCP, DNS, HTTP et SNMP, un contrôle d'accès par ACL et une simulation de panne avec résolution.</p>
-        <ul class="steps" data-i18n="proj3.steps">
-          <li>Trois VLAN (RH, Finances, IT) et routage inter-VLAN par sous-interfaces dot1q</li>
-          <li>Quatre serveurs dans le VLAN IT : DHCP (3 pools), DNS, HTTP (site www.stratadvise.com) et SNMP</li>
-          <li>ACL étendue : RH et Finances isolés l'un de l'autre, accès aux serveurs IT conservé</li>
-          <li>Simulation d'un port coupé, diagnostic avec show interfaces puis remise en service (no shutdown)</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN</span><span class="tag">ACL</span><span class="tag">DHCP / DNS / HTTP</span><span class="tag">SNMP</span><span class="tag">Assisté par IA</span>
-        </div>
-        <a class="project-open" href="projets/vlan-stratadvise.html" data-document-popup data-document-title="Réseau – StratAdvise" data-i18n="proj.open" aria-label="Voir Réseau – StratAdvise en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
-      </div>
-      <div class="projectcard">
-        <span class="cat">Services informatiques · GLPI</span>
-        <h3>Installation de GLPI 11 sur Debian 12</h3>
-        <p>Déploiement de GLPI dans VirtualBox : Debian 12, Apache2, MariaDB, PHP, serveur SSH et configuration de l'accès à l'interface web.</p>
-        <ul class="steps">
-          <li>Installation de la VM et des services nécessaires à GLPI</li>
-          <li>Configuration du VirtualHost Apache et de la base MariaDB</li>
-          <li>Tests HTTP 200 OK, connexion à GLPI et résolution d'incidents</li>
-        </ul>
-        <div class="tags"><span class="tag">GLPI 11</span><span class="tag">Debian 12</span><span class="tag">VirtualBox</span><span class="tag">Apache</span><span class="tag">MariaDB</span></div>
-        <a class="project-open" href="projets/glpi-debian12.html" data-document-popup data-document-title="GLPI 11 sur Debian 12" aria-label="Voir le projet GLPI en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
-      </div>
-      <div class="projectcard">
-        <span class="cat" data-i18n="proj4.cat">Infrastructure · E6 · 2e année</span>
-        <h3 data-i18n="proj4.title">Salle de formation E6 — VMware vers Proxmox</h3>
-        <p data-i18n="proj4.desc">Déploiement de deux VM Debian 13 : DHCP, BIND9, OpenLDAP, Samba, Apache/GLPI et supervision Bash/cron. Sauvegarde avec restauration testée sous VMware, puis migration et recette sous Proxmox.</p>
-        <ul class="steps" data-i18n="proj4.steps"><li>Installation initiale sous VMware et sauvegarde automatisée avec rétention de sept jours</li><li>Migration des deux VM vers Proxmox, correction des interfaces réseau et validation des services</li><li>Isolation sur un réseau dédié pfSense ; tests des droits, du DNS et de la connectivité</li></ul>
-        <div class="tags"><span class="tag">Debian 13</span><span class="tag">VMware</span><span class="tag">Proxmox VE</span><span class="tag">pfSense</span><span class="tag">BIND9</span><span class="tag">OpenLDAP</span><span class="tag">Samba</span><span class="tag">GLPI</span><span class="tag">Bash / cron</span></div>
-        <a class="project-open" href="projets/salle-formation-e6.html" data-document-popup data-document-title="Salle de formation E6 — VMware vers Proxmox" data-i18n="proj.open" aria-label="Voir Salle de formation E6 — VMware vers Proxmox en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
-      </div>
-      <div class="projectcard">
-        <span class="cat" data-i18n="proj5.cat">Infrastructure · Sécurité · E6</span>
-        <h3 data-i18n="proj5.title">Mise en conformité de la plateforme d’examen</h3>
-        <p data-i18n="proj5.desc">Infrastructure de 11 VM sur Proxmox : segmentation VLAN, Active Directory, services collaboratifs, supervision, haute disponibilité applicative et sauvegardes PBS.</p>
-        <ul class="steps" data-i18n="proj5.steps"><li>Quatre VLAN et règles pfSense, accès selon le moindre privilège</li><li>AD DS, GPO, GLPI, Nextcloud, Zabbix et automatisation Ansible</li><li>Bascule VIP HAProxy/Keepalived testée ; PBS opérationnel, restauration de VM à documenter</li></ul>
-        <div class="tags"><span class="tag">Proxmox VE</span><span class="tag">pfSense</span><span class="tag">Active Directory</span><span class="tag">VLAN</span><span class="tag">Nextcloud</span><span class="tag">GLPI</span><span class="tag">Zabbix</span><span class="tag">HAProxy</span><span class="tag">Keepalived</span><span class="tag">Ansible</span><span class="tag">PBS</span></div>
-        <a class="project-open" href="projets/mise-en-conformite-e6.html" data-document-popup data-document-title="Mise en conformité de la plateforme d’examen" data-i18n="proj.open" aria-label="Voir Mise en conformité de la plateforme d’examen en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
       </div>
     </div>
   </section>
 
 <section class="about" id="missions">
   <div style="text-align:center">
-    <div class="section-kicker">ALTERNANCE · TUNZINI</div>
-    <h2>Mes réalisations <span class="hl">professionnelles</span></h2>
-    <p style="max-width:750px;margin:14px auto 24px;color:var(--dim)">Exemples d'interventions techniques réalisées dans le cadre de mon alternance. Les éléments internes et les captures contenant des identifiants sensibles ne sont pas diffusés.</p>
+    <div class="section-kicker" data-i18n="mis.kicker">ALTERNANCE · TUNZINI</div>
+    <h2 data-i18n="mis.h2">Mes réalisations <span class="hl">professionnelles</span></h2>
   </div>
-  <div class="projectgrid">
-    <div class="projectcard">
-      <span class="cat">Administration Windows · Sécurité</span>
-      <h3>Jonction hybride et récupération BitLocker</h3>
-      <p>Intégration de postes au domaine, préparation à Microsoft Entra ID et résolution d'un incident BitLocker grâce à une clé de récupération obtenue par un accès IAM autorisé.</p>
-      <ul class="steps">
-        <li>Jonction au domaine et intégration hybride de postes Windows</li>
-        <li>Contrôle du chiffrement BitLocker et de la sauvegarde de clé dans Entra ID</li>
-        <li>Déverrouillage d'un poste bloqué par une demande de récupération BitLocker</li>
-      </ul>
-      <div class="tags"><span class="tag">Active Directory</span><span class="tag">Microsoft Entra ID</span><span class="tag">Intune</span><span class="tag">BitLocker</span><span class="tag">IAM</span></div>
-      <a class="project-open" href="missions/jonction-hybride-bitlocker.html" data-document-popup data-document-title="Mission en entreprise – Jonction hybride et BitLocker" aria-label="Voir la mission Jonction hybride et BitLocker en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
-    </div>
-    <div class="projectcard">
-      <span class="cat">Sécurité réseau · Équipements d'impression</span>
-      <h3>Désactivation FTP/RSH sur photocopieurs et traceurs</h3>
-      <p>Accès aux interfaces d'administration via l'adresse IP, authentification administrateur et désactivation des protocoles FTP et RSH dans les paramètres de sécurité réseau.</p>
-      <ul class="steps">
-        <li>Connexion autorisée à l'interface web de plusieurs équipements</li>
-        <li>Accès aux paramètres de configuration et de sécurité réseau</li>
-        <li>Désactivation de FTP et RSH pour réduire la surface d'attaque</li>
-      </ul>
-      <div class="tags"><span class="tag">Sécurité réseau</span><span class="tag">FTP</span><span class="tag">RSH</span><span class="tag">Photocopieurs</span><span class="tag">Traceurs</span></div>
-      <a class="project-open" href="missions/securisation-photocopieurs-ftp-rsh.html" data-document-popup data-document-title="Mission en entreprise – Sécurisation des photocopieurs" aria-label="Voir la fiche sécurisation FTP RSH en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
-    </div>
-    <div class="projectcard">
-      <span class="cat">Infrastructure · Sécurité</span>
-      <h3>Refonte Active Directory, sauvegardes et plan de salle serveur</h3>
-      <p>Assainissement des groupes AD, mise en place et contrôle des sauvegardes, relevé du brassage de la salle serveur et réduction de la surface d’attaque des postes.</p>
-      <ul class="steps"><li>Audit et nettoyage des groupes, droits par profil métier</li><li>Installation en rack et contrôle des serveurs de sauvegarde</li><li>Plan de brassage et schéma réseau de la salle serveur</li><li>Sensibilisation aux risques de phishing</li></ul>
-      <div class="tags"><span class="tag">Active Directory</span><span class="tag">Sauvegardes</span><span class="tag">Brassage</span><span class="tag">Sensibilisation</span></div>
-      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f1" data-document-popup data-document-title="Fiche de réalisation – Refonte AD et sauvegardes" aria-label="Voir la fiche : Refonte Active Directory, sauvegardes et plan de salle serveur en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
-    </div>
-    <div class="projectcard">
-      <span class="cat">Parc informatique · Projet</span>
-      <h3>Renouvellement et remastérisation du parc Windows 11</h3>
-      <p>Planification par vagues, image système à jour, préparation des postes des nouveaux arrivants, recette avant remise et recyclage responsable du matériel.</p>
-      <ul class="steps"><li>Recensement des postes par ancienneté et version d’OS</li><li>Remastérisation Windows 11 et cahier de recettes</li><li>Remise en main propre et contrôle de fonctionnement</li><li>Fin de vie : reconditionnement et effacement sécurisé</li></ul>
-      <div class="tags"><span class="tag">Windows 11</span><span class="tag">Remastérisation</span><span class="tag">Recette</span><span class="tag">RSE</span></div>
-      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f2" data-document-popup data-document-title="Fiche de réalisation – Renouvellement du parc" aria-label="Voir la fiche : Renouvellement et remastérisation du parc Windows 11 en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
-    </div>
-    <div class="projectcard">
-      <span class="cat">Développement · Support applicatif</span>
-      <h3>Outils internes en Python et formulaires de demande</h3>
-      <p>Application d’inventaire et de suivi des mouvements, reprise d’un outil de calcul existant, formulaires de demande structurés et support sur les outils décisionnels.</p>
-      <ul class="steps"><li>Inventaire et mouvements de matériel, avec données minimales (RGPD)</li><li>Analyse et reprise du code d’un outil existant, tests de calcul</li><li>Formulaires par type de demande, champs obligatoires</li><li>Diagnostic des erreurs d’extraction côté BI</li></ul>
-      <div class="tags"><span class="tag">Python</span><span class="tag">Inventaire</span><span class="tag">Formulaires</span><span class="tag">BI</span></div>
-      <a class="project-open" href="missions/fiches-realisation-professionnelle.html#f3" data-document-popup data-document-title="Fiche de réalisation – Outils internes en Python" aria-label="Voir la fiche : Outils internes en Python et formulaires de demande en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir la fiche professionnelle</a>
-    </div>
-  </div>
+  <ol class="reals">
+    <li><a href="realisations.html#r1"><span class="reals__n">01</span><span>Jonction hybride et récupération BitLocker</span><i aria-hidden="true">→</i></a></li>
+    <li><a href="realisations.html#r2"><span class="reals__n">02</span><span>Désactivation FTP/RSH sur photocopieurs et traceurs</span><i aria-hidden="true">→</i></a></li>
+    <li><a href="realisations.html#r3"><span class="reals__n">03</span><span>Refonte Active Directory, sauvegardes et plan de salle serveur</span><i aria-hidden="true">→</i></a></li>
+    <li><a href="realisations.html#r4"><span class="reals__n">04</span><span>Renouvellement et remastérisation du parc Windows 11</span><i aria-hidden="true">→</i></a></li>
+    <li><a href="realisations.html#r5"><span class="reals__n">05</span><span>Outils internes et formulaires de demande</span><i aria-hidden="true">→</i></a></li>
+  </ol>
+  <p style="text-align:center;margin-top:26px"><a class="btn grad" href="realisations.html" data-i18n="mis.all">Voir les 5 réalisations</a></p>
 </section>
 
 <section class="about" id="tableau">
@@ -757,6 +649,7 @@ const i18n = {
     'proj3.desc':"Réseau de trois départements (RH, Finances, IT) isolés en VLAN, avec des serveurs DHCP, DNS, HTTP et SNMP, un contrôle d'accès par ACL et une simulation de panne avec résolution.",
     'proj3.steps':"<li>Trois VLAN (RH, Finances, IT) et routage inter-VLAN par sous-interfaces dot1q</li><li>Quatre serveurs dans le VLAN IT : DHCP (3 pools), DNS, HTTP (site www.stratadvise.com) et SNMP</li><li>ACL étendue : RH et Finances isolés l'un de l'autre, accès aux serveurs IT conservé</li><li>Simulation d'un port coupé, diagnostic avec show interfaces puis remise en service (no shutdown)</li>",
     'nav.missions':'Missions','facts.now':'En poste','facts.now.v':'Apprenti chez Tunzini · depuis janvier 2026','facts.school':'En formation','facts.next':'Je cherche','facts.next.v':'Une alternance Bac+3 dès septembre 2027','about.cv.view':'Voir mon CV','about.cv.dl':'↓ Télécharger (PDF)','path.now':'en cours','path.next.h':'Cycle Bac+3 en alternance','path.next.p':'Je vise une formation en cloud et cybersécurité, en alternance, pour continuer à pratiquer en entreprise.','path.next.flag':'objectif','legend.ok':'pratiqué','legend.warn':'notions','lang.label':'Langues','tag.wifi':'Wi-Fi Cisco · brassage','tag.sensib':'Sensibilisation phishing','tab.kicker':'BTS SIO SISR · SESSION 2027','tab.h2':'Mon tableau de <span class="hl">synthèse</span>','tab.p':"Tableau de synthèse des réalisations professionnelles de l'épreuve E5, selon le référentiel du BTS SIO. À consulter dans une fenêtre ou à télécharger.",'tab.open':'▣ Consulter le tableau','tab.dl':'↓ Télécharger (.xlsx)','cert.meta':'Certification du numérique, délivrée le 28/03/2024.','cert.popup2':"Ouvrir l'attestation",
+    'exp.d1':'Support','exp.d1.l':'<li>Support N1/N2 : tickets GLPI, incidents matériels et logiciels</li><li>Reconditionnement de matériel pour une association partenaire</li>','exp.d2':'Comptes et accès','exp.d2.l':'<li>Création, modification et retrait de comptes dans Active Directory et l’IAM</li><li>Droits selon le principe du moindre privilège</li>','exp.d3':'Postes et réseau','exp.d3.l':'<li>Postes Windows 11 : image maître, Rufus, HP Image Assistant</li><li>Brassage en baie et bornes Wi-Fi Cisco</li>','exp.d4':'Sécurité','exp.d4.l':'<li>Désactivation de FTP et RSH sur photocopieurs et traceurs</li><li>Sessions de sensibilisation : phishing, smishing, vishing, quishing</li>','infra.cap':'La plateforme de l’épreuve E6 : un hôte Proxmox, un pare-feu pfSense, quatre VLAN et une salle de formation.','infra.vm':'machines virtuelles','infra.vlan':'VLAN de sécurité','infra.proj':'projets réalisés','infra.all':'Voir les 6 projets','infra.3d':'◧ Maquette 3D','mis.kicker':'ALTERNANCE · TUNZINI','mis.h2':'Mes réalisations <span class="hl">professionnelles</span>','mis.all':'Voir les 5 réalisations',
     'term.kicker':'POUR LES CURIEUX','term.h2':'Un <span class="hl">terminal</span> caché',
     'term.sub':'Tape une commande. Essaie "help" pour commencer.',
     'term.welcome':'Bienvenue. Tape "help" pour voir les commandes disponibles.'
@@ -810,6 +703,7 @@ const i18n = {
     'proj3.desc':"Network for three departments (HR, Finance, IT) isolated in VLANs, with DHCP, DNS, HTTP and SNMP servers, ACL-based access control and a simulated outage with troubleshooting.",
     'proj3.steps':"<li>Three VLANs (HR, Finance, IT) with inter-VLAN routing through dot1q sub-interfaces</li><li>Four servers in the IT VLAN: DHCP (3 pools), DNS, HTTP (www.stratadvise.com site) and SNMP</li><li>Extended ACL: HR and Finance isolated from each other, IT servers still reachable</li><li>Simulated a shut-down port, diagnosed it with show interfaces, then restored it (no shutdown)</li>",
     'nav.missions':'Missions','facts.now':'Current role','facts.now.v':'Apprentice at Tunzini · since January 2026','facts.school':'Studying','facts.next':'Looking for','facts.next.v':'A work-study Bachelor-level programme from September 2027','about.cv.view':'View my CV','about.cv.dl':'↓ Download (PDF)','path.now':'ongoing','path.next.h':'Work-study Bachelor-level programme','path.next.p':'I am aiming for a cloud and cybersecurity programme, work-study, to keep practising in a company.','path.next.flag':'goal','legend.ok':'hands-on','legend.warn':'basics','lang.label':'Languages','tag.wifi':'Cisco Wi-Fi · patching','tag.sensib':'Phishing awareness','tab.kicker':'BTS SIO SISR · 2027 SESSION','tab.h2':'My <span class="hl">summary table</span>','tab.p':'Summary table of professional achievements for the E5 exam, following the BTS SIO framework. View it in a window or download it.','tab.open':'▣ View the table','tab.dl':'↓ Download (.xlsx)','cert.meta':'Digital skills certification, issued 28/03/2024.','cert.popup2':'Open the certificate',
+    'exp.d1':'Support','exp.d1.l':'<li>Level 1/2 support: GLPI tickets, hardware and software incidents</li><li>Hardware refurbishing for a partner non-profit</li>','exp.d2':'Accounts and access','exp.d2.l':'<li>Creating, changing and removing accounts in Active Directory and IAM</li><li>Rights based on the least-privilege principle</li>','exp.d3':'Workstations and network','exp.d3.l':'<li>Windows 11 workstations: master image, Rufus, HP Image Assistant</li><li>Rack patching and Cisco Wi-Fi access points</li>','exp.d4':'Security','exp.d4.l':'<li>Disabling FTP and RSH on copiers and plotters</li><li>Awareness sessions: phishing, smishing, vishing, quishing</li>','infra.cap':'The E6 platform: a Proxmox host, a pfSense firewall, four VLANs and a training room.','infra.vm':'virtual machines','infra.vlan':'security VLANs','infra.proj':'projects completed','infra.all':'See the 6 projects','infra.3d':'◧ 3D model','mis.kicker':'WORK-STUDY · TUNZINI','mis.h2':'My <span class="hl">professional</span> achievements','mis.all':'See the 5 achievements',
     'term.kicker':'FOR THE CURIOUS','term.h2':'A hidden <span class="hl">terminal</span>',
     'term.sub':'Type a command. Try "help" to get started.',
     'term.welcome':'Welcome. Type "help" to see available commands.'
