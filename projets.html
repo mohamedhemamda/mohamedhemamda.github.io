@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets – Mohamed Hemamda</title>
+<meta name="description" content="Active Directory, VLAN, GLPI, salle de formation Debian et plateforme Proxmox de l’épreuve E6. Chaque fiche s’ouvre dans une fenêtre avec les détails, les captures et les preuves.">
+<link rel="stylesheet" href="assets/projects.css"><link rel="stylesheet" href="assets/theme-baie.css"><link rel="stylesheet" href="assets/document-popup.css">
+<style>
+*{margin:0;box-sizing:border-box}body{font-family:var(--f-body);line-height:1.6}
+body>header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px max(5vw,44px)}
+body>header a{text-decoration:none;font:700 .95rem var(--f-head)}body>header .who{font:600 .8rem var(--f-mono);color:#c7d0ca}
+main{max-width:1040px;margin:0 auto;padding:46px max(5vw,44px) 80px}
+.lead{max-width:62ch;color:var(--ink-2);margin:14px 0 0;font-size:1.05rem}
+h1{font:900 clamp(2rem,5vw,3rem)/1.05 var(--f-head);font-stretch:112%;margin-top:14px;text-wrap:balance}
+.extra{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+</style><script src="assets/palette.js"></script></head>
+<body>
+<header><a href="index.html#projects">← Retour à l’accueil</a><span class="who">MOHAMED HEMAMDA · BTS SIO SISR</span></header>
+<main>
+<span class="section-kicker">PROJETS · BTS SIO SISR</span>
+<h1>Six projets, de la VM isolée à la plateforme complète</h1>
+<p class="lead">Active Directory, VLAN, GLPI, salle de formation Debian et plateforme Proxmox de l’épreuve E6. Chaque fiche s’ouvre dans une fenêtre avec les détails, les captures et les preuves.</p>
+<div class="extra"><a class="project-open" href="projets/architecture-projets.html"><span aria-hidden="true">◧</span> Explorer la maquette 3D de l’infrastructure</a></div>
+<div class="projectgrid">
+<div class="projectcard">
+        <span class="cat" data-i18n="proj1.cat">Infrastructure</span>
+        <h3 data-i18n="proj1.title">Déploiement Active Directory — domaine esup.local</h3>
+        <p data-i18n="proj1.desc">Mise en place complète d'un contrôleur de domaine Windows Server, de la VM jusqu'à la politique de sécurité : création du domaine, gestion des utilisateurs et groupes par import PowerShell, GPO de sécurité et plan d'audit.</p>
+        <ul class="steps" data-i18n="proj1.steps">
+          <li>Installation de Windows Server 2019 sur VM VirtualBox (4 Go RAM, 2 vCPU)</li>
+          <li>Promotion en contrôleur de domaine (domaine esup.local, NetBIOS ESUP)</li>
+          <li>Création des unités d'organisation, groupes et import CSV des utilisateurs via PowerShell</li>
+          <li>GPO de sécurité : politique de mots de passe, verrouillage d'écran, authentification à deux facteurs</li>
+          <li>Plan d'audit des événements de sécurité et veille sur Microsoft Defender for Identity</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Windows Server 2019</span><span class="tag">Active Directory</span><span class="tag">GPO</span><span class="tag">PowerShell</span><span class="tag">DNS</span><span class="tag">VirtualBox</span>
+        </div>
+<div class="projectcard">
+        <span class="cat" data-i18n="proj2.cat">Réseau</span>
+        <h3 data-i18n="proj2.title">Réseau VLAN — Cabinet Comptafinance (niveau débutant)</h3>
+        <p data-i18n="proj2.desc">Conception sur Cisco Packet Tracer du réseau d'un cabinet comptable : deux services isolés dans leur VLAN, un serveur DHCP et une imprimante partagée accessible depuis les deux.</p>
+        <ul class="steps" data-i18n="proj2.steps">
+          <li>Création des VLAN 10 (Accueil) et 20 (Gestion) sur le switch, avec un lien trunk vers le routeur</li>
+          <li>Routage inter-VLAN par sous-interfaces du routeur (192.168.10.1 et 192.168.20.1)</li>
+          <li>Serveur DHCP avec un pool par VLAN pour l'attribution automatique des adresses IP</li>
+          <li>Imprimante partagée accessible depuis les deux services</li>
+          <li>Tests de ping inter-VLAN et vers l'imprimante : 0 % de perte</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN 802.1Q</span><span class="tag">DHCP</span><span class="tag">Routage inter-VLAN</span><span class="tag">Cisco IOS (CLI)</span>
+        </div>
+<div class="projectcard">
+        <span class="cat" data-i18n="proj3.cat">Réseau</span>
+        <h3 data-i18n="proj3.title">Réseau multiservices — Société StratAdvise (niveau intermédiaire)</h3>
+        <p data-i18n="proj3.desc">Réseau de trois départements (RH, Finances, IT) isolés en VLAN, avec des serveurs DHCP, DNS, HTTP et SNMP, un contrôle d'accès par ACL et une simulation de panne avec résolution.</p>
+        <ul class="steps" data-i18n="proj3.steps">
+          <li>Trois VLAN (RH, Finances, IT) et routage inter-VLAN par sous-interfaces dot1q</li>
+          <li>Quatre serveurs dans le VLAN IT : DHCP (3 pools), DNS, HTTP (site www.stratadvise.com) et SNMP</li>
+          <li>ACL étendue : RH et Finances isolés l'un de l'autre, accès aux serveurs IT conservé</li>
+          <li>Simulation d'un port coupé, diagnostic avec show interfaces puis remise en service (no shutdown)</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN</span><span class="tag">ACL</span><span class="tag">DHCP / DNS / HTTP</span><span class="tag">SNMP</span><span class="tag">Assisté par IA</span>
+        </div>
+<div class="projectcard">
+        <span class="cat">Services informatiques · GLPI</span>
+        <h3>Installation de GLPI 11 sur Debian 12</h3>
+        <p>Déploiement de GLPI dans VirtualBox : Debian 12, Apache2, MariaDB, PHP, serveur SSH et configuration de l'accès à l'interface web.</p>
+        <ul class="steps">
+          <li>Installation de la VM et des services nécessaires à GLPI</li>
+          <li>Configuration du VirtualHost Apache et de la base MariaDB</li>
+          <li>Tests HTTP 200 OK, connexion à GLPI et résolution d'incidents</li>
+        </ul>
+        <div class="tags"><span class="tag">GLPI 11</span><span class="tag">Debian 12</span><span class="tag">VirtualBox</span><span class="tag">Apache</span><span class="tag">MariaDB</span></div>
+        <a class="project-open" href="projets/glpi-debian12.html" data-document-popup data-document-title="GLPI 11 sur Debian 12" aria-label="Voir le projet GLPI en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
+      </div>
+<div class="projectcard">
+        <span class="cat" data-i18n="proj4.cat">Infrastructure · E6 · 2e année</span>
+        <h3 data-i18n="proj4.title">Salle de formation E6 — VMware vers Proxmox</h3>
+        <p data-i18n="proj4.desc">Déploiement de deux VM Debian 13 : DHCP, BIND9, OpenLDAP, Samba, Apache/GLPI et supervision Bash/cron. Sauvegarde avec restauration testée sous VMware, puis migration et recette sous Proxmox.</p>
+        <ul class="steps" data-i18n="proj4.steps"><li>Installation initiale sous VMware et sauvegarde automatisée avec rétention de sept jours</li><li>Migration des deux VM vers Proxmox, correction des interfaces réseau et validation des services</li><li>Isolation sur un réseau dédié pfSense ; tests des droits, du DNS et de la connectivité</li></ul>
+        <div class="tags"><span class="tag">Debian 13</span><span class="tag">VMware</span><span class="tag">Proxmox VE</span><span class="tag">pfSense</span><span class="tag">BIND9</span><span class="tag">OpenLDAP</span><span class="tag">Samba</span><span class="tag">GLPI</span><span class="tag">Bash / cron</span></div>
+        <a class="project-open" href="projets/salle-formation-e6.html" data-document-popup data-document-title="Salle de formation E6 — VMware vers Proxmox" data-i18n="proj.open" aria-label="Voir Salle de formation E6 — VMware vers Proxmox en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
+      </div>
+<div class="projectcard">
+        <span class="cat" data-i18n="proj5.cat">Infrastructure · Sécurité · E6</span>
+        <h3 data-i18n="proj5.title">Mise en conformité de la plateforme d’examen</h3>
+        <p data-i18n="proj5.desc">Infrastructure de 11 VM sur Proxmox : segmentation VLAN, Active Directory, services collaboratifs, supervision, haute disponibilité applicative et sauvegardes PBS.</p>
+        <ul class="steps" data-i18n="proj5.steps"><li>Quatre VLAN et règles pfSense, accès selon le moindre privilège</li><li>AD DS, GPO, GLPI, Nextcloud, Zabbix et automatisation Ansible</li><li>Bascule VIP HAProxy/Keepalived testée ; PBS opérationnel, restauration de VM à documenter</li></ul>
+        <div class="tags"><span class="tag">Proxmox VE</span><span class="tag">pfSense</span><span class="tag">Active Directory</span><span class="tag">VLAN</span><span class="tag">Nextcloud</span><span class="tag">GLPI</span><span class="tag">Zabbix</span><span class="tag">HAProxy</span><span class="tag">Keepalived</span><span class="tag">Ansible</span><span class="tag">PBS</span></div>
+        <a class="project-open" href="projets/mise-en-conformite-e6.html" data-document-popup data-document-title="Mise en conformité de la plateforme d’examen" data-i18n="proj.open" aria-label="Voir Mise en conformité de la plateforme d’examen en fenêtre pop-up"><span aria-hidden="true">▣</span> Voir le projet</a>
+      </div>
+</div>
+</main>
+<script src="assets/document-popup.js"></script>
+</body></html>

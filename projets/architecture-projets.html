@@ -191,7 +191,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
 <link rel="stylesheet" href="../assets/theme-baie.css">
 <link rel="stylesheet" href="../assets/maquette-3d.css">
 <script defer src="../assets/maquette-3d.js"></script>
-</head>
+<script src="../assets/palette.js"></script></head>
 <body>
 
 <header>
@@ -379,7 +379,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
               <span class="node-dot" style="background:var(--green)"></span>
             </div>
             <h3>GLPI 11, Scripts Bash & PBS</h3>
-            <p>Gestion de parc sous Debian 12/13, sondes <code>cron</code>, veille Wazuh et sauvegardes automatisées.</p>
+            <p>Gestion de parc sous Debian 12/13, sondes <code>cron</code>, veille hameçonnage et sauvegardes automatisées.</p>
           </button>
         </div>
       </div>
@@ -579,7 +579,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;colo
           </tr>
           <tr>
             <td><strong>ITSM & Veille</strong></td>
-            <td>GLPI 11 & Wazuh</td>
+            <td>GLPI 11</td>
             <td>Debian 12/13, Apache2, PHP, MariaDB, collecte automatisée GitHub Actions</td>
             <td>Suivi des incidents, inventaire et veille cybersécurité</td>
           </tr>
@@ -681,7 +681,7 @@ const ZONES = {
       ['ITSM', 'GLPI 11 (Apache, PHP, MariaDB)'],
       ['Supervision', 'check_services.sh / monitoring.sh (5 min)'],
       ['Sauvegarde locale', 'sauvegarde_auto.sh (rétention 7 j)'],
-      ['Veille', 'Collecte automatisée Wazuh']
+      ['Veille', 'Collecte automatisée sur l\'hameçonnage']
     ],
     links: [
       { label: 'Fiche GLPI 11 Debian 12', href: 'glpi-debian12.html', primary: true },

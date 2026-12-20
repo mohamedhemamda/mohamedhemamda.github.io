@@ -1,0 +1,46 @@
+{
+  "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
+  "generated_at": "2026-12-19T22:00:00Z",
+  "sources": [
+    {
+      "name": "Cybermalveillance.gouv.fr – fiche réflexe hameçonnage",
+      "url": "https://www.cybermalveillance.gouv.fr/medias/2026/02/260129_FicheReflexe_Hameconnage.pdf",
+      "checked": "2026-12-19T22:00:00Z",
+      "status": "Lecture manuelle",
+      "selected": "Définition, signes d'alerte, signalement"
+    },
+    {
+      "name": "economie.gouv.fr – se prémunir contre l'hameçonnage",
+      "url": "https://www.economie.gouv.fr/particuliers/numerique-et-cybersecurite/comment-se-premunir-contre-lhameconnage",
+      "checked": "2026-12-19T22:00:00Z",
+      "status": "Lecture manuelle",
+      "selected": "Variantes (SMS, QR code, appel) et numéros de signalement"
+    }
+  ],
+  "items": [
+    {
+      "title": "Fiche réflexe : l'hameçonnage",
+      "description": "Se faire passer pour un tiers de confiance (banque, administration, opérateur) afin d'obtenir des données personnelles ou bancaires. La fiche explique comment réagir et à qui signaler.",
+      "source": "Cybermalveillance.gouv.fr",
+      "link": "https://www.cybermalveillance.gouv.fr/medias/2026/02/260129_FicheReflexe_Hameconnage.pdf",
+      "published": "2026-01-29T00:00:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Comment se prémunir contre l'hameçonnage ?",
+      "description": "Courriel, SMS (smishing), QR code (quishing) et appel : les signes d'alerte, les bons réflexes et où signaler (33700, Signal Spam, Phishing Initiative).",
+      "source": "economie.gouv.fr",
+      "link": "https://www.economie.gouv.fr/particuliers/numerique-et-cybersecurite/comment-se-premunir-contre-lhameconnage",
+      "published": "2025-09-12T00:00:00Z",
+      "category": "general"
+    },
+    {
+      "title": "Fêtes de fin d'année : soyez vigilants face à la cybercriminalité",
+      "description": "Rappel des arnaques fréquentes pendant les achats de fin d'année : faux messages de livraison, faux sites marchands, faux appels.",
+      "source": "info.gouv.fr",
+      "link": "https://www.info.gouv.fr/actualite/fetes-de-fin-dannee-soyez-vigilants-face-a-la-cybercriminalite",
+      "published": "",
+      "category": "general"
+    }
+  ]
+}

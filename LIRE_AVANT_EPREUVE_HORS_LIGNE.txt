@@ -18,10 +18,10 @@ Mohamed Hemamda
    - projets Active Directory, VLAN, GLPI et Debian 13
    - missions Tunzini BitLocker et sécurisation FTP/RSH
    - tableau de synthèse E5 et fichier Excel
-   - veille Wazuh : recherche, filtres et pop-up
+   - veille hameçonnage : onglets, articles et fiche orale
    - CV, PIX et PDF des projets
 7. Copier le dossier décompressé sur une clé USB pour une deuxième sauvegarde.
-8. Conserver également le fichier original du tableau E4 vérifié par le formateur.
+8. Conserver également le fichier original du tableau de synthèse E5 vérifié par le formateur.
 
 PENDANT L'ÉPREUVE (MÊME SANS WIFI)
 
