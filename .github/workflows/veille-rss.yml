@@ -1,4 +1,4 @@
-name: Veille Wazuh – recherche et suivi
+name: Veille hameçonnage – collecte
 
 on:
   schedule:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: veille-wazuh
+  group: veille-phishing
   cancel-in-progress: false
 
 jobs:
@@ -22,14 +22,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Collecter les sources Wazuh et CERT-FR
+      - name: Collecter les articles sur l'hameçonnage
         run: python3 scripts/maj_veille.py
       - name: Publier le tableau de veille
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/veille-wazuh.json
+          git add data/veille-phishing.json data/veille-offline.js
           if ! git diff --cached --quiet; then
-            git commit -m "Actualiser les publications de veille Wazuh"
+            git commit -m "Actualiser la veille hameçonnage"
             git push
           fi

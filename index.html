@@ -254,7 +254,7 @@
   @media(prefers-reduced-motion:reduce){.projectcard a.project-open{transition:none;}}
 </style>
 <link rel="stylesheet" href="assets/document-popup.css"><script defer src="assets/document-popup.js"></script>
-<link rel="stylesheet" href="assets/veille-wazuh.css"><script defer src="data/veille-wazuh-offline.js"></script><script defer src="assets/veille-wazuh.js"></script>
+<script defer src="data/veille-offline.js"></script><script defer src="assets/veille.js"></script>
 <link rel="stylesheet" href="assets/theme-baie.css">
 </head>
 <body>
@@ -608,26 +608,71 @@
 
   
 <section class="about" id="veille">
-<div class="vw-head"><span class="section-kicker">VEILLE TECHNOLOGIQUE · BTS SIO SISR</span>
-<h2>Wazuh : <span class="hl">supervision de sécurité</span></h2>
-<p>Suivi des versions, correctifs, vulnérabilités et fonctionnalités d'une solution open source SIEM/XDR. Recherche dans les publications collectées automatiquement depuis des sources fiables.</p></div>
-<div class="vw-box">
-<form id="vwSearchForm" role="search">
-<label for="vwInput" style="display:block;font-weight:700;margin-bottom:11px">Moteur de recherche de la veille Wazuh</label>
-<div class="vw-line"><input id="vwInput" type="search" autocomplete="off" placeholder="CVE, version, agent, vulnerability, détection..." aria-label="Recherche dans les publications suivies"><button type="submit">Rechercher</button></div></form>
-<p class="vw-info">La recherche porte sur les publications indexées, pas sur l'intégralité du Web.</p>
-<div class="vw-chips" role="group" aria-label="Mots-clés fréquents"><button type="button" data-vw-suggest="CVE">CVE</button><button type="button" data-vw-suggest="release">Release</button><button type="button" data-vw-suggest="agent">Agent</button><button type="button" data-vw-suggest="security">Security</button></div>
-<div class="vw-chips" role="group" aria-label="Filtrer les publications"><button type="button" data-vw-filter="all" aria-pressed="true">Tous</button><button type="button" data-vw-filter="version" aria-pressed="false">Versions</button><button type="button" data-vw-filter="security" aria-pressed="false">Sécurité</button><button type="button" data-vw-filter="feature" aria-pressed="false">Fonctionnalités</button></div>
-<p id="vwStatus" class="vw-info" role="status" aria-live="polite">Chargement...</p>
-<div class="vw-results" id="vwResults"></div><button type="button" class="vw-more" id="vwMore" hidden>Afficher plus d'articles</button>
-<p class="vw-info"><a href="https://www.google.com/search?q=Wazuh" target="_blank" rel="noopener noreferrer" id="vwWebSearch">Élargir la recherche sur le Web ↗</a></p>
-</div>
-<div class="vw-actions"><a href="fiche-revision-veille-wazuh.html" data-document-popup data-document-title="Fiche de révision orale – Veille Wazuh">▣ Fiche pour présenter la veille à l’oral (pop-up)</a><a href="veille-wazuh.html" data-document-popup data-document-title="Fiche de veille technologique – Wazuh">▣ Ouvrir la fiche BTS, la synthèse et l'architecture (pop-up)</a><a href="#vwSourceTracking">Tableau de suivi des sources ↓</a></div>
-<div class="vw-tracking" id="vwSourceTracking"><h3>Tableau de suivi des sources</h3>
-<p class="vw-info">Collecte automatisée toutes les six heures ; analyse personnelle recommandée une fois par semaine.</p>
-<div class="vw-scroll"><table id="vwSources"><thead><tr><th>Source</th><th>Fréquence</th><th>Dernière collecte</th><th>Information retenue</th></tr></thead><tbody><tr><td colspan="4">Chargement...</td></tr></tbody></table></div>
-<p class="vw-info">La collecte automatique ne remplace pas un relevé personnel daté ni les preuves d'installation et de tests.</p>
-<p class="vw-info">Sources : <a href="https://wazuh.com/feed/">Wazuh RSS</a> · <a href="https://github.com/wazuh/wazuh/releases">GitHub Releases</a> · <a href="https://github.com/wazuh/wazuh/security/advisories">Avis Wazuh</a> · <a href="https://www.cert.cyber.gouv.fr/flux-rss">CERT-FR</a></p></div>
+  <div class="vp-head">
+    <span class="section-kicker">VEILLE · CYBERSÉCURITÉ</span>
+    <h2>L’hameçonnage : <span class="hl">quatre canaux, un même piège</span></h2>
+    <p>L’hameçonnage consiste à se faire passer pour un tiers de confiance afin d’obtenir des mots de passe ou de l’argent. J’ai animé des sessions de sensibilisation sur ces quatre formes en entreprise : cette veille me permet de garder mes exemples à jour.</p>
+  </div>
+  <div id="vp">
+    <div class="vp-tabs" role="tablist" aria-label="Les quatre canaux d’hameçonnage">
+      <button type="button" role="tab" id="vp-tab-email" aria-controls="vp-email" data-canal="email"><i class="vp-ico" aria-hidden="true">✉</i>E-mail</button>
+      <button type="button" role="tab" id="vp-tab-sms" aria-controls="vp-sms" data-canal="sms"><i class="vp-ico" aria-hidden="true">▤</i>SMS</button>
+      <button type="button" role="tab" id="vp-tab-appel" aria-controls="vp-appel" data-canal="appel"><i class="vp-ico" aria-hidden="true">☏</i>Appel</button>
+      <button type="button" role="tab" id="vp-tab-qr" aria-controls="vp-qr" data-canal="qr"><i class="vp-ico" aria-hidden="true">▦</i>QR code</button>
+    </div>
+      <div class="vp-panel" role="tabpanel" id="vp-email" data-panel="email" aria-labelledby="vp-tab-email" hidden>
+        <div class="vp-term"><b>Phishing</b><span>Phishing, ou hameçonnage par courriel</span></div>
+        <div class="vp-cols">
+          <div><h4>Le piège</h4><p>Un faux courriel d’une banque, d’une administration ou d’un collègue pousse à cliquer sur un lien ou à ouvrir une pièce jointe, pour voler un mot de passe ou des coordonnées bancaires.</p></div>
+          <div><h4>Ce qui doit alerter</h4><ul><li>Ton urgent ou menaçant : compte suspendu, amende, facture à payer</li><li>Adresse de l’expéditeur ou lien différent du site officiel (survoler le lien sans cliquer)</li><li>Demande de mot de passe ou de données bancaires</li></ul></div>
+          <div><h4>Le bon réflexe</h4><p>Ne pas cliquer. Taper soi-même l’adresse officielle du site. Signaler le courriel sur signal-spam.fr, ou au support informatique quand c’est un courriel professionnel.</p></div>
+        </div>
+      </div>
+      <div class="vp-panel" role="tabpanel" id="vp-sms" data-panel="sms" aria-labelledby="vp-tab-sms" hidden>
+        <div class="vp-term"><b>Smishing</b><span>Smishing, ou hameçonnage par SMS</span></div>
+        <div class="vp-cols">
+          <div><h4>Le piège</h4><p>Un faux SMS de livraison, de remboursement ou d’amende contient un lien court qui mène à un faux site de paiement ou de connexion.</p></div>
+          <div><h4>Ce qui doit alerter</h4><ul><li>Numéro inconnu et message très court</li><li>Petite somme à régler pour « débloquer » un colis</li><li>Lien raccourci ou adresse qui ressemble à un site connu</li></ul></div>
+          <div><h4>Le bon réflexe</h4><p>Ne pas répondre et ne pas ouvrir le lien. Transférer le SMS au 33700, le service de signalement des SMS et appels indésirables.</p></div>
+        </div>
+      </div>
+      <div class="vp-panel" role="tabpanel" id="vp-appel" data-panel="appel" aria-labelledby="vp-tab-appel" hidden>
+        <div class="vp-term"><b>Vishing</b><span>Vishing, ou hameçonnage par appel vocal</span></div>
+        <div class="vp-cols">
+          <div><h4>Le piège</h4><p>Un faux conseiller bancaire ou un faux support technique appelle, met la pression et demande un code reçu par SMS ou l’installation d’un logiciel de prise en main à distance.</p></div>
+          <div><h4>Ce qui doit alerter</h4><ul><li>Pression et urgence : « votre compte est piraté »</li><li>Demande de code reçu par SMS ou de mot de passe</li><li>Demande d’installer un logiciel pour « réparer »</li></ul></div>
+          <div><h4>Le bon réflexe</h4><p>Raccrocher, puis rappeler soi-même le numéro officiel. Une banque ou une administration ne demande jamais mot de passe ni coordonnées bancaires par téléphone.</p></div>
+        </div>
+      </div>
+      <div class="vp-panel" role="tabpanel" id="vp-qr" data-panel="qr" aria-labelledby="vp-tab-qr" hidden>
+        <div class="vp-term"><b>Quishing</b><span>Quishing, ou hameçonnage par QR code</span></div>
+        <div class="vp-cols">
+          <div><h4>Le piège</h4><p>Un QR code reçu par courriel, affiché sur une affiche ou collé sur un autre code mène vers un faux site ou un logiciel malveillant. Un filtre anti-spam ne lit pas le contenu d’une image.</p></div>
+          <div><h4>Ce qui doit alerter</h4><ul><li>QR code reçu sans l’avoir demandé</li><li>Autocollant posé par-dessus un code existant</li><li>Adresse affichée par le téléphone qui ne correspond pas au site attendu</li></ul></div>
+          <div><h4>Le bon réflexe</h4><p>Lire l’adresse affichée avant d’ouvrir la page. Ne jamais saisir d’identifiants après un scan. Signaler au support informatique ou sur la plateforme de signalement.</p></div>
+        </div>
+      </div>
+    <ol class="vp-steps">
+      <li><b>Stop</b><span>Je ne clique pas, je ne réponds pas, je ne donne aucun code.</span></li>
+      <li><b>Vérifier</b><span>Je contacte l’organisme par un moyen que je connais déjà, pas par le message reçu.</span></li>
+      <li><b>Signaler</b><span>Signal Spam (courriel), 33700 (SMS), Phishing Initiative (site), support informatique en entreprise.</span></li>
+    </ol>
+    <p class="vp-after"><b>Si j’ai déjà cliqué ou répondu :</b> je change le mot de passe (et ceux qui lui ressemblent), je préviens ma banque en cas de paiement, je garde le message comme preuve, et en entreprise je préviens le support sans attendre. Les mots de passe uniques et la double authentification limitent les dégâts.</p>
+    <div class="vp-news">
+      <div class="vp-newshead"><h3>Actualités suivies</h3>
+        <div class="vp-filters" role="group" aria-label="Filtrer par canal"><button type="button" data-filter="all" aria-pressed="true">Tous</button><button type="button" data-filter="email" aria-pressed="false">E-mail</button><button type="button" data-filter="sms" aria-pressed="false">SMS</button><button type="button" data-filter="appel" aria-pressed="false">Appel</button><button type="button" data-filter="qr" aria-pressed="false">QR code</button></div>
+      </div>
+      <p id="vpStatus" class="vp-status" role="status" aria-live="polite">Chargement…</p>
+      <ul class="vp-list" id="vpList"></ul>
+      <button type="button" class="project-open" id="vpMore" hidden>Afficher plus d’articles</button>
+    </div>
+    <div class="vp-src">
+      <h3>Mes sources</h3>
+      <div class="vp-scroll"><table id="vpSources"><thead><tr><th>Source</th><th>Ce que j’en retiens</th><th>État</th></tr></thead><tbody></tbody></table></div>
+      <p class="vp-status">Collecte automatique toutes les six heures. Une lecture personnelle chaque semaine complète la collecte.</p>
+      <a class="project-open" href="fiche-veille-hameconnage.html" data-document-popup data-document-title="Fiche orale – Veille hameçonnage"><span aria-hidden="true">▣</span> Fiche pour présenter la veille à l’oral</a>
+    </div>
+  </div>
 </section>
 
   <section class="about" id="contact">
@@ -639,7 +684,6 @@
     <div class="contactgrid">
       <div class="ccards">
         <div class="ccard"><div class="icon">✉️</div><div><small>Email</small><a href="mailto:mohamed.hemamda017@gmail.com">mohamed.hemamda017@gmail.com</a></div></div>
-        <div class="ccard"><div class="icon">📞</div><div><small data-i18n="contact.phonelabel">Téléphone</small><a href="tel:+33767951346">+33 7 67 95 13 46</a></div></div>
         <div class="ccard"><div class="icon">📍</div><div><small data-i18n="contact.loclabel">Localisation</small><span class="val">Nanterre, France</span></div></div>
         <div class="ccard"><div class="icon">🐙</div><div><small>GitHub</small><a href="https://github.com/mohamedhemamda" target="_blank" rel="noopener">github.com/mohamedhemamda</a></div></div>
         <div class="ccard"><div class="icon">💼</div><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/mohamed-hemamda/" target="_blank" rel="noopener">linkedin.com/in/mohamed-hemamda</a></div></div>
