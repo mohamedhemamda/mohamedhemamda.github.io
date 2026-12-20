@@ -13,3 +13,5 @@
 .projectcard a.project-open:hover,.projectcard a.project-open:focus-visible{background:rgba(64,241,218,0.28);border-color:var(--purple);outline-offset:3px;}
 .projectcard a.project-open span{font-size:1.05rem;color:#0b3e37;}
 @media(prefers-reduced-motion:reduce){.projectcard a.project-open{transition:none;}}
+.projectgrid>*{min-width:0}
+@media(max-width:700px){.projectgrid{grid-template-columns:minmax(0,1fr)!important}.projectcard li{overflow-wrap:anywhere}}
