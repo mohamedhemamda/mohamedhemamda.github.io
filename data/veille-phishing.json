@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-20T17:24:24.972542Z",
+  "generated_at": "2026-12-20T21:36:55.324928Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-20T17:24:24.972542Z",
+      "checked": "2026-12-20T21:36:55.324928Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-20T17:24:24.972542Z",
+      "checked": "2026-12-20T21:36:55.324928Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-20T17:24:24.972542Z",
+      "checked": "2026-12-20T21:36:55.324928Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -44,7 +44,7 @@
       "description": "",
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVE5IenlqNm0teU9sVTJzaGpleUVkYURpS1VkZ1hJSjZFeks3R1VMOW1ZVTVYN3NrWlhaMzVNT1cweG14YkZGNnQ3Vms1Qm4tWnl4M2V0c1FOeHFTdGZZNUpWODRZSDNtei1KMmVjTmVpU1NoNndfaHVpaFh2dU5xSWJGaWx2VnpiSGlkQS1jYVo5WEZHNEdDeTVmRXpRTkR6ZER3eGtEQ194WTZXR1RYcFFVU0EtWnVKOHNIa0hUQ09ZSzlCemhaVDF5TQ?oc=5",
-      "published": "2026-12-20T16:18:28Z",
+      "published": "2026-12-20T20:48:32Z",
       "category": "email"
     },
     {
@@ -102,6 +102,14 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdIS2lpcTZkckg1OUllb05USGxvSmgzV2E4WkpUd3dDeG05QWd5WXhDS0lqRjg2c3JsbDlTZF94M2NHODBFeEJHa05iNzJ1X2RRdHZsQWVsdTVBYWNmbFNfM1FUR0FTMmJvSEpWWG43NjJEamlqVDdoYUh0dmZtT2VIMzl0SHRLWS1hcVFGVWtPZ3RqVTJtVnZobzF4a2fSAaQBQVVfeXFMUEJDNmFlZ29PazNRYjJEaGY5Q3JPUHlGc0N1Skh1WlgzVDByVVo2SmJEUjQ0N19oa3oyeS02SnN3NHhaLUIydVhjRTJtd19EUzZDeEh2YXBBemJIaEpySVVLdVdZdHBxVFp4LWZuSnRpSVJGN01Qa3NEV1BReGluWDBnRkg4dEVXLUFqYjZUdXFMNVc4VlRyTFJyZ0VzaVhSMlh0Y2Q?oc=5",
       "published": "2026-12-18T10:55:01Z",
       "category": "email"
+    },
+    {
+      "title": "Club Med hacked: customer data compromised - FrenchBreaches",
+      "description": "",
+      "source": "FrenchBreaches",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRUpCQjBXNFE5Tk5OTVB6YzZ6MXBZZnVMaEJSTXF6ZHUtbGt5UGlmZkoxcGdNWGR3MmkyZVlrUUpkQy0xRFlIejBKdUFzcllIb2RiS0RjTEpJZHh0OEprS1lQc2dfMlVYVy1kbnBiWjc?oc=5",
+      "published": "2026-12-18T10:30:00Z",
+      "category": "general"
     },
     {
       "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks - ZDNET",
@@ -509,14 +517,6 @@
       "source": "Conseil national de l'Ordre des sages-femmes",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZmdHS3lPcjd0QWdqYi1BaFAzQi00dnZMaFhVMTh6WG15X3Y1MWxZSF9qdXRkdjhjbmxEdkxJMi0tTlZ2N0NQTi1sR1N4Wk9Gc1Z3WGU4eGRSNk44OFVHZ1JXOGcwUHpTZ3JvS1JsdE9YcVBnMFRtWkZLV2FnWnhpUjdmRTFzOEdfR1Ixa1pka0JtM0RibHNjaFh0VHh4SEdNemtpWTI3TzJXeDBiN0JZTWFIelZUamtjLXphbnhaRUptMWFVTlFSZw?oc=5",
       "published": "2026-07-24T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "️ Alerte – Campagne de mails frauduleux (phishing) ciblant plus particulièrement les chirurgiens-dentistes et potentiellement les autres professionnels de santé libéraux - Agence régionale de santé PACA",
-      "description": "",
-      "source": "Agence régionale de santé PACA",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkFJam1RVkpWcUx4N2daUmVVMTJSZU1qb1YwdWI5RWR6emNTRGN1RThFZ3hhZTdFS1hrbGxJX2hmdGJ1VlZRa1RnUElwekpIcXZaanU3RFN6T1hoQkluenNJSzlSVWV1TXZGSG5rSW9DMVJaenpKWHlGUmkwcDROSHZaQWNwRDhmb2gtQUNtend2SUZrT0JBNzMzM2JVcVFncERTREdoWGgza3k0SVA4YnpMT3BLdDlvc0hjZw?oc=5",
-      "published": "2026-07-23T07:00:00Z",
       "category": "email"
     }
   ]
