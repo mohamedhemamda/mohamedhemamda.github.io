@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-21T05:40:38.005711Z",
+  "generated_at": "2026-12-21T15:21:28.487608Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-21T05:40:38.005711Z",
+      "checked": "2026-12-21T15:21:28.487608Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-21T05:40:38.005711Z",
+      "checked": "2026-12-21T15:21:28.487608Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-21T05:40:38.005711Z",
+      "checked": "2026-12-21T15:21:28.487608Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Cyberattaques et fuites de données en série: les bons réflexes pour éviter le phishing - L'Echo",
+      "description": "",
+      "source": "L'Echo",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTEJhTlhOVHZTUzZIOWFjT1FzbUFVcjFkay1pQl9oREREZFJXTUV2aWhDck9QYjl1cDVmRm9ENm5uUXpaVEZWZ0NuRU45c01KbWlNcndiLWJYelp2YlU5cG5ETUU5SzRoMHRTMTNwRm1pZWhleHpLcDJUd0JxRWJZTUd0RXFLcXZSMDc3ODBBRWpITk5lRUNBd2lzb0ZnZC1icFBmdGdKYThqeElTN2hvSFFUTzFFQk10WmdabVBfbGdyWm5WT1NCWTdSLUlJU1ZaeGo5MmxEZUNWSkdsT3NzckV2YlgtZw?oc=5",
+      "published": "2026-12-21T10:44:05Z",
+      "category": "email"
+    },
     {
       "title": "Phishing: quand les escrocs vous volent bien plus que votre argent - L'Echo",
       "description": "",
@@ -344,6 +352,14 @@
       "category": "email"
     },
     {
+      "title": "Les services de renseignement russes à l’origine d’une nouvelle campagne de phishing contre des journalistes et un député français - Le Monde.fr",
+      "description": "",
+      "source": "Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSGFIbWdhUTNNX2NsZ1B5YTF2cFpBZl9iSjl2WWMzZFdST1QzSkpzQ282X016cEZTeHNrUml4N3Vlak5DWFQwd0hBdW9tVWIyOGlxSWQ1TXZvWFc1NXNxV0JWR1ZSeXlRaXEwTzVNRVQ1LVFlT3NyYXF0WnE2TWlBZnRiS0dlc0FHaUJ2Ykl2UUd0QkE4UGdULTRlZVd6THRSdnhjZ1llOHZ0ZmlSbjN2c0dlQUNfY1Jkc3dBVmdyaFBMdTRxa3RmY1EyTDJTN2VMbkJiSWQtQk5nYnozMnFaOFZzcGZqX2ZVWFpzMmdfRGVUU1pkVkRpdTlRZTVnTl8yQ3Q5QVNKNHFCQ0VxaWtBMlZUQl94dXJHMGt1LTRLckdzQ3lmQkU4?oc=5",
+      "published": "2026-11-20T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "️Alerte – Campagne de mails frauduleux (phishing) ciblant plus particulièrement les chirurgiens-dentistes et potentiellement les autres professionnels de santé libéraux - Agence régionale de santé Occitanie",
       "description": "",
       "source": "Agence régionale de santé Occitanie",
@@ -440,6 +456,14 @@
       "category": "email"
     },
     {
+      "title": "Hameçonnage : une banque doit rembourser immédiatement les victimes, même en cas de négligence, tranche la cour de Justice européenne - RTBF",
+      "description": "",
+      "source": "RTBF",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVlRFNmlXaFNfaEF2dHNUdU42bnVKYUliYmpLWTB5SGhtMjlSa2ZfSWFCSzBIS3JFYUtTazlPaWY5U09Sc2Q2aFh0d2dkdzVBQVo3ME9DSTFvUVVVek5kQTk4UU41QWxEZWNJbHFvSElneWxIckdlMGgwY0hMb0V0WS1sT1FBSHhjbU4tRk1VSTREdnBwaU1oaUhHeENBWklITGd5S1ZQVUlsVjQxV2RBYTVQWm1qU1ZyMkx2aUhrQU9teW1rbTR4ZzkweTEtOFZvY05kSWJiN0V2MUUyNzEwbHRGRTBWMDBxcDhuZ0NMUThELVF3dmNZZUVn?oc=5",
+      "published": "2026-10-15T07:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Alerte – Campagne de mails frauduleux (phishing) ciblant les sages-femmes - Conseil national de l'Ordre des sages-femmes",
       "description": "",
       "source": "Conseil national de l'Ordre des sages-femmes",
@@ -472,6 +496,14 @@
       "category": "email"
     },
     {
+      "title": "Quishing : comment les QR codes contournent la sécurité des entreprises - ESET",
+      "description": "",
+      "source": "ESET",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0NxQTdvMmc3RnB0bEJPYVZxMlEwRzU2czIwX0QycUxPdXhRMmpWY2EtdFdLNWI3ZXpUTm5rajQ4bHlvM3J3UTZqLVg0NHliTk1BbkpBeXprNzk3VWRUdENEcWgzM19WVkx0U18waVRSWk5nWXBQWmJWRXh2TVZ0YnhTMEp0a3V6a0lLdTVGMmtGM1NCT1R6NE9ianBJQ25peVdoVXRIYjFJbmsxYnRKcGRkV2l0ZFlzMUNGS3F6M2RGY0Y2TmJhZVlORXJWWVdTdWRyTDRsZVJvbXZVQ2g0?oc=5",
+      "published": "2026-09-15T07:00:00Z",
+      "category": "qr"
+    },
+    {
       "title": "Smishing : comment réagir face aux SMS frauduleux de livraison de colis ? - economie.gouv.fr",
       "description": "",
       "source": "economie.gouv.fr",
@@ -485,38 +517,6 @@
       "source": "Daf-Mag.fr",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTG81anB6VUQzcWYzMEM0eUI4Q1YyMC1YeU1qTi1pNEtzUFVCekhReC04X1Q1X05EdUloanBLelA1Q0haWkcwQlRaaGZQWUtGZDE3U2NHelFRZF9KS2Y5dDVPMFpRSXoxZzh4UlRtVHl2WGxpM29IS2J6dDZnc3FYTE9ESjlwN1Z3SEpydWVxYWJfbFBGdnVZdFh1NlJYbjVTM1FFSWF5T1E2RnNKNkpyUGF1QTE0Q3h4aWgyRkFvTGxueFNL0gHKAUFVX3lxTE1yVk14ZWtaM2N3X0x0azlnZ2xub05uZUE3SHQwUnM4TzQwRDNBY3VIMWNUNTlGaFBZTGhPaHVOZ3g4WFBscUxNUlFzNjdhZDJWU0dkSkNwUktqcThCNmlqd0RYWks1ZnRQQ0J1R1Y0dXVreF9HU1ZNdHVETVN5WmN2TVI1Nzk2QzBXMERpeEQ5VlpZVGt1RWc3NDFidkdha2xHMGNLNUVIQndGS3IyeGpQM0pJN3ZBLUlrT0FDcnF1YTNzNDRVQjdYWUE?oc=5",
       "published": "2026-09-01T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing et vishing combinés : le piège sans lien qui contourne la sécurité email - InformatiqueNews",
-      "description": "",
-      "source": "InformatiqueNews",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc25Zb24zTWZ1UVhVdUV5ZDZJc2JGc09kbVVaaEFseEhpVkZBbktuTTVYYTMzRTZ0Si1ORU1WRWlqUFlmYS1yODBNUXZkXzFSWmR6aUxDZU5YcUUzZE9UdTdMYTNkVmNmR0p6TjRZeGdVRFpXY1dHM1NPUHByOWx1WGpqbVF4MUxUODloUXFRdm5aNGNueHNxOHJyUjhfQ1BoUXhxR0pRX0RfeEtUV2ZBcy1LdXNPS2ktTnc?oc=5",
-      "published": "2026-08-26T07:00:00Z",
-      "category": "appel"
-    },
-    {
-      "title": "« Phishing » : une technique cybercriminelle qui vous expose à des attaques sur vos comptes bancaires - MoneyVox",
-      "description": "",
-      "source": "MoneyVox",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdjlLcklZZWlGQXZ0YWR0ZGkzcDBYSktmbmMya3JOSGZKcV9JYU1XWVg0N2t1MnNJdEZGQ05zbXFBSFpPcGxya0Jad3NrSUZ1NHZ0RVlpSFBuS1l0ZC1WSkd1ZkRKNEtkcFlEV2RPR25jdEdLbzMyd1pzQmRXWXJDQmJieXp3a2JtREN4TGpXeXkzM0dyVlpheTJ5Ty1TUnM1VWRCalIyMFYwd2RQSFRBMXMtQkRrb3V2czlDeVFGNUw2VGdQa0VRODlFdkdVTXJIM1RPYjdlTk02ZEdfZWtIbS1DSEI?oc=5",
-      "published": "2026-08-19T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Le Crédit Agricole visé par une arnaque au phishing très sophistiquée - L'Usine Digitale",
-      "description": "",
-      "source": "L'Usine Digitale",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXNQWkw3S2JCdGdGbi1pdnY0SEJTVlZLRzU3QlllZEJiWTBHM3BZUjZkZEl5bnlhVkNETzJsYVBSY1Y0Ymw2QVBDNFBleElkNnpBckMybEwyem9UUnNxM0h6UFhia0I0VmhHZlVaUHV0cDZnYnVBMkZURThjMXVpQWtBVFdzMmpvWnRTV1FwN2hjUl94cnFjTGI5SlF2eEtELUQ0ZzI4Z3JmLXFvMWlxdE12SllRbXU3VnllX3ZOOHFfSlpWQloyZW1TVHhiRXFfTm1RdllORDdxQlZuVnc?oc=5",
-      "published": "2026-08-07T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Alerte – Campagne de mails frauduleux (phishing) ciblant les professionnels de santé libéraux - Conseil national de l'Ordre des sages-femmes",
-      "description": "",
-      "source": "Conseil national de l'Ordre des sages-femmes",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZmdHS3lPcjd0QWdqYi1BaFAzQi00dnZMaFhVMTh6WG15X3Y1MWxZSF9qdXRkdjhjbmxEdkxJMi0tTlZ2N0NQTi1sR1N4Wk9Gc1Z3WGU4eGRSNk44OFVHZ1JXOGcwUHpTZ3JvS1JsdE9YcVBnMFRtWkZLV2FnWnhpUjdmRTFzOEdfR1Ixa1pka0JtM0RibHNjaFh0VHh4SEdNemtpWTI3TzJXeDBiN0JZTWFIelZUamtjLXphbnhaRUptMWFVTlFSZw?oc=5",
-      "published": "2026-07-24T07:00:00Z",
       "category": "email"
     }
   ]
