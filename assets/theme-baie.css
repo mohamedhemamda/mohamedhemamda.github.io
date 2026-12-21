@@ -391,7 +391,7 @@ html[data-theme="rouge"]{--signal:#ff5f52;--signal-deep:#c93a2f;--signal-soft:#f
 .palette button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
 /* Galeries de captures */
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:16px 0 8px;padding:0;list-style:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:16px 0 8px;padding:0;list-style:none}
 .gallery figure{margin:0;background:var(--panel-face);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--signal);display:flex;flex-direction:column}
 .gallery button{display:block;padding:0;border:0;background:#eceee8;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden;border-bottom:2px solid var(--ink)}
 .gallery img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
