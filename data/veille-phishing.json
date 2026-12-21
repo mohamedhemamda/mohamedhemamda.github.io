@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-20T21:36:55.324928Z",
+  "generated_at": "2026-12-21T05:40:38.005711Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-20T21:36:55.324928Z",
+      "checked": "2026-12-21T05:40:38.005711Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-20T21:36:55.324928Z",
+      "checked": "2026-12-21T05:40:38.005711Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-20T21:36:55.324928Z",
+      "checked": "2026-12-21T05:40:38.005711Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -44,7 +44,7 @@
       "description": "",
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVE5IenlqNm0teU9sVTJzaGpleUVkYURpS1VkZ1hJSjZFeks3R1VMOW1ZVTVYN3NrWlhaMzVNT1cweG14YkZGNnQ3Vms1Qm4tWnl4M2V0c1FOeHFTdGZZNUpWODRZSDNtei1KMmVjTmVpU1NoNndfaHVpaFh2dU5xSWJGaWx2VnpiSGlkQS1jYVo5WEZHNEdDeTVmRXpRTkR6ZER3eGtEQ194WTZXR1RYcFFVU0EtWnVKOHNIa0hUQ09ZSzlCemhaVDF5TQ?oc=5",
-      "published": "2026-12-20T20:48:32Z",
+      "published": "2026-12-21T02:48:35Z",
       "category": "email"
     },
     {
