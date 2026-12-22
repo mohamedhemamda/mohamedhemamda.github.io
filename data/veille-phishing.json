@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-22T00:35:49.135227Z",
+  "generated_at": "2026-12-22T14:00:07.173214Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-22T00:35:49.135227Z",
+      "checked": "2026-12-22T14:00:07.173214Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-22T00:35:49.135227Z",
+      "checked": "2026-12-22T14:00:07.173214Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-22T00:35:49.135227Z",
+      "checked": "2026-12-22T14:00:07.173214Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -40,11 +40,27 @@
   ],
   "items": [
     {
+      "title": "Cyberattaques et fuites de données en série: les bons réflexes pour éviter le phishing - L'Echo",
+      "description": "",
+      "source": "L'Echo",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTEJhTlhOVHZTUzZIOWFjT1FzbUFVcjFkay1pQl9oREREZFJXTUV2aWhDck9QYjl1cDVmRm9ENm5uUXpaVEZWZ0NuRU45c01KbWlNcndiLWJYelp2YlU5cG5ETUU5SzRoMHRTMTNwRm1pZWhleHpLcDJUd0JxRWJZTUd0RXFLcXZSMDc3ODBBRWpITk5lRUNBd2lzb0ZnZC1icFBmdGdKYThqeElTN2hvSFFUTzFFQk10WmdabVBfbGdyWm5WT1NCWTdSLUlJU1ZaeGo5MmxEZUNWSkdsT3NzckV2YlgtZw?oc=5",
+      "published": "2026-12-22T13:46:24Z",
+      "category": "email"
+    },
+    {
       "title": "Cyberattaques, piratages, vols de données : comment reconnaître et signaler une tentative de phishing - RTBF",
       "description": "",
       "source": "RTBF",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb2NDWVhRNmF1aktickpkdzdhOTlFS0dXc1hCSUJxSExiR0Z2SHNIWVRCS0JmTm51ZC03NUNQQmV5dlNxd3dnLXU3S3ZOM2prY2ZxMFdELVdtRi1fVXVoNU9JWFZrbVNYMGFrT25QYmhkU3dFa1FFQVAyX0dmWDRaUFYxcFBtUjhlQVZGRWRKdUhYSHJWc0hveUVfMWJpaDMwa01vVzRQVHJuUFFuWjRrUXpXQ1dIMjA4ZFlFQ1VmQnAtMmhLZkJIeFlVSFRVc00?oc=5",
-      "published": "2026-12-21T17:08:23Z",
+      "published": "2026-12-21T17:24:25Z",
+      "category": "email"
+    },
+    {
+      "title": "Le fournisseur de portefeuille Bitcoin Casa met en garde contre l’hameçonnage après une fuite de données clients - TradingView",
+      "description": "",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSEJGR083dHc0MDJOZTNpQTA3MGc1dWNEUGZDZXdKZlM5N0E2cHZMWFpKS1pJaFZHSzV0TG9KOXJmazF2VnNOazJDalR4MjlPUkpsM2wzVWE4dlVMVjJGbTVxSkRWNTRTNEt3TGV5Zw?oc=5",
+      "published": "2026-12-21T16:25:00Z",
       "category": "email"
     },
     {
@@ -53,14 +69,6 @@
       "source": "L'Informaticien",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFc2N1ZiRWlIem9ZRjhaY21udjBMcDkyRk1TVU9rVjJZalQ3TWdoMmxsZ3JJR0loMV9aU2NycUNzdXFJdEk4N3BaZE9NdWN1TjVDUm8zN2FEbWpoa3dmc3RqTlJkS1FmX1hEM2tvZVZHVUloSXdhd01OeE1vT2ZXS083VWswc2FrR3J3VFExeEF3T1VjZVhEQmI0aUdtM3BhR3puOFc2a04waXJjdEd4NDc3ckMzZnhs?oc=5",
       "published": "2026-12-21T15:54:01Z",
-      "category": "email"
-    },
-    {
-      "title": "Cyberattaques et fuites de données en série: les bons réflexes pour éviter le phishing - L'Echo",
-      "description": "",
-      "source": "L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTEJhTlhOVHZTUzZIOWFjT1FzbUFVcjFkay1pQl9oREREZFJXTUV2aWhDck9QYjl1cDVmRm9ENm5uUXpaVEZWZ0NuRU45c01KbWlNcndiLWJYelp2YlU5cG5ETUU5SzRoMHRTMTNwRm1pZWhleHpLcDJUd0JxRWJZTUd0RXFLcXZSMDc3ODBBRWpITk5lRUNBd2lzb0ZnZC1icFBmdGdKYThqeElTN2hvSFFUTzFFQk10WmdabVBfbGdyWm5WT1NCWTdSLUlJU1ZaeGo5MmxEZUNWSkdsT3NzckV2YlgtZw?oc=5",
-      "published": "2026-12-21T10:44:05Z",
       "category": "email"
     },
     {
@@ -128,9 +136,9 @@
       "category": "email"
     },
     {
-      "title": "Club Med hacked: customer data compromised - FrenchBreaches",
+      "title": "Club Med hacked: customer data compromised - French Breaches",
       "description": "",
-      "source": "FrenchBreaches",
+      "source": "French Breaches",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRUpCQjBXNFE5Tk5OTVB6YzZ6MXBZZnVMaEJSTXF6ZHUtbGt5UGlmZkoxcGdNWGR3MmkyZVlrUUpkQy0xRFlIejBKdUFzcllIb2RiS0RjTEpJZHh0OEprS1lQc2dfMlVYVy1kbnBiWjc?oc=5",
       "published": "2026-12-18T10:30:00Z",
       "category": "general"
@@ -456,6 +464,14 @@
       "category": "email"
     },
     {
+      "title": "Appartements factices, annonces trompeuses et tentatives de hameçonnage: Bruxelles ouvre une enquête contre la plateforme de réservation Booking - BFM",
+      "description": "",
+      "source": "BFM",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdkhfdnVZNGhCdGdURkZYZXNjNktNckdOQm9LODdvdTVxUU9VV3p3VVA2R3h6QWE3bUF5UEdOWG1BMzhlaEQxRzdmblJRWE9RQjRtb25jNEhGTnVDVVZCRl9zbGlMbmlYQm5XeUxMMFpyb0F6a3hFYjlJNDJ6TWdyN0oyalBIR1lGR1FOdjNzZkFZZ2RERFpneHdKendha0NBcmFwZnk4LUhfbHotMXI5WERfRW9PbUsyR3JZQkZWeWZpOW5GQWFWa0hvS3dDX0xJS0s2T3p2TXBPZmxSWUlaMlJKOUlodEp2MDZ3RkNDOTlsVkMtWlJjaC0wOXpXV0h6MlpuUDZ0M2ZPd2hEdU9hNTgyTDAzYS1qYmZPcDN5bG54ZTdjcElubkZhb1Q3NWs?oc=5",
+      "published": "2026-10-21T07:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Phishing : les prétextes changent, les bons réflexes restent les mêmes - ge.ch",
       "description": "",
       "source": "ge.ch",
@@ -488,35 +504,19 @@
       "category": "email"
     },
     {
+      "title": "Coup de filet contre le phishing sinophone qui inonde le Japon - Solutions-Numeriques",
+      "description": "",
+      "source": "Solutions-Numeriques",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0JNWUQwcUxhMXpVOFdvTERxZkZxZ3EwRDYwSjJuWFBtSXFhSDA5dmI4eC1UZ3lZSllobWNGZHBQTHZqalExcFdIdkplaUxlZUhFcGZfWFFQcE5WYkVMYWswWHhNdUVpcG1QUk9Ka0Z0dFBzS3UyWTJJZlEySFBiMmtHclFLTEFscFprYm1qcHJEd1RmYTRxNW42UGxpZ0xxMmc?oc=5",
+      "published": "2026-10-15T07:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Alerte – Campagne de mails frauduleux (phishing) ciblant les sages-femmes - Conseil national de l'Ordre des sages-femmes",
       "description": "",
       "source": "Conseil national de l'Ordre des sages-femmes",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjJGMHpnX20zcXY1OGNPNEdCd3llVjQtS3RxRTFxc0k4a3ZnOW5HZ0ZubG9zVl9lRkxCVGxSQmY2aFBsM2dWTHc4enl0dkR2NUVoajkzNzc3M3Fvc2RYV3UtWi1QOFhRdFgzWGJLbDFoejBDemNXbHNFUllib0kxb21nSGk4THl1MFhYUWZMN2ppSVRhd3l4SVRXRU9wdTRZbjNKU09Nb0tPVHRXaEE?oc=5",
       "published": "2026-10-14T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Les hackers avancent masqués : phishing, comptes volés et IA transforment les cyberattaques et compliquent leur détection par les entreprises - L'Usine Digitale",
-      "description": "",
-      "source": "L'Usine Digitale",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUDlmN2loTXctd2pmQWZHVERkY0Fva2ZxOFV2ZzVtNlhkbXNoSXFkNnF4T3hCTzZ1UzZqS3M5VW5KWmRkVXd4S2xzdjRNdnlhczd3QTktQkNlZHl0LVpVdjA1bVNWNzVZcUZMaHdEckQzMkRxTUsxMkpUMUhoUGgxVy1VOGt5X0RoZWdIQkdzMjQxbmNJektsZWVRRWI4dU12V3NBUlJzN1NkWU8yTDFRYmU3WjZBeW9sa2o4a2VOUUVyUWVFT0c0c1NvdVF2NDIwVWJvMEtNVEhIaHlIRFBhUTN0LVc5YnVpUmpiM2lodW8zc2JiTlRGYzE4QWZFUHR1M0d0RVZxTldILXBSbmtMOUMyY1YwbnJLcmpRQ2xGSzFDQzBsbjYzc1dhcUpUUHZSLW1xT0czTkkxZw?oc=5",
-      "published": "2026-10-01T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Spam, hameçonnage, arnaques : les bons réflexes pour se protéger - Charente Libre",
-      "description": "",
-      "source": "Charente Libre",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3F4emZnTWtSblhDUmNZMnpGc1ozLTBNeE1GRjdYXzROR050cTRMTk9kaXN6TzV1di1SM0VCYkxoQUFXbzh2WTd5R2ZSYXRkQ2dCWWpJc2JYSnl5aTk4OVBrSDc0NkdmTG5JbWQtQjgtYWIyTDZ6MUstYms2d1RvamJIU3p5Z2dxNWNKOGtJTzFpT3NIbkVRMW15MTFueWFCcWwzVXhzSzM3Y01jRFhibUZlRFdjWkhfa3IxX2RreHpJSXBD?oc=5",
-      "published": "2026-09-28T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Les clients de la néobanque Revolut ciblés par une campagne de phishing élaborée - Ouest-France",
-      "description": "",
-      "source": "Ouest-France",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRlBVMWVIN1I5eV8tWmdrRk83UGZjalpUZ19vWjRrX3c3cHNEcUFFZlBPV2VzREx4Z1FtZFQ4RnFJaXFEcXN0WXVydkcwSTRZb2tNYWV4WGx0S3B3NUtfdEJjTzNQTmVmZkV1SUg2UmNyWkxySGpvM3NCc0ZsdU1zeXQwdlBpd1dTcDNJNnBBVDdCZVIwc09ETy1tYWN5VThhb1lRcE5QLU03T0tXTHA2Z1Jnajg5UWtkQXJEQkdZeDNHdVR6cWRYNVh2LXhfZDkzOVE5Z3o2S1BXXzd6MkZjbUxwSHRzLVNpOG5IQ19YNUY5RGdoTno4RWxn?oc=5",
-      "published": "2026-09-22T07:00:00Z",
       "category": "email"
     }
   ]
