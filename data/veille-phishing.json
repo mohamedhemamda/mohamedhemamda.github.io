@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-21T15:21:28.487608Z",
+  "generated_at": "2026-12-22T00:35:49.135227Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-21T15:21:28.487608Z",
+      "checked": "2026-12-22T00:35:49.135227Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-21T15:21:28.487608Z",
+      "checked": "2026-12-22T00:35:49.135227Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-21T15:21:28.487608Z",
+      "checked": "2026-12-22T00:35:49.135227Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Cyberattaques, piratages, vols de données : comment reconnaître et signaler une tentative de phishing - RTBF",
+      "description": "",
+      "source": "RTBF",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb2NDWVhRNmF1aktickpkdzdhOTlFS0dXc1hCSUJxSExiR0Z2SHNIWVRCS0JmTm51ZC03NUNQQmV5dlNxd3dnLXU3S3ZOM2prY2ZxMFdELVdtRi1fVXVoNU9JWFZrbVNYMGFrT25QYmhkU3dFa1FFQVAyX0dmWDRaUFYxcFBtUjhlQVZGRWRKdUhYSHJWc0hveUVfMWJpaDMwa01vVzRQVHJuUFFuWjRrUXpXQ1dIMjA4ZFlFQ1VmQnAtMmhLZkJIeFlVSFRVc00?oc=5",
+      "published": "2026-12-21T17:08:23Z",
+      "category": "email"
+    },
+    {
+      "title": "Un vaste réseau de phishing mobile - L'Informaticien",
+      "description": "Un vaste réseau de phishing mobile L'Informaticien",
+      "source": "L'Informaticien",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFc2N1ZiRWlIem9ZRjhaY21udjBMcDkyRk1TVU9rVjJZalQ3TWdoMmxsZ3JJR0loMV9aU2NycUNzdXFJdEk4N3BaZE9NdWN1TjVDUm8zN2FEbWpoa3dmc3RqTlJkS1FmX1hEM2tvZVZHVUloSXdhd01OeE1vT2ZXS083VWswc2FrR3J3VFExeEF3T1VjZVhEQmI0aUdtM3BhR3puOFc2a04waXJjdEd4NDc3ckMzZnhs?oc=5",
+      "published": "2026-12-21T15:54:01Z",
+      "category": "email"
+    },
     {
       "title": "Cyberattaques et fuites de données en série: les bons réflexes pour éviter le phishing - L'Echo",
       "description": "",
@@ -136,11 +152,27 @@
       "category": "general"
     },
     {
+      "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
+      "published": "2026-12-18T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Bybit Card : fuite de données chez Thredd, gare à l’hameçonnage - CryptoTicker.io",
       "description": "",
       "source": "CryptoTicker.io",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MaXdVSFNJVFEtc0lzVl9sbkJVSnUzQUttRzd1ZWJFakZ1YnVrYTBKdGFpelI5UklCR1otVFZnRkpJbWlGMDkzQ3hJcjZEc2drbnhqN1lkaVN6NkdVVU9GWXNmSzkzbE5VNWxz?oc=5",
       "published": "2026-12-17T22:17:51Z",
+      "category": "email"
+    },
+    {
+      "title": "Du phishing signé par Microsoft lui-même : ce que l'on sait sur SoftSeal - IT-Connect",
+      "description": "",
+      "source": "IT-Connect",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMHRFbGdaVklpMFRmMEpLZ0pRZVRiMFkyS3dIUEpILWZoTk5CM3lRY3VaTkY3UHNqQTdOT1l3R2Q5WUZqb2ZaUHlpblhRd0l2TXEwMnJ5NXZPa2VJRkxrOUtLNlZIVU9GMlZ4a1UxS3RGcnc?oc=5",
+      "published": "2026-12-17T15:08:21Z",
       "category": "email"
     },
     {
@@ -237,14 +269,6 @@
       "source": "Clubic.com",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzZWZGFyUmw4S1dCM3oxbWxDNzQ1cmpzUGJBR1EwMEFFNnktU0wySTE5a3drd3VUYUZ5d0Z3ZS10ZHZTUVNYQzFkbjJva3FxX2t3SDcycjR0SDZSOXJZLTZhUzVXblJraDlIVlBkdExlNTJHdkdOc1JrZzlQLXNGb2J5bTM1LWxjUVJTZnNUVXRnRHRZVHA3TnZ1N1RQbWQzUUxNazJHUEM3WTQ2RWpCbTM5RmVmS1NzTTdJR3YxeE80RHhaTFR6SGRRekFtVTBnOXYweXdiY2hXX01lQ1pJYg?oc=5",
       "published": "2026-12-15T10:43:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Du phishing signé par Microsoft lui-même : ce que l'on sait sur SoftSeal - IT-Connect",
-      "description": "",
-      "source": "IT-Connect",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMHRFbGdaVklpMFRmMEpLZ0pRZVRiMFkyS3dIUEpILWZoTk5CM3lRY3VaTkY3UHNqQTdOT1l3R2Q5WUZqb2ZaUHlpblhRd0l2TXEwMnJ5NXZPa2VJRkxrOUtLNlZIVU9GMlZ4a1UxS3RGcnc?oc=5",
-      "published": "2026-12-14T17:40:53Z",
       "category": "email"
     },
     {
@@ -493,30 +517,6 @@
       "source": "Ouest-France",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRlBVMWVIN1I5eV8tWmdrRk83UGZjalpUZ19vWjRrX3c3cHNEcUFFZlBPV2VzREx4Z1FtZFQ4RnFJaXFEcXN0WXVydkcwSTRZb2tNYWV4WGx0S3B3NUtfdEJjTzNQTmVmZkV1SUg2UmNyWkxySGpvM3NCc0ZsdU1zeXQwdlBpd1dTcDNJNnBBVDdCZVIwc09ETy1tYWN5VThhb1lRcE5QLU03T0tXTHA2Z1Jnajg5UWtkQXJEQkdZeDNHdVR6cWRYNVh2LXhfZDkzOVE5Z3o2S1BXXzd6MkZjbUxwSHRzLVNpOG5IQ19YNUY5RGdoTno4RWxn?oc=5",
       "published": "2026-09-22T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Quishing : comment les QR codes contournent la sécurité des entreprises - ESET",
-      "description": "",
-      "source": "ESET",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0NxQTdvMmc3RnB0bEJPYVZxMlEwRzU2czIwX0QycUxPdXhRMmpWY2EtdFdLNWI3ZXpUTm5rajQ4bHlvM3J3UTZqLVg0NHliTk1BbkpBeXprNzk3VWRUdENEcWgzM19WVkx0U18waVRSWk5nWXBQWmJWRXh2TVZ0YnhTMEp0a3V6a0lLdTVGMmtGM1NCT1R6NE9ianBJQ25peVdoVXRIYjFJbmsxYnRKcGRkV2l0ZFlzMUNGS3F6M2RGY0Y2TmJhZVlORXJWWVdTdWRyTDRsZVJvbXZVQ2g0?oc=5",
-      "published": "2026-09-15T07:00:00Z",
-      "category": "qr"
-    },
-    {
-      "title": "Smishing : comment réagir face aux SMS frauduleux de livraison de colis ? - economie.gouv.fr",
-      "description": "",
-      "source": "economie.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcGt6RlFTSFZNMW1XUXZLU215VVQwcFJaUXJLa2dXdHhWR0tmRGlFYlZWaWVqQnZhV2wxdlJNM1dPVjA3OXlTWTB3c3c2YktaMVA2d2VzMTNyRmhPLWpOMHhhb0NqUWFnUE5SQ2JKdXJfVGJjQVpWbzRKVlZXWlkyMnRnTGNzZV9CMmR0azhRWWVnWHFEYTR4cDhxeS0teWd4NHZfT3l1ajl6cmpKWXhHdVJ2WXZfejJDbkRnWHFhZWhLaFU5dTltNWhCZUxvaE15SFZVNA?oc=5",
-      "published": "2026-09-14T07:00:00Z",
-      "category": "sms"
-    },
-    {
-      "title": "Facturation électronique : plus de vagues de phishing à venir ? - Daf-Mag.fr",
-      "description": "",
-      "source": "Daf-Mag.fr",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTG81anB6VUQzcWYzMEM0eUI4Q1YyMC1YeU1qTi1pNEtzUFVCekhReC04X1Q1X05EdUloanBLelA1Q0haWkcwQlRaaGZQWUtGZDE3U2NHelFRZF9KS2Y5dDVPMFpRSXoxZzh4UlRtVHl2WGxpM29IS2J6dDZnc3FYTE9ESjlwN1Z3SEpydWVxYWJfbFBGdnVZdFh1NlJYbjVTM1FFSWF5T1E2RnNKNkpyUGF1QTE0Q3h4aWgyRkFvTGxueFNL0gHKAUFVX3lxTE1yVk14ZWtaM2N3X0x0azlnZ2xub05uZUE3SHQwUnM4TzQwRDNBY3VIMWNUNTlGaFBZTGhPaHVOZ3g4WFBscUxNUlFzNjdhZDJWU0dkSkNwUktqcThCNmlqd0RYWks1ZnRQQ0J1R1Y0dXVreF9HU1ZNdHVETVN5WmN2TVI1Nzk2QzBXMERpeEQ5VlpZVGt1RWc3NDFidkdha2xHMGNLNUVIQndGS3IyeGpQM0pJN3ZBLUlrT0FDcnF1YTNzNDRVQjdYWUE?oc=5",
-      "published": "2026-09-01T07:00:00Z",
       "category": "email"
     }
   ]
