@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TP réseau : ARP, IP, ICMP et routage | Mohamed Hemamda</title>
+<meta name="description" content="Travaux pratiques réseau avec Wireshark : trames Ethernet, ARP, IP, ICMP et rôle du routeur. Rapports PDF, réalisés au Lycée Montalembert.">
+<style>
+:root{color-scheme:dark;--bg:#08100f;--surface:#0f1c1a;--line:#263d3a;--text:#d5efeb;--sub:#9cbcb8;--blue:#26f2d7;--violet:#a855f7;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 'Hanken Grotesk',system-ui,-apple-system,Arial,sans-serif}
+header,main,footer{max-width:1040px;margin:auto;padding:30px 25px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
+a{color:#137164}a:hover{color:#0e2925}.back{color:var(--sub);text-decoration:none}.pill{display:inline-block;background:#cee9e5;border:1px solid #b4d1cd;border-radius:30px;padding:3px 11px;color:#0e4f46;font-size:12px}
+h1{font-size:clamp(27px,5vw,44px);line-height:1.2;letter-spacing:-.025em;margin:18px 0 14px}h2{font-size:23px;margin:0 0 16px}h3{font-size:17px;margin:15px 0 6px}
+.lead{color:var(--sub);font-size:17px;max-width:760px}.hero{padding:25px 0 34px;border-bottom:1px solid var(--line)}
+section{padding:25px 0;border-bottom:1px solid var(--line)}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:20px}
+.card p,.card li{color:var(--sub)}.card ul{padding-left:18px;margin-bottom:0}
+.label{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);font-weight:700}
+table{width:100%;border-collapse:collapse;background:var(--surface);overflow:hidden;border-radius:12px;font-size:14px}
+th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--blue)}td{color:var(--sub)}
+pre{overflow-x:auto;padding:17px;border-radius:10px;background:#dbf1ee;color:#093832;font-size:13px;line-height:1.65}
+.alert{border-left:3px solid #fbbf24;padding:15px 20px;background:rgba(251,191,36,.06);color:#4a380b}
+.good{border-left:3px solid #26f2d7;padding:15px 20px;background:rgba(38,242,215,0.05)}
+.foot{font-size:13px;color:var(--sub)}
+@media(max-width:700px){.cols{grid-template-columns:1fr}th,td{padding:8px;font-size:12px}header{padding:15px}}
+
+.actionbar{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.action{display:inline-flex;gap:8px;align-items:center;border-radius:11px;padding:11px 18px;background:#c8e9e4;border:1px solid #b2d0cc;text-decoration:none;color:#093832;font-weight:600}
+.action.secondary{background:#d8e7e5;border-color:var(--line);color:var(--sub)}
+.action:hover{background:#c1e6e1}
+p{margin-top:9px}.meta{color:var(--sub);font-size:13px}
+.card p{margin-bottom:0}.footnav{display:flex;gap:17px;flex-wrap:wrap;align-items:center}
+</style>
+<link rel="stylesheet" href="../assets/document-popup.css"><script defer src="../assets/document-popup.js"></script>
+<link rel="stylesheet" href="../assets/theme-baie.css">
+<script src="../assets/palette.js"></script><script defer src="../assets/stats.js"></script><script defer src="../assets/gallery.js"></script></head>
+<body>
+<header><a class="back" href="../index.html#projects">← Revenir au portfolio</a><span>MOHAMED HEMAMDA · BTS SIO SISR</span></header>
+<main>
+<div class="hero">
+<span class="pill">Réseaux · fondamentaux · TP de formation</span>
+<h1>TP réseau : trames Ethernet, ARP, IP, ICMP et routage</h1>
+<p class="lead">Observation avec Wireshark des échanges entre deux postes virtuels, d’abord dans le même réseau, puis séparés par un routeur : ce que contiennent les trames et ce que le routeur modifie ou laisse intact.</p>
+<p class="meta">TP réalisé au Lycée Montalembert, en septembre de l’année scolaire 2025/2026, avant mon changement d’établissement. Les mêmes manipulations ont aussi été faites à l’ESUP. Les rapports portent le nom du lycée où ils ont été rédigés.</p>
+</div>
+<section><h2>1. Objectif</h2><div class="good"><strong>Question étudiée :</strong> comment deux machines situées dans des réseaux différents communiquent-elles, et quel est le rôle des en-têtes Ethernet, ARP, IP et ICMP ainsi que de la passerelle ?</div></section>
+<section><h2>2. Environnement</h2><table><tbody>
+<tr><th>Virtualisation</th><td>VMware : deux postes Windows XP (XP1 et XP2) dans un laboratoire isolé ; un Windows Server 2003 était présent mais n’a pas servi</td></tr>
+<tr><th>Réseau</th><td>Réseau virtuel LAN10, pare-feu Windows désactivé pour le TP, adresses IP configurées à la main</td></tr>
+<tr><th>Adressage</th><td>XP1 en 10.0.0.2/24, XP2 en 10.0.0.6 dans le même réseau, puis en 14.0.0.2/24 derrière un routeur (passerelles 10.0.0.1 et 14.0.0.1)</td></tr>
+<tr><th>Outils</th><td>Wireshark pour les captures, ipconfig, ping, hostname</td></tr>
+<tr><th>Notions VMware</th><td>Clone complet, clone lié, snapshot</td></tr></tbody></table>
+<p class="meta">Windows XP et Windows Server 2003 sont des systèmes obsolètes, utilisés ici uniquement comme machines de laboratoire sans accès à un réseau réel.</p></section>
+<section><h2>3. Ce que les rapports analysent</h2><div class="cols">
+<article class="card"><span class="label">Ethernet</span><h3>Structure d’une trame</h3><p>Préambule, adresses MAC destination et source, Ethertype, données et CRC ; taille de 64 à 1518 octets.</p></article>
+<article class="card"><span class="label">ARP</span><h3>Résolution d’adresse</h3><p>Requête en diffusion (FF:FF:FF:FF:FF:FF) pour connaître l’adresse MAC de la passerelle, réponse en unicast, champs de l’en-tête ARP.</p></article>
+<article class="card"><span class="label">IP</span><h3>En-tête IPv4</h3><p>Longueur d’en-tête 20 octets, longueur totale 60 octets, identification, indicateurs, somme de contrôle et TTL décrémenté à chaque routeur.</p></article>
+<article class="card"><span class="label">ICMP</span><h3>Écho et diagnostic</h3><p>Echo Request (type 8, code 0) et Echo Reply (type 0), somme de contrôle, identifiant et numéro de séquence, principaux messages d’erreur.</p></article>
+<article class="card"><span class="label">Routeur</span><h3>Passerelle</h3><p>Les adresses MAC changent à chaque saut, les adresses IP source et destination restent identiques de bout en bout.</p></article></div></section>
+<section id="rapports"><h2>4. Rapports</h2><table><thead><tr><th>Rapport</th><th>Longueur</th><th>Consulter</th></tr></thead><tbody><tr><th>Rapport de synthèse : ARP, ICMP, IP et routeur</th><td>8 pages</td><td><a class="action" href="tp-reseau-synthese.pdf" data-document-popup data-document-title="Rapport de synthèse : ARP, ICMP, IP et routeur">Consulter ↗</a> <a class="action secondary" href="tp-reseau-synthese.pdf" download>PDF ↓</a></td></tr><tr><th>Rapport ARP</th><td>12 pages</td><td><a class="action" href="tp-reseau-arp.pdf" data-document-popup data-document-title="Rapport ARP">Consulter ↗</a> <a class="action secondary" href="tp-reseau-arp.pdf" download>PDF ↓</a></td></tr><tr><th>Rapport IP</th><td>6 pages</td><td><a class="action" href="tp-reseau-ip.pdf" data-document-popup data-document-title="Rapport IP">Consulter ↗</a> <a class="action secondary" href="tp-reseau-ip.pdf" download>PDF ↓</a></td></tr><tr><th>Rapport ICMP</th><td>5 pages</td><td><a class="action" href="tp-reseau-icmp.pdf" data-document-popup data-document-title="Rapport ICMP">Consulter ↗</a> <a class="action secondary" href="tp-reseau-icmp.pdf" download>PDF ↓</a></td></tr></tbody></table>
+<p class="meta">Les rapports contiennent leurs captures Wireshark et commandes. Le rapport de synthèse reprend l’ensemble ; les trois autres détaillent chaque protocole.</p></section>
+<section><h2>5. Compétence illustrée et limites</h2><div class="card"><ul><li>Diagnostic réseau : lire une capture, repérer le protocole en cause, relier un symptôme à la couche concernée.</li></ul></div>
+<div class="alert"><strong>Pour la soutenance :</strong> les rapports sont rédigés avec « nous », car le TP était mené en groupe : il faudra préciser la part personnelle. Ce TP est une base de réseau, pas une réalisation d’entreprise : il appuie la compétence « répondre aux incidents » sans remplacer les projets. Sa correspondance avec le tableau E5 reste à valider avec le professeur.</div></section>
+</main>
+<footer class="foot footnav"><a href="../index.html#projects">← Tous les projets</a><span>TP réseau · BTS SIO SISR</span></footer>
+
+<dialog id="documentDialog" class="doc-modal" aria-labelledby="documentDialogTitle">
+<div class="doc-modal__panel">
+<div class="doc-modal__head"><div class="doc-modal__heading"><span class="doc-modal__eyebrow">HEMAMDA.SYS · DOCUMENT</span><h2 id="documentDialogTitle">Document</h2></div><button class="doc-modal__close" type="button" data-document-close aria-label="Fermer la fenêtre">✕</button></div>
+<div class="doc-modal__actions"><a class="doc-modal__action" href="#" data-document-open target="_blank" rel="noopener noreferrer">↗ Ouvrir dans un onglet</a><a class="doc-modal__action doc-modal__action--solid" href="#" data-document-download download>↓ Télécharger le PDF</a></div>
+<div class="doc-modal__viewer"><iframe title="Aperçu du document" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="doc-modal__hint">Si l'aperçu ne s'affiche pas sur votre appareil, utilisez « Ouvrir dans un onglet ».</p>
+</div></dialog>
+</body></html>
