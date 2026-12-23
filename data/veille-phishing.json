@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-23T06:00:12.089062Z",
+  "generated_at": "2026-12-23T13:49:17.111603Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-23T06:00:12.089062Z",
+      "checked": "2026-12-23T13:49:17.111603Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-23T06:00:12.089062Z",
+      "checked": "2026-12-23T13:49:17.111603Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-23T06:00:12.089062Z",
+      "checked": "2026-12-23T13:49:17.111603Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "LastPass, l'attaque de phishing LimoLane vise les mots de passe maîtres et les codes MFA - Pasquale Pillitteri",
+      "description": "",
+      "source": "Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVdBZjdGaktGc1V4RVRvel9ZWWlZZXZUa0ZIQnM4Qk1sRl9SRk1YeTVKSGhCSmxZZ1lsdlkzRFd1YTVfR21rVVdkMzQtcTJEa2trOVNFZUQ1WnNGV0R6WDlGQmNEOW5BYkdhWGF6SUJnb3hNU0R4Y1VuMlh1YUxMUmhjc2k4eGpKbE5zZDExZW1VenBpUElicTJ4dEZjTENqc2VEQS1naDJQTVAzVmdj?oc=5",
+      "published": "2026-12-23T09:15:13Z",
+      "category": "email"
+    },
+    {
+      "title": "Une campagne de hameçonnage vise les mots de passe maîtres et codes MFA des utilisateurs de LastPass - PC Astuces",
+      "description": "",
+      "source": "PC Astuces",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOFVyVkhvM0xGX3h0cEs0X3FLcy05NWNtM053ZFRRS29qSlE0Q2FfdWVoQUQ1d24wT0lFZTJVLXVMWkJvVXdBZlFWV0M1RUNwMWl1N3FRLTdydUI4RElEQ1d1bGNUUWh4cHQtTE82dVBHZGRhR1k1enF5S2NGOHBwRDV3Qm4tZFFPRFJ4UjBjUGpyRk5Wa2szd0lPQmo5TjZUTU1CZmh4OWR3ZUVNQmFzemRoTzVob3ZpajZEa0YyOFhZOThIQTBtSnhLV2MwRDJMRXN0VXJWMDRwZw?oc=5",
+      "published": "2026-12-23T09:01:26Z",
+      "category": "email"
+    },
     {
       "title": "Cyberattaques et fuites de données en série: les bons réflexes pour éviter le phishing - L'Echo",
       "description": "",
@@ -64,9 +80,9 @@
       "category": "email"
     },
     {
-      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - franceinfo",
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - Franceinfo",
       "description": "",
-      "source": "franceinfo",
+      "source": "Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOX0d2aXJoOW5KbHY0YXBpcG9reC1qRDVLT3I4YkZ1SjEyZFJnV0VKV2RFNEd0XzBMX1dZaFUwMGpwbTdTbmdFbGhqZVl4TDJtam9YRFIxQ3lDS3c4MG54bEZoYnp3OG9QOTdrLTdIZGI2N1psUkpMY1VjbVBWLV9PUTdraWVOOVFWQzBtUGFJX2phaVF3SVlQaWZmVUhvMWJ2bTdGZGRCcXVkeU9zVVhYaVhWeWZycUo4YWswZ1RtT2tNZk1jcTlhbEo0RmlHaE9haGt3LWJ1LTA2dE9qTmFRMWJ5TENTNVJqYndrMW5vbjR2Qk12bmtOdlBvVXBqZld6QWEyUUV2MWNKVlBtZkdZY09abkN4b2ViZlFqNHJGQ3pXbHRITElEaXFpQ3Q0Rllmd1FTcHpyckRFYW41UTRpaw?oc=5",
       "published": "2026-12-22T21:14:16Z",
       "category": "email"
@@ -77,6 +93,22 @@
       "source": "news.lavx.hu",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV0FjbmNCZURiU2g3bFZpdTZyd21NX1BZOHBLS2pzaXpRRHk3ekFWSmQ1Z20xUlFlTmxmRVhTcnhrelJEWlBDdlkyV1RtcTdIeldyZm5OMnI4ZGYzSkl0cHZOcVQxODBXUDh4bHYyd0luWjVaSTFrRk5SblQ2TnBPdWpzbFBMQ3lBR29xMi1KNEhtaThmdWRIMDkxNWZQelJvVFN6VWZmRDltR3hEaGx4bkZ3VlQ1WW0yZ0NTMHdBbndqUVNzTERzcWhfbXdNeGxTeFRhSU9uNjRLeDU5c3E3OFVlQQ?oc=5",
       "published": "2026-12-22T19:02:20Z",
+      "category": "email"
+    },
+    {
+      "title": "LastPass, phishing LimoLane contre le mot de passe maître - Meteora Web",
+      "description": "",
+      "source": "Meteora Web",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDRGRTJ6bUR4cTFXRlNZQlBMLUhHb1ZZRUM3MTNiX3N6REJ2TTBhVWVPZzFWbnFkMFZSdXN5U1JQMUY1eDZ2dnJyYngySkJDTE1WNnZqODBQd0FmSDFLWmMxNkxEdTFzN3Q2Y3M0Tkp3cWd2aVlCQ3VvY3AxTFd1NjRjYktDbEhFYWN6ZFQ3YXVzM0NPOHJsSFhpbU9JTXJp?oc=5",
+      "published": "2026-12-22T18:05:44Z",
+      "category": "email"
+    },
+    {
+      "title": "Casa révèle une violation de données clients et alerte sur des attaques d’hameçonnage - FinanceFeeds",
+      "description": "",
+      "source": "FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUi16c3JlMjdEaTBLTlRBNWoyN0FLN3RhY3R6RHB6TExvd1Zpd1ZVQTJnUzRhX2xRR1lJYTQ4amltb1E1RGhnUV9feTQ5VEF5VXMtWGJaaTZ1VHpGd0xWS3U4UmxUSFNNZEVDRWtZc0NVZTZ6TWc?oc=5",
+      "published": "2026-12-22T16:25:37Z",
       "category": "email"
     },
     {
@@ -485,38 +517,6 @@
       "source": "ici.fr",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUE13bFVvTXZlZlZKbUthR19IZzF4bVJjRmtLNmNLeHlURENhOWJ1dmVsbm1feVZGcXNLYU5RUDJVcFg0dUdYaFB1M3NTVGVfT1hmMFhUbUtfM1dxa2NYYVlRUmZNRndteFlIaE5OSU9DRjlPOWU1Rl9ZazFETFhMd1plakd6U0FyeDRDVXVPcFozUFlUQ0gyS2tKNTlzdVNNcjVlTmZTZWZUV1BhMjlVSjN5N2dremhZNXItYTlRM3p5RlQxQmsxc1gzWThZQUNNdWVpMUJNalZ1amx3NF83WQ?oc=5",
       "published": "2026-11-06T04:42:08Z",
-      "category": "email"
-    },
-    {
-      "title": "Malvertising et job phishing, à la source du hack de Binance - Silicon.fr",
-      "description": "",
-      "source": "Silicon.fr",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVRzOEtJNl9YbC1DQldhNU42TDRadG9reU1DZXkzYmpFbW5PVkNFeUNCWk0zOXc2Q2lFa3hjMy1NQm94N01YTmxtTzUzYzZBTkN0VmlXRWF1WktMdjVvUlhUQi0tQ2hiUW9CSEREUExKYVVnOFAzVnM4Vnk3UTdYZWNHWGFrZjFDY0HSAY8BQVVfeXFMUG1Dd0VRU1lvWHMxMW9KVmU5dUtUYVZ6QTZ3Y2F3UEM1UWtQdVNLV2RfQ2xvdUM5VWZrUmM0QVg0eWtSUk96WHpPSExWYm5QaGFHWFhTRlNyVTEtU3pHTlFBcTVHUGUxZEZDN3hqVjV1Z0N6enNUeWp4d3Q5WFFISXRIVG1vOFBDeGpZcWdmcFk?oc=5",
-      "published": "2026-11-04T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Arnaque en ligne : la banque doit-elle vous rembourser si vous avez transmis vos coordonnées bancaires ? - Service Public",
-      "description": "",
-      "source": "Service Public",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ITWFlWTZFQXVXNE0tUzEwZlFDeTc5S2hmSEVmcE1tN0ZIdDB6TUlZdlVBbUxpNVowdDItRDhWZ3VFQnhMMnJPbEV5UWhYRk1vYWRGclE5YS1IOTVrcEFoSWJGbEUxQUw4cUNraC04WE90Smc?oc=5",
-      "published": "2026-11-02T08:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Hameçonnage aux faux votes pour des concours sur WhatsApp - Cybermalveillance.gouv.fr",
-      "description": "",
-      "source": "Cybermalveillance.gouv.fr",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJMTndxc053U0lkT1Yxb3RYOXhyY0RnRFFhb3BWeEpJOG5WQ01JajNYU2NzbVc4dlVYa0pNcy1QeDM4UU91UGNKQlNUdE1GTm5PWS1LdU1IaGxyTnl3STRTd3lCc1pLclNpbmtOaVpzQUJOTVNDNEtyeEJieDFBZWRvTE5FZHBPLTgtYTZEUHBSZU9Ib01oN21POA?oc=5",
-      "published": "2026-10-27T07:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing : des chiffres et une décision de justice qui mettent les banques sous pression - La Libre.be",
-      "description": "",
-      "source": "La Libre.be",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbVd3TF8zSzlwa3k0Y1VwTnBpSGFtV0E2TzdzdmNOOE9HelVaY3dnTTNFc1BHeUdfQ2g1NTJjZ0dQQ0VnbThUT1lJNVJqdmNxbUZDeDBLTUU0QXF0RkgzcHhwcmUzaFVNYlFJUnRFcDBNRFZWb0RSOGNPczBBN1NVenpmbUVKaWdVamw0MnNXeUF1aGNzZmFhRHJpMUFkU2U3RUxxblhWTFk2bjRpcElGOFg3UVk3V1QyUjl5MzUzSUdQd3JrbXlqbzd1N2JkZDFPTXpVV2pBcHY0T1RwYTAwdkxReFNtS3BySkk2S0pKTmZiWEVfamNRRVYxSWZZYVBWR2U4STJxS0g?oc=5",
-      "published": "2026-10-25T07:00:00Z",
       "category": "email"
     }
   ]
