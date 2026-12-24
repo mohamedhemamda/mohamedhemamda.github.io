@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-23T22:56:10.207610Z",
+  "generated_at": "2026-12-24T06:04:39.309916Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-23T22:56:10.207610Z",
+      "checked": "2026-12-24T06:04:39.309916Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-23T22:56:10.207610Z",
+      "checked": "2026-12-24T06:04:39.309916Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-23T22:56:10.207610Z",
+      "checked": "2026-12-24T06:04:39.309916Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Phishing mobile : hausse de 380 % sur les appareils professionnels - KarloBag.eu",
+      "description": "",
+      "source": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTVUODJtMnNaaWxmbHZQNm1FaXNWNllKTWNDckJIN0pDUkdWRVFZS0t1Nng2aW5GUXpkVjEzUm1yZU5jYUo1a2pBLS1MdGoycTkxcWk2Yjg2TlV0LWsybzdmNmhJRllqbEJ6NDNmd3U0d0x5Q3NKT0pZSjRyYTVQQ2hUUEJJWWFQTWJhZEp3YkQxX1JoaTV6MnNEdnBsLWNPQ0EtVWloX1dUTC13ekY2YTFGOERmOVlLMVM4cGoxVQ?oc=5",
+      "published": "2026-12-24T05:25:53Z",
+      "category": "email"
+    },
+    {
+      "title": "Phishing LimoLane : l’alerte attribuée à LastPass - NeoTeo",
+      "description": "",
+      "source": "NeoTeo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzR1BvNFhaU25PTVNTQ2MyXzhtYWJ6TlVZTnI2WjVrc2diQTk5QlEyMGdYaFlDMUVGWFE1eEUwRWlmVGF4a0JZM1UzVXlCTm9LekFYckVNX0tuc0w2T3F3UGNFb3EzOE1oMnlFa3dPQk1ETDJzc3p5M3drX2YwZw?oc=5",
+      "published": "2026-12-24T00:27:37Z",
+      "category": "email"
+    },
     {
       "title": "LastPass alerte sur une dangereuse attaque de phishing qui vise les mots de passe maîtres - TechRadar",
       "description": "",
@@ -80,7 +96,7 @@
       "category": "email"
     },
     {
-      "title": "LastPass alerte sur une campagne d’hameçonnage LimoLane - eSecurity Planet",
+      "title": "Une campagne d’hameçonnage visant LastPass transforme les codes MFA en nouvelle surface d’attaque - eSecurity Planet",
       "description": "",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjVpYnJxN2lUdWtQbzBKTmdFNnlXTjZzM0VTTmVDMzVpLWR1X05NcS15akl3RE5WNTdJYmwxQVJEcFV2QkIybGVPRUJpQ1doN0E0RnZlaUNTcGVxWThLLVBRc1ZBVnZ2Qk5jdWhRcTg4Q0hYUjJBR3JqODMwVzhKQXZSaHhwZ3hiLUlMZVRzWlpXOGt2NlV4UVAwUW1fdTlZWnlEYjVJbmpkUWtPYW1Obng0Y3BiSTRjQTdfM1RZdE91eUZzSlVQLWhENWlSYmc5RmpEM1hB?oc=5",
@@ -96,9 +112,9 @@
       "category": "email"
     },
     {
-      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - franceinfo",
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - Franceinfo",
       "description": "",
-      "source": "franceinfo",
+      "source": "Franceinfo",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOX0d2aXJoOW5KbHY0YXBpcG9reC1qRDVLT3I4YkZ1SjEyZFJnV0VKV2RFNEd0XzBMX1dZaFUwMGpwbTdTbmdFbGhqZVl4TDJtam9YRFIxQ3lDS3c4MG54bEZoYnp3OG9QOTdrLTdIZGI2N1psUkpMY1VjbVBWLV9PUTdraWVOOVFWQzBtUGFJX2phaVF3SVlQaWZmVUhvMWJ2bTdGZGRCcXVkeU9zVVhYaVhWeWZycUo4YWswZ1RtT2tNZk1jcTlhbEo0RmlHaE9haGt3LWJ1LTA2dE9qTmFRMWJ5TENTNVJqYndrMW5vbjR2Qk12bmtOdlBvVXBqZld6QWEyUUV2MWNKVlBtZkdZY09abkN4b2ViZlFqNHJGQ3pXbHRITElEaXFpQ3Q0Rllmd1FTcHpyckRFYW41UTRpaw?oc=5",
       "published": "2026-12-22T21:14:16Z",
       "category": "email"
@@ -256,18 +272,18 @@
       "category": "general"
     },
     {
-      "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9JMUduYmJ3anJPRTAzdlFsUGVCbFhXTllwcVRIV0txZnh6N1lXdERQTWpvaGdtWXpWaWRLUE93WlNVVzRZWERIUWlCRGxmb3hmOXFCa1NXOTNzaVEweS1FVlpFZWgzaEVac1M5M0RCM1A3UnZFbjhqcWpUamRQdEF1Sjg5eER5WG05V2pzYzA2VllYYmdBN0RlbUpuQ0R5UmJoVHR6dG02YmhOUmlfZkFuR05GcmJ3eEFYNHdGOHM?oc=5",
-      "published": "2026-12-18T08:00:00Z",
-      "category": "email"
-    },
-    {
       "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
       "description": "",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
+      "published": "2026-12-18T08:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9JMUduYmJ3anJPRTAzdlFsUGVCbFhXTllwcVRIV0txZnh6N1lXdERQTWpvaGdtWXpWaWRLUE93WlNVVzRZWERIUWlCRGxmb3hmOXFCa1NXOTNzaVEweS1FVlpFZWgzaEVac1M5M0RCM1A3UnZFbjhqcWpUamRQdEF1Sjg5eER5WG05V2pzYzA2VllYYmdBN0RlbUpuQ0R5UmJoVHR6dG02YmhOUmlfZkFuR05GcmJ3eEFYNHdGOHM?oc=5",
       "published": "2026-12-18T08:00:00Z",
       "category": "email"
     },
@@ -416,6 +432,14 @@
       "category": "email"
     },
     {
+      "title": "Expert | Phishing: jusqu’où faut-il protéger l’imprudence? - L'Echo",
+      "description": "",
+      "source": "L'Echo",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDQxcXY4UG5OOWlZLUtlQnRtX0FFdnpoSVRUcUNwWTM2dVZ1bjhHb2NPd1V3V2FjM3U1SEN5cW5sMFVQbVo4QTNLTXhXOE56ZWhuRWhaUjAzbUplYTRhUUd0Q05qNVdQMzVMUkVrOGVVMFlWOVRzZ1phWXlIbXl5eHdLV2xJbXA1bWZ1OEszVHRaRUNla0hZYUNJU0hhY25lUEk3bXdVTGV3QQ?oc=5",
+      "published": "2026-12-08T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations - Le Monde Informatique",
       "description": "",
       "source": "Le Monde Informatique",
@@ -448,12 +472,28 @@
       "category": "email"
     },
     {
+      "title": "Données personnelles volées ? Peu importe (tant que la méfiance est votre réflexe par défaut) - ITdaily.",
+      "description": "",
+      "source": "ITdaily.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYTdPZHB6cGNfOG1GbmJ1TlBuS3BXbTFNNFRRWWFuVkZaOXh3UlRITlhsTXJrR3Voam1LRVhMa1BhUl9PUHg0TGwyVHVyLXcxRlVDdGo4eGZGclQzU2U1Z1NJSkYwMzNjMHcxQ0MwUzVlcmh2NS0xbmpHcWs4Z0NZNVlZZkg?oc=5",
+      "published": "2026-12-01T08:00:00Z",
+      "category": "general"
+    },
+    {
       "title": "Contenus utilisateurs : le noindex ne protège pas du phishing - Abondance",
       "description": "",
       "source": "Abondance",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHhIWkM1dTd3R1lfX1RRRXAzc2ZKZzQ4TTQtVTVnc3gxVzhhLXNZVUJYVndoSWxRWXBBaHpxYk5GNVR2N01QLXFHRjVZLUlydU91SzhNYjVHT0xRYWlpd0JhU3dVNVZpcFRuUElablBleGEzUVNzeGZ5aUs0SzZqa0hPckJiX19RUG1IOWZuNDNOMTRuNGRrODJfRUNOOEVzbmpjWW9SWXJHN3M?oc=5",
       "published": "2026-12-01T08:00:00Z",
       "category": "email"
+    },
+    {
+      "title": "BrokerSiphon : Du Vishing sur Teams au Rançongiciel - SOC Prime",
+      "description": "",
+      "source": "SOC Prime",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnVnY3pvc0tKUm1LYnZUMlBGdU92WnM0MlZLUXdROVNqYzRFbkxqbmJmX3F4dDdYSVp3MmNwUVh2eVhvN003S0xzWlFCdmNZdnVJMXVHb1hsNXpPUmVxY25iT0QtMGVjVmpRd0ZzMGl4eDktd196NDBMVEVkSlZ0YWFtM2JOczNERVRzeWZQV09MTHJTVGFucnpSX19mdk8tTEFhaGZjb2VmSUF3SWdTdm0zOHl3b3c?oc=5",
+      "published": "2026-12-01T08:00:00Z",
+      "category": "appel"
     },
     {
       "title": "Les attaques Com Vishing et AiTM ciblent les données cloud - SOC Prime",
@@ -477,46 +517,6 @@
       "source": "RTBF",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUZSV0FWWjRnWWlKUnBPOGp5eE1KWWdndlI1UlVxRU9ZWWVfeUJxdTk1REMwQkdTdEg5T1RBaTFSMFhxb0ZhOTRZczZ5OVdCU1A5U1FGdVY0LW9UX1ZWYlpxQ1E3b3BnblJtODFBQlZZTUlOWGc1a2tGaDRfT1FWcnFMdGdwU1l2ZUt0V09ITmlacnRIM3ZjdnQtelh6RnFEcC03bzVnVEhsUzROVFJ1aw?oc=5",
       "published": "2026-11-30T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing, IA et vols de données: Les cyberattaques gagnent du terrain - Leman bleu",
-      "description": "",
-      "source": "Leman bleu",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUJBUGR2c2phVDV0RmJabXpZVnoxX2xoUkJPWVNmejkzVGVDd194ZGdSMkJRM19KY09WUl9SeWJvZ1Z2MEpUTW1QZzdrbFd3QmZheklub2lGcDJpRW1DdElfV3hWTE1xRHBWci1tZ3NqSFZsaWZxS29iREdnbUFFUEw0NjNmSk96UGRfc1RDME96RXBvamwxUnk5MVFLanl2RWNwV1pPMlkzaEJSYzg5VVBnQlk5RmthWXc?oc=5",
-      "published": "2026-11-30T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Tentative de phishing : les données des élèves préservées - Lequotidien",
-      "description": "",
-      "source": "Lequotidien",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFdfWWxibXpDa0pGVnphMV9UTDRnR1pFZmcwU3hXTl81ajV6MThNWEdTRE9GVkFnY2gzZXhYSWdYZnN3RjJLY0NaOGxweTdMTUFseURhR3VILXhhSi0xS2R1RzNoZWF3SS0wbFdseU9mZzVlX3ViSzUzTFA0YXdzdVB1ZkpVaXRFM1YwcUo5TzA0NnVWV2kxdmU0MnVzbDViSmx3?oc=5",
-      "published": "2026-11-30T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Face au phishing, NordVPN rivalise avec les grands noms de l'antivirus - DegroupTest",
-      "description": "",
-      "source": "DegroupTest",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGxRaHJYU2ZMVjFZd1lYS09ucjBzQUV0Q0lkbTJuUExlclc2eHVXYXhNbEJYNzFnY1RrNDBjNkp2cl9BUUZQOGp4YmVkQi1rZXZjSWRqZnZzcVhpekNoOXlkTEdlMWRFZ2FxTjdsdVdjNVUxSXZkZ0RkUlpGNVJIczl3YkNOaFhkMXpoVWxVbkNUY0JhT2pBdlp6NEJFOHk4WW9VRWk0QVpCRHM?oc=5",
-      "published": "2026-11-29T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Les TPG victimes d'une fuite de données: ce que l'on sait - Tribune de Genève",
-      "description": "",
-      "source": "Tribune de Genève",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVBrZU91Ni1WS1E3dGZJeEdra1g0NFRKdE94LWl6bnB5UGotdnExZ3ZZQzdxS1E5V01HR29QcXFXQlJFT0twOUFHRjViZmJVdWxlVzNuU09FLW5aemVISjVJSEdxVjUtcXZCTzJQVC1xNlFPVk5CbzFYOUdpQ3BaMmxlZ2UtcFE2a2xEdFp5YTJaVnFJbHZDbFU0TnVsQQ?oc=5",
-      "published": "2026-11-27T08:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "En pleine mutation, le phishing est toujours plus insaisissable - L'Echo",
-      "description": "",
-      "source": "L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0xjTmR0TXVxdkJOb1huNFhGWDRxeVNOQ19yVXdrUU9kTjY5M3FPVS14ZTRRYmlXUWllYnhYMDNJdUJpX1pNOWJFc1pISVQwQnFRbVExTEc4cTdyaHB1ZE5FQmtsOVdEdHItSXpENGY1aXZ3SFl2M0MzdHM4eU5YT2tiaFd5Yy1BYmdaaFM0WFZzTXBRR1E3SWxGcjJJOEktMG9EczVSSUJ4S2ZuOTdGcU0ySG1CWWlrdXhyMTljc3VudGRVRHk3d2JIT3Nzdw?oc=5",
-      "published": "2026-11-27T08:00:00Z",
       "category": "email"
     }
   ]
