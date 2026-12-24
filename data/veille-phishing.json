@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-24T06:04:39.309916Z",
+  "generated_at": "2026-12-24T13:52:58.639878Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-24T06:04:39.309916Z",
+      "checked": "2026-12-24T13:52:58.639878Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-24T06:04:39.309916Z",
+      "checked": "2026-12-24T13:52:58.639878Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-24T06:04:39.309916Z",
+      "checked": "2026-12-24T13:52:58.639878Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Fuite de données chez IKEA via Yotpo : risques de phishing et les précautions utiles et les bons réflexes - KarloBag.eu",
+      "description": "",
+      "source": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYjdpc3l6ODdUYWdFd2xRUEVFOENuVW9wdUdSU3kwOFpFNkdKWXpaMm1fTWhBVmE4UWJfd2FlUGJBRkRiT3VuSk1lM2NWeTl4cEVZemh4OFJuWTM5NXhSbHpXWGdsdW9tVFkyUWplZERGckJvV1dqdkdpZ3BpczJqUC1RbDdrRUFZSHJVRi1FYnFXRWpLUmljTlJsUmlkQ1VraWk5c0NqbVBKRUhORGtfTHViaEVuWkxNVHJwcTNSYw?oc=5",
+      "published": "2026-12-24T10:58:46Z",
+      "category": "email"
+    },
+    {
+      "title": "Vous attendez un colis DHL pour Noël ? Attention à cette redoutable arnaque par SMS - TechRadar",
+      "description": "",
+      "source": "TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGFIS05lelhPQ0RqdHhIYWtkbnRTMWdtTUF6WXNud2NzSmx1Mjd0STZLdnR1VVU2OV90a3dVSGhzcjBZUnRhcFYyNnVjZmV6RWdlb0prV3lWZ0lwc2NXVnliaE41ZDN6UnFKNEgzcDNrcEZtTzNzcHFRUUQzSFBvMGhTTHQ0WmJISXF1SjNGdG5wSWJsY2tlRkNqaFRwLXJneVFKSGZxbGxqSHJlc3NjYXV2c182dkZiUWRxRTJkN1gwNUFJOWZwbQ?oc=5",
+      "published": "2026-12-24T07:26:18Z",
+      "category": "sms"
+    },
     {
       "title": "Phishing mobile : hausse de 380 % sur les appareils professionnels - KarloBag.eu",
       "description": "",
@@ -112,9 +128,9 @@
       "category": "email"
     },
     {
-      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - Franceinfo",
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - franceinfo",
       "description": "",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOX0d2aXJoOW5KbHY0YXBpcG9reC1qRDVLT3I4YkZ1SjEyZFJnV0VKV2RFNEd0XzBMX1dZaFUwMGpwbTdTbmdFbGhqZVl4TDJtam9YRFIxQ3lDS3c4MG54bEZoYnp3OG9QOTdrLTdIZGI2N1psUkpMY1VjbVBWLV9PUTdraWVOOVFWQzBtUGFJX2phaVF3SVlQaWZmVUhvMWJ2bTdGZGRCcXVkeU9zVVhYaVhWeWZycUo4YWswZ1RtT2tNZk1jcTlhbEo0RmlHaE9haGt3LWJ1LTA2dE9qTmFRMWJ5TENTNVJqYndrMW5vbjR2Qk12bmtOdlBvVXBqZld6QWEyUUV2MWNKVlBtZkdZY09abkN4b2ViZlFqNHJGQ3pXbHRITElEaXFpQ3Q0Rllmd1FTcHpyckRFYW41UTRpaw?oc=5",
       "published": "2026-12-22T21:14:16Z",
       "category": "email"
@@ -502,22 +518,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnR0NHNWdEpIOFhyQ0ppVkplSHUwR01yUmpkbW1YcDJFQVFQMld5OGpSOU15d1FXQkRMUFFqMjdBdGotdzBpbmNncl9XQjRTYXE4NDRnOGNTRHRQTk15T0YwSDZoNnJ4TWRjR0t0SmZ2YnlTSzdUSmYzSDk2dUFweGJhT2lTdGpfX3JBdlJVM1gyX0FZdUZ5aUF1R1RydkJkY1hVQ2lFaEl4bXd6c2RrWUtCT2taR3NxWjEzbWp0Zw?oc=5",
       "published": "2026-12-01T08:00:00Z",
       "category": "appel"
-    },
-    {
-      "title": "Phishing : les plaintes se multiplient, y aurait-il des failles du côté des banques ? - La Libre.be",
-      "description": "",
-      "source": "La Libre.be",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLWRyNUN0cm9oX3FHU2otOFBVNF8wLVFxdzZ0Zy0yQ0l6UUhtZi1vS1NJbkYzN2M2NDdQNDVRMy1wN2RUV2Z4Q0cyYlZwemFiYzd4Wkc0VmFvRHJLRXZrZ21oYjdXekNCdlhqWjNZdEZHeHhZX0JzYUswOXJMb2xlNDF1VWdEdnJsR2RNajJpbUc4LVY4TTJjVjh3WXNPSWdwTnNWaGt1dmI4RUprQVREc1hWb09QWFpYdklBM01waFhrOXd0QUx1ajNNdVpLUVRPMGJyMzlPWVFhRzlPcXdINERDc2prS1U3UEFqdDhZelhaMm02NlRv?oc=5",
-      "published": "2026-11-30T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing : Belfius et Keytrade traînés en justice par des victimes d’arnaque - RTBF",
-      "description": "",
-      "source": "RTBF",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLUZSV0FWWjRnWWlKUnBPOGp5eE1KWWdndlI1UlVxRU9ZWWVfeUJxdTk1REMwQkdTdEg5T1RBaTFSMFhxb0ZhOTRZczZ5OVdCU1A5U1FGdVY0LW9UX1ZWYlpxQ1E3b3BnblJtODFBQlZZTUlOWGc1a2tGaDRfT1FWcnFMdGdwU1l2ZUt0V09ITmlacnRIM3ZjdnQtelh6RnFEcC03bzVnVEhsUzROVFJ1aw?oc=5",
-      "published": "2026-11-30T08:00:00Z",
-      "category": "email"
     }
   ]
 }
