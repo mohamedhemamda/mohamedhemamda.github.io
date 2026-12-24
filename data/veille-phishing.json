@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-24T13:52:58.639878Z",
+  "generated_at": "2026-12-24T22:54:59.539265Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-24T13:52:58.639878Z",
+      "checked": "2026-12-24T22:54:59.539265Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-24T13:52:58.639878Z",
+      "checked": "2026-12-24T22:54:59.539265Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-24T13:52:58.639878Z",
+      "checked": "2026-12-24T22:54:59.539265Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Pathé Suisse alerte ses clients après ce mail qui réclame 45 francs par mois - 24 Heures",
+      "description": "",
+      "source": "24 Heures",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1VQNTFTMzZaZVM1T2JYYmF2bUdpbHJ6cU5xYmtUOFBYWi1DcDFyLVNfTmpSaHI1ajVVRHMzZERLLWVtSjZ1T1hmODZfUDJnRmZvNzlOYWthbzFXcVlRMHRtZGY2WUE1dHNQQ2x3eXZFLXZtYmppMmo3MEhWX2pQNWx1TGVscTQwZkxPaW50SElWaTY1?oc=5",
+      "published": "2026-12-24T17:00:48Z",
+      "category": "email"
+    },
+    {
+      "title": "Fraude et hameçonnage en hausse pour les Fêtes cette année - Courrier Laval",
+      "description": "",
+      "source": "Courrier Laval",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qdDZsNF9meEdKWTNfR1RJUnQwV3ljamd5SnpTeWpwTWhKOWF2Mnh0Ull6RnRfVEhhSVVpN1puMVlxMU1uMFA2emk3Mk4tODduQmgtQXowMm44TTBkRmkwYVNWeFVGMnBIRC1MZG16VlFDWDgyYTFDcVJ3WVdBZw?oc=5",
+      "published": "2026-12-24T15:30:13Z",
+      "category": "email"
+    },
     {
       "title": "Fuite de données chez IKEA via Yotpo : risques de phishing et les précautions utiles et les bons réflexes - KarloBag.eu",
       "description": "",
@@ -502,22 +518,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHhIWkM1dTd3R1lfX1RRRXAzc2ZKZzQ4TTQtVTVnc3gxVzhhLXNZVUJYVndoSWxRWXBBaHpxYk5GNVR2N01QLXFHRjVZLUlydU91SzhNYjVHT0xRYWlpd0JhU3dVNVZpcFRuUElablBleGEzUVNzeGZ5aUs0SzZqa0hPckJiX19RUG1IOWZuNDNOMTRuNGRrODJfRUNOOEVzbmpjWW9SWXJHN3M?oc=5",
       "published": "2026-12-01T08:00:00Z",
       "category": "email"
-    },
-    {
-      "title": "BrokerSiphon : Du Vishing sur Teams au Rançongiciel - SOC Prime",
-      "description": "",
-      "source": "SOC Prime",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnVnY3pvc0tKUm1LYnZUMlBGdU92WnM0MlZLUXdROVNqYzRFbkxqbmJmX3F4dDdYSVp3MmNwUVh2eVhvN003S0xzWlFCdmNZdnVJMXVHb1hsNXpPUmVxY25iT0QtMGVjVmpRd0ZzMGl4eDktd196NDBMVEVkSlZ0YWFtM2JOczNERVRzeWZQV09MTHJTVGFucnpSX19mdk8tTEFhaGZjb2VmSUF3SWdTdm0zOHl3b3c?oc=5",
-      "published": "2026-12-01T08:00:00Z",
-      "category": "appel"
-    },
-    {
-      "title": "Les attaques Com Vishing et AiTM ciblent les données cloud - SOC Prime",
-      "description": "",
-      "source": "SOC Prime",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbnR0NHNWdEpIOFhyQ0ppVkplSHUwR01yUmpkbW1YcDJFQVFQMld5OGpSOU15d1FXQkRMUFFqMjdBdGotdzBpbmNncl9XQjRTYXE4NDRnOGNTRHRQTk15T0YwSDZoNnJ4TWRjR0t0SmZ2YnlTSzdUSmYzSDk2dUFweGJhT2lTdGpfX3JBdlJVM1gyX0FZdUZ5aUF1R1RydkJkY1hVQ2lFaEl4bXd6c2RrWUtCT2taR3NxWjEzbWp0Zw?oc=5",
-      "published": "2026-12-01T08:00:00Z",
-      "category": "appel"
     }
   ]
 }
