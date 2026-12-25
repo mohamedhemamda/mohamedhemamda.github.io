@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-25T13:47:12.476887Z",
+  "generated_at": "2026-12-25T22:55:16.295302Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-25T13:47:12.476887Z",
+      "checked": "2026-12-25T22:55:16.295302Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-25T13:47:12.476887Z",
+      "checked": "2026-12-25T22:55:16.295302Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-25T13:47:12.476887Z",
+      "checked": "2026-12-25T22:55:16.295302Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Phishing : avec l’intelligence artificielle, les arnaques deviennent de plus en plus difficiles à détecter - RTL Info",
+      "description": "",
+      "source": "RTL Info",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTc0UERJenJ0SlUtTktZbm96WURmNkVwVzBNZHFrVURQVVdRcVNkZjVxX2tadGl3M3B2X2g4dVRRT3B3TnpnTl82NzlNSXdzdHZkbUYxdVNNWEtMZmg3dk9KQUhEM290Qll2cUtUeWptelJzbzBJOEpRbV9KSWdJMHlYOXNYYWJxTEh2TTRha2pQcGJTaGdnX04wQVVKU0ZKbjg0TExfNzFPX0Q4Qm9ibjhGZG1MenNsRTJjYlRhcFkteG9ENm9BVFo4djdpRHNy?oc=5",
+      "published": "2026-12-25T17:05:17Z",
+      "category": "email"
+    },
+    {
+      "title": "Arnaque DHL par phishing : fonctionnement de l’outil Kylin - KarloBag.eu",
+      "description": "",
+      "source": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNG81a1Q5NzJfZlNoLWNhNUhLckExZUpRY0JoTl9oUkpXaHJ5bXFLalNpZ01ldzZPaURlRmdRbnloYVhfamczNE5BUE5ldkhOZWZweVR5MWlMREg5YWRPTVpUNEpqOXcwQ0Z5YU9xZXVJLVRxQkhBbURzY09vMXVSR3dRZ1F1VHFDMEdkWlNpaDRZTllWM2VkWGgyQUZlQ1ZNU3l6SG9uMWVOUTk0c085dnZmTHJlWm5MNU9YTmYyaw?oc=5",
+      "published": "2026-12-25T15:23:42Z",
+      "category": "email"
+    },
+    {
+      "title": "« Grâce à l’IA, on peut vraiment arriver à faire un aspect très réaliste » : comment éviter de se faire piéger par les mails frauduleux ? - RTL Info",
+      "description": "",
+      "source": "RTL Info",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR2Q3Vkh5NjF2eW9LcXNoZHZyOG5MY29Ta3dKN3luVHpkd3lKX1NVSVZwOHVfTUR5bVo0MVdqSUlLUzRBQmk5bV9kVU0tWElpUENlNWVLNzhxcmNUU2xldnN1Zi1iNGRqc0RTOFhoVTBnNlBrdWJ0QWR1cjJqWEU2cFR4dGxkV0thVWtWeXl4WlN5c2V5OVVsWnMzWXp4TnJiTGQ1bE1yN0VsMHBfb2ttNFRjNXIteWhjUU9YZ09KNm1xOGFmV29xM2tjdGhxSGg3OEx2a3hITjJJWjBON3A0?oc=5",
+      "published": "2026-12-25T15:05:02Z",
+      "category": "general"
+    },
+    {
+      "title": "Proximus, accès aux journaux web et alerte phishing - Linformatique.org",
+      "description": "",
+      "source": "Linformatique.org",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWVIQ0lrc3lqaWRhWWZaRmhHRVFLYTNtWGp2ZVhYRmhqd2tiMW1uZlJxVjd3QWQxTzhYbXF3ZU9YU29xMDBrSnJJRWJGazB6X295RFBQOUctelBOVmZWT2ZwTWtrMFE0ODhqQVQteVlsclRacEl3VEFOZWp6ZTRxYVlfMW5FWktQZUVWR25SNA?oc=5",
+      "published": "2026-12-25T13:53:00Z",
+      "category": "email"
+    },
+    {
+      "title": "ZenFacture : coupure et alerte phishing après incident - Tinynews",
+      "description": "",
+      "source": "Tinynews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkZ3F5SlAxNk1rYlJScTdkOS02TXpXbmdNMi1qSHVDdkNPUm9fejZhRzBjLUw2YXVibk5pbGZ4Y3BUQ1MtcmhHYzMwck9LUVdMdGp6RGN0bGZDRnROZG9pTDAzbldXckhkeC0yeThPaV9zcExSZm84?oc=5",
+      "published": "2026-12-25T11:34:07Z",
+      "category": "email"
+    },
     {
       "title": "My TotalEnergies : accès non autorisé, coupure préventive et alerte phishing - Tinynews",
       "description": "",
@@ -477,46 +517,6 @@
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNODYzNVhSTW5IdnVBdTBRaDVtLWsxbmp3RmNSdC10Qmo0YUI3blZFMC1rdUY5dWdPRmdQbGxwdVI3RHVjb0ZYLVpHbjlfX09QMV9scU95djk1UjVYb3VKV1ZlWGJlVHV1blZidnJDS1RpM3RZVXE4YWNtUVlVV01iZ0RtVk13b3NheVRqSG02VlR4am11aU4wcEt6bFZRUDUzTEVaQU1ZMDJVT3NlZGhhaXRGQmtUYVlqTFBDODU2TjlibjhqN2hQNmRfQWdlMFM2dFpiZ2o0X0dxc0I0VGFMWDF1alpNQQ?oc=5",
       "published": "2026-12-09T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Expert | Phishing: jusqu’où faut-il protéger l’imprudence? - L'Echo",
-      "description": "",
-      "source": "L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDQxcXY4UG5OOWlZLUtlQnRtX0FFdnpoSVRUcUNwWTM2dVZ1bjhHb2NPd1V3V2FjM3U1SEN5cW5sMFVQbVo4QTNLTXhXOE56ZWhuRWhaUjAzbUplYTRhUUd0Q05qNVdQMzVMUkVrOGVVMFlWOVRzZ1phWXlIbXl5eHdLV2xJbXA1bWZ1OEszVHRaRUNla0hZYUNJU0hhY25lUEk3bXdVTGV3QQ?oc=5",
-      "published": "2026-12-08T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations - Le Monde Informatique",
-      "description": "",
-      "source": "Le Monde Informatique",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa19PZHpIczZyZkQzMkV0bDBzV0FuSTNwU01acjFkWkFYT3BaWmw3amRzek8yREI1UDJqREY5WjhoYzg3U1lJY2ZnMnZvSFppdnF3RG5FSlB3Y0taUVItdXQtWXNmMnBUMlpXMlh4T2lCbWxRb2ZJT2k1U3lweldnUmZtMWpJcWYyS2dxLTRhclZubEktOVg5emdRWGhJdkJDMWc2bEVuVVNaX0cycGNqbDFyRFQzckZfQU1WWmpRMnI1ZmFZ?oc=5",
-      "published": "2026-12-07T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Un escroc du phishing trahi par son propre logiciel cracké - Korben",
-      "description": "",
-      "source": "Korben",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pd0NxTTBtQnp4bVNKbGNKZWNvWG1sWjhIZW9zTTRUemxueFRKSk8tSUdlX0NuYWNxRXp0M196cXZJdW5xUWcyaFRWNHFvRmdmNVZyUE5Ea0owOUR2VlhGQnZBY1ZkRG9kb3NSSmFPSXBTVnc?oc=5",
-      "published": "2026-12-03T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Semaine 48 : L’hameçonnage par code d’appareil : Quand des expéditeurs connus se transforment en piège - Bundesamt für Cybersicherheit BACS",
-      "description": "",
-      "source": "Bundesamt für Cybersicherheit BACS",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xZ1ZwNUJURnotWDVERHBfaUkwelpjRnQ3YTNSQXRLdVlwZmdib1dBODhTUlcxNGN6THBGWk5mYzR4TEFtOEtlUEYtLWtSZw?oc=5",
-      "published": "2026-12-01T16:03:01Z",
-      "category": "email"
-    },
-    {
-      "title": "MaxOutil : hameçonnage visant ses clients, fuite de données non établie - Fuites Infos",
-      "description": "",
-      "source": "Fuites Infos",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWmRoVzJucUFyYTRMRERJZmthTG9JS2xsTmpmRnpSd2Y5Ulk0QWVBTG95LXZVXy03OUpTaXN6TjIwcGg1WFFaSWQ3X0QtdGtPNnFNSERmekg2bEVJVU5Z?oc=5",
-      "published": "2026-12-01T08:00:00Z",
       "category": "email"
     }
   ]
