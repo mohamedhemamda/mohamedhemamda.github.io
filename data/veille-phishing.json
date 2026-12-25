@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-25T05:59:42.567616Z",
+  "generated_at": "2026-12-25T13:47:12.476887Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-25T05:59:42.567616Z",
+      "checked": "2026-12-25T13:47:12.476887Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-25T05:59:42.567616Z",
+      "checked": "2026-12-25T13:47:12.476887Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-25T05:59:42.567616Z",
+      "checked": "2026-12-25T13:47:12.476887Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "My TotalEnergies : accès non autorisé, coupure préventive et alerte phishing - Tinynews",
+      "description": "",
+      "source": "Tinynews",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDV3lkRmhLOHdVSGJrYmtRZTl1LU1JNFkxcTg0VUdaLWtRbHN2ZU9nSDEyWGhJVkFXdFBPdFZHbWhoNWJ4aFFFc2lxS1RfYUtIOUQ2SkZHSzBYY3dieFZyYTNFYmZ4X0NCLVhXX25FNll3REliUWJ0eA?oc=5",
+      "published": "2026-12-25T10:43:12Z",
+      "category": "email"
+    },
+    {
+      "title": "Des hackers nord-coréens arment ChatGPT pour une attaque de phishing pilotée par l’IA - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1FCNlMyLWQ0Z0tmSEp2OTlEeDEyZHFENXlVMjFNTFZxX3dzQ0JFSFVpa0EzNnZST01ETGVfWW5Ua0hlNUJ2M2dfRWloUmNUbzgzSzh2MTktclRZb3BzN1Vlb3k2Uk5ra1hOakVXQmVOZzFiLVNDWnFsMVBGWnZrQ2VzZk00MnN4UE15VG1lVG1TQWNnUDFzcDE4ZVZfR2NBSW96YjFKcDZVR2RXNWI1bFZ2X3c4RVN1ZXF1alRiQlh5TnRhV3hN?oc=5",
+      "published": "2026-12-24T20:43:23Z",
+      "category": "email"
+    },
     {
       "title": "Pathé Suisse alerte ses clients après ce mail qui réclame 45 francs par mois - 24 Heures",
       "description": "",
@@ -500,22 +516,6 @@
       "description": "",
       "source": "Fuites Infos",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWmRoVzJucUFyYTRMRERJZmthTG9JS2xsTmpmRnpSd2Y5Ulk0QWVBTG95LXZVXy03OUpTaXN6TjIwcGg1WFFaSWQ3X0QtdGtPNnFNSERmekg2bEVJVU5Z?oc=5",
-      "published": "2026-12-01T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Données personnelles volées ? Peu importe (tant que la méfiance est votre réflexe par défaut) - ITdaily.",
-      "description": "",
-      "source": "ITdaily.",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYTdPZHB6cGNfOG1GbmJ1TlBuS3BXbTFNNFRRWWFuVkZaOXh3UlRITlhsTXJrR3Voam1LRVhMa1BhUl9PUHg0TGwyVHVyLXcxRlVDdGo4eGZGclQzU2U1Z1NJSkYwMzNjMHcxQ0MwUzVlcmh2NS0xbmpHcWs4Z0NZNVlZZkg?oc=5",
-      "published": "2026-12-01T08:00:00Z",
-      "category": "general"
-    },
-    {
-      "title": "Contenus utilisateurs : le noindex ne protège pas du phishing - Abondance",
-      "description": "",
-      "source": "Abondance",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZHhIWkM1dTd3R1lfX1RRRXAzc2ZKZzQ4TTQtVTVnc3gxVzhhLXNZVUJYVndoSWxRWXBBaHpxYk5GNVR2N01QLXFHRjVZLUlydU91SzhNYjVHT0xRYWlpd0JhU3dVNVZpcFRuUElablBleGEzUVNzeGZ5aUs0SzZqa0hPckJiX19RUG1IOWZuNDNOMTRuNGRrODJfRUNOOEVzbmpjWW9SWXJHN3M?oc=5",
       "published": "2026-12-01T08:00:00Z",
       "category": "email"
     }
