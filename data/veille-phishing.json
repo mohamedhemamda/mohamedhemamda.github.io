@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-26T05:53:15.143252Z",
+  "generated_at": "2026-12-26T13:02:54.815719Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-26T05:53:15.143252Z",
+      "checked": "2026-12-26T13:02:54.815719Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-26T05:53:15.143252Z",
+      "checked": "2026-12-26T13:02:54.815719Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-26T05:53:15.143252Z",
+      "checked": "2026-12-26T13:02:54.815719Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -208,9 +208,9 @@
       "category": "email"
     },
     {
-      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - Franceinfo",
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - franceinfo",
       "description": "",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOX0d2aXJoOW5KbHY0YXBpcG9reC1qRDVLT3I4YkZ1SjEyZFJnV0VKV2RFNEd0XzBMX1dZaFUwMGpwbTdTbmdFbGhqZVl4TDJtam9YRFIxQ3lDS3c4MG54bEZoYnp3OG9QOTdrLTdIZGI2N1psUkpMY1VjbVBWLV9PUTdraWVOOVFWQzBtUGFJX2phaVF3SVlQaWZmVUhvMWJ2bTdGZGRCcXVkeU9zVVhYaVhWeWZycUo4YWswZ1RtT2tNZk1jcTlhbEo0RmlHaE9haGt3LWJ1LTA2dE9qTmFRMWJ5TENTNVJqYndrMW5vbjR2Qk12bmtOdlBvVXBqZld6QWEyUUV2MWNKVlBtZkdZY09abkN4b2ViZlFqNHJGQ3pXbHRITElEaXFpQ3Q0Rllmd1FTcHpyckRFYW41UTRpaw?oc=5",
       "published": "2026-12-22T21:14:16Z",
       "category": "email"
