@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-26T13:02:54.815719Z",
+  "generated_at": "2026-12-26T21:50:10.036698Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-26T13:02:54.815719Z",
+      "checked": "2026-12-26T21:50:10.036698Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-26T13:02:54.815719Z",
+      "checked": "2026-12-26T21:50:10.036698Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-26T13:02:54.815719Z",
+      "checked": "2026-12-26T21:50:10.036698Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Moselle. Ateliers informatique pour les seniors à Faulquemont : « Avec le hameçonnage, on a eu la peur de notre vie ! » - Le Republicain Lorrain",
+      "description": "",
+      "source": "Le Republicain Lorrain",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSHhZRGxzYktJRWV3NEdDTnhSdmk1R3I2d21PQmpVYzBZTGpGYjZFLVg2V3pXNmcyUVNaYkdvTTRwSU5rdGdGNUZRU012U2VnM3V5UmMyYlRPb3pCMUdmdDZOY0tOY29OdHdFQk5WalBYRjJ4LXJiTUNKTEM1eUh6RHh3a3NERkowLUxqUDlENmdhLVFqN3drZ2hiR1JOeV91SEQ4SGJodTZDYjZZVHZyVWxCQnpQYXQzSnMtcnhRS2o0UzRqQVMxQjBGcWtKMW1fZjU2MGZpVjEyaFQ2dWNiQzBVY1VpZVhSSElZ?oc=5",
+      "published": "2026-12-26T17:32:28Z",
+      "category": "email"
+    },
     {
       "title": "Phishing : avec l’intelligence artificielle, les arnaques deviennent de plus en plus difficiles à détecter - RTL Info",
       "description": "",
@@ -128,6 +136,14 @@
       "category": "email"
     },
     {
+      "title": "Une campagne d’hameçonnage visant LastPass transforme les codes MFA en nouvelle surface d’attaque - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjVpYnJxN2lUdWtQbzBKTmdFNnlXTjZzM0VTTmVDMzVpLWR1X05NcS15akl3RE5WNTdJYmwxQVJEcFV2QkIybGVPRUJpQ1doN0E0RnZlaUNTcGVxWThLLVBRc1ZBVnZ2Qk5jdWhRcTg4Q0hYUjJBR3JqODMwVzhKQXZSaHhwZ3hiLUlMZVRzWlpXOGt2NlV4UVAwUW1fdTlZWnlEYjVJbmpkUWtPYW1Obng0Y3BiSTRjQTdfM1RZdE91eUZzSlVQLWhENWlSYmc5RmpEM1hB?oc=5",
+      "published": "2026-12-24T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Vous attendez un colis DHL pour Noël ? Attention à cette redoutable arnaque par SMS - TechRadar",
       "description": "",
       "source": "TechRadar",
@@ -189,14 +205,6 @@
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTEJhTlhOVHZTUzZIOWFjT1FzbUFVcjFkay1pQl9oREREZFJXTUV2aWhDck9QYjl1cDVmRm9ENm5uUXpaVEZWZ0NuRU45c01KbWlNcndiLWJYelp2YlU5cG5ETUU5SzRoMHRTMTNwRm1pZWhleHpLcDJUd0JxRWJZTUd0RXFLcXZSMDc3ODBBRWpITk5lRUNBd2lzb0ZnZC1icFBmdGdKYThqeElTN2hvSFFUTzFFQk10WmdabVBfbGdyWm5WT1NCWTdSLUlJU1ZaeGo5MmxEZUNWSkdsT3NzckV2YlgtZw?oc=5",
       "published": "2026-12-23T04:46:39Z",
-      "category": "email"
-    },
-    {
-      "title": "Une campagne d’hameçonnage visant LastPass transforme les codes MFA en nouvelle surface d’attaque - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjVpYnJxN2lUdWtQbzBKTmdFNnlXTjZzM0VTTmVDMzVpLWR1X05NcS15akl3RE5WNTdJYmwxQVJEcFV2QkIybGVPRUJpQ1doN0E0RnZlaUNTcGVxWThLLVBRc1ZBVnZ2Qk5jdWhRcTg4Q0hYUjJBR3JqODMwVzhKQXZSaHhwZ3hiLUlMZVRzWlpXOGt2NlV4UVAwUW1fdTlZWnlEYjVJbmpkUWtPYW1Obng0Y3BiSTRjQTdfM1RZdE91eUZzSlVQLWhENWlSYmc5RmpEM1hB?oc=5",
-      "published": "2026-12-23T00:03:01Z",
       "category": "email"
     },
     {
@@ -509,14 +517,6 @@
       "source": "CryptoTicker.io",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpJMS1XX1BhWERGbUMwc2xTUEpjeG1oTGRXQnByY21xSVp4SzUyWmJZajRpcmQyUFF6UXVwQXpCSkJCWWRQN1VCZ0pmOVBMa25kcEp0cmJ5NTlxRFpoR2ZvOVkxd0IyT2ZXU1dNX1RkaVUyT1ZyNi1ZTFIyQ19mdEMxbkl6SmNIYkE?oc=5",
       "published": "2026-12-14T14:19:44Z",
-      "category": "email"
-    },
-    {
-      "title": "Tentative de hameçonnage : une fausse invitation aux vœux du préfet de la Loire circule, la préfecture va porter plainte - ici.fr",
-      "description": "",
-      "source": "ici.fr",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkJncE1iM2kxdXBTQTJNRGZtOTJvV3dZdERwSl8taVE1TFdEMDhJZUxRMGFoSWxOQnVlaHZ2RzBETkFsWFhQOFdXbkt2XzRBRDNoNEhLOHpNb0I5WUlaR1dwZ29oMVJ3U0luX29MWGVadE00RjBudVBUaUJHNHlSd1ZLamVndHplLTVUd3djeDZmbzlQWnZ5RlRFb0xraWF1S2c2QVhZcUZaRTNwa28tT0FhR2w1Y0RSazBkUFJFX0MxanVLajhSOGxXR3lUZGZ0ZElWRGo4VURLZnU5UnJvYmZUUUVrd19wcjVkekJWeXh5cjA1emF0MjdvSmJRZ1FPWlE?oc=5",
-      "published": "2026-12-14T10:54:42Z",
       "category": "email"
     }
   ]
