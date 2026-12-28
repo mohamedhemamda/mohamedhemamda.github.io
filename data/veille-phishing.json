@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-28T06:33:24.959739Z",
+  "generated_at": "2026-12-28T22:28:14.177660Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-28T06:33:24.959739Z",
+      "checked": "2026-12-28T22:28:14.177660Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-28T06:33:24.959739Z",
+      "checked": "2026-12-28T22:28:14.177660Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-28T06:33:24.959739Z",
+      "checked": "2026-12-28T22:28:14.177660Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Victime de phishing, Doja Cat s’excuse d’avoir accusé Square Enix d’arnaque - Dexerto.fr",
+      "description": "",
+      "source": "Dexerto.fr",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0dmYVVTVUphZ1UycTNVZnFEQXpEVzZLOWw5MVhrYy15U2U1RFZCei0tcENCM0N6c3pVZ2M0Z1lCOFRfbnExRHVNYmlBaW04Zkg0Z1JpUk0zcUNiZjhhZHJwWkFyV3lsNnlSMUgwbXdPQ3JxMDJhN0dGckJiTC1KdHVlcDVlZnN6U3AyTVFFR0tGNFN5Q3lqMlZwQjR1MTd1UHVoQ21DdGZfY2g0dExqR21Ldk5TWHlG?oc=5",
+      "published": "2026-12-28T19:29:43Z",
+      "category": "email"
+    },
+    {
+      "title": "Doja Cat s’excuse après avoir critiqué le site de Square Enix, victime de phishing - big-n.fr",
+      "description": "",
+      "source": "big-n.fr",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53UGlDY1JRS2YtNkJOeExZSmdsWkRLYjVlcm9sTUU3NU9Da3FBVUNrWm1RV0hfdHR0V0JzUE5VNW9Rdy1QdzhtNDI2T0Q1M3VDMmNWWFRuRHp4cl9OOXpfQ1VacG04U2FrbHFJNVEwM3N3bWh1aEgxUW56MVI?oc=5",
+      "published": "2026-12-28T14:17:46Z",
+      "category": "email"
+    },
+    {
+      "title": "Le phishing prend-il vraiment 92 % de temps en moins avec l’IA ? - Économie Matin",
+      "description": "",
+      "source": "Économie Matin",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WU1A5VmdjSkIyd1NnM3hzMm5qWDc2a0YzS1ZyTm9KbnhZWVBSN2xLVjZuVVAybkw3U0JNczBoWDFmaHZMbUJzTjhqVHBBaWFmdmdrRUpkZzl3QkV6ZjJ5V1U1NEU?oc=5",
+      "published": "2026-12-28T13:35:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Kit de Hameçonnage Demon Cookies AiTM Cible Microsoft 365 - SOC Prime",
+      "description": "",
+      "source": "SOC Prime",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakVGTy1kVlZXRTBCdHZTOGhkUko0UWpMV1VRdldfTC1hWF9tMmo2ZV9pc2Jwc1lfeDRLVXVnaEFkUUNBMFAxRHh0SDcyUnVxNlpxR3RiWTQ5eUM2eHB3WFBJellXSG1oenZzcFVUdFpLNXF1RFJtYU5ldVp1Z2dsOHJkR0JFU2hOWjEzTkxaTmFJUXF4eExtQk1BMXRhNTJBUnNfOUtfX0ItOWpfcTIwNHZRVG82QWtobDY0cEJ6TWhyTGc?oc=5",
+      "published": "2026-12-28T09:13:44Z",
+      "category": "email"
+    },
+    {
+      "title": "Automobilistes, méfiez-vous de vos SMS - République Togolaise",
+      "description": "Automobilistes, méfiez-vous de vos SMS République Togolaise",
+      "source": "République Togolaise",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajYzX3Z2VnFJTjJ4Y1ZvRDMta1hmS2hHTnh1Q1FXRmVUQmRUV0M3UWI2TVFRU2JHLW9LSk1HVldKc2hraDR1dUdqMkFLZHNNVW41NngzcV9ReVQ5YkRrem93THJNUWZTbjV6SFdjNi1XSzkwR0hDZC00VEh5YzBoNzNUT3AySzBHcmU1Mzl3OWpZSTROWUNRYWdteFE?oc=5",
+      "published": "2026-12-28T08:36:27Z",
+      "category": "sms"
+    },
     {
       "title": "Doja Cat attaque Square Enix avant d’avouer un phishing - Linformatique.org",
       "description": "",
@@ -164,6 +204,14 @@
       "description": "",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjVpYnJxN2lUdWtQbzBKTmdFNnlXTjZzM0VTTmVDMzVpLWR1X05NcS15akl3RE5WNTdJYmwxQVJEcFV2QkIybGVPRUJpQ1doN0E0RnZlaUNTcGVxWThLLVBRc1ZBVnZ2Qk5jdWhRcTg4Q0hYUjJBR3JqODMwVzhKQXZSaHhwZ3hiLUlMZVRzWlpXOGt2NlV4UVAwUW1fdTlZWnlEYjVJbmpkUWtPYW1Obng0Y3BiSTRjQTdfM1RZdE91eUZzSlVQLWhENWlSYmc5RmpEM1hB?oc=5",
+      "published": "2026-12-24T08:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9JMUduYmJ3anJPRTAzdlFsUGVCbFhXTllwcVRIV0txZnh6N1lXdERQTWpvaGdtWXpWaWRLUE93WlNVVzRZWERIUWlCRGxmb3hmOXFCa1NXOTNzaVEweS1FVlpFZWgzaEVac1M5M0RCM1A3UnZFbjhqcWpUamRQdEF1Sjg5eER5WG05V2pzYzA2VllYYmdBN0RlbUpuQ0R5UmJoVHR6dG02YmhOUmlfZkFuR05GcmJ3eEFYNHdGOHM?oc=5",
       "published": "2026-12-24T08:00:00Z",
       "category": "email"
     },
@@ -408,14 +456,6 @@
       "category": "email"
     },
     {
-      "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9JMUduYmJ3anJPRTAzdlFsUGVCbFhXTllwcVRIV0txZnh6N1lXdERQTWpvaGdtWXpWaWRLUE93WlNVVzRZWERIUWlCRGxmb3hmOXFCa1NXOTNzaVEweS1FVlpFZWgzaEVac1M5M0RCM1A3UnZFbjhqcWpUamRQdEF1Sjg5eER5WG05V2pzYzA2VllYYmdBN0RlbUpuQ0R5UmJoVHR6dG02YmhOUmlfZkFuR05GcmJ3eEFYNHdGOHM?oc=5",
-      "published": "2026-12-18T08:00:00Z",
-      "category": "email"
-    },
-    {
       "title": "Bybit Card : fuite de données chez Thredd, gare à l’hameçonnage - CryptoTicker.io",
       "description": "",
       "source": "CryptoTicker.io",
@@ -477,46 +517,6 @@
       "source": "L'Echo",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0o2R0lSbVFDYThpTGpWM005dEFrVmRpNFA1aUlubVp6Q05RWjJtZ0trMTg4YTdVcHdITXdEVFA1b0RoaHl0UnNxSFRGemFqYlZ5Y2lHSHZTMUptQk9zX1A4VVNXTHFsTXVjVW5Xa1A4OEFDekh3cFpmenhMQ2Rsd2dZVWR2RDc1SzQyOHJ0UTZlS1NxR3FSTFVXUHMta3JwOUN2MFBIR2JraUR2a01HeUhRekxYSGY1VmVhS0wwSXpxLXpUZWhYd1ZwMUticWVxR1h5WGN2WktzMVBzYktlaWRwc1JaU0pyNkJiSEtNSmxnVWxySkxR?oc=5",
       "published": "2026-12-16T13:30:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Comment une opération d’hameçonnage a ciblé des équipes de candidats à la présidentielle, en usurpant l’identité de journalistes de «Libération - Libération",
-      "description": "",
-      "source": "Libération",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWG9INmRUVUM1eUFscUVLMmpTaEJweTBTQ21pMS1kaFR4dm9haFFVZFFYTHdoQTBYc184aE16UWNjYU54LU5VUnluYmJLa2VZdi1PaHFiVFFWNjZXSTZfUC1tVjZHQl9rNnZvcnpLdDdJOGJqbGplVUhKWS1EOGxTbzREOURzSF9LUWVnZFZjdm1LWDRmc0pFaXZ4RVFVR2FXTVVnTzdRMGtnSG9SajdpUklWRU5MM09QRjFaWktUQ0RNVzRIckQ1MHhCRXVnc0xjTW84VGR1VlV1aUl0QnhYdzdJTmk1ZlNLRXFRNE13N3BwbHAtVG11Z2ZrVXBZNk4tTmltNEFhYllMSXhHX3pNRVpNMTJMR2ZuRlJJMk5ZZDhadFB1VXlUSXdSVGFGZnBxTmFPQzlmRQ?oc=5",
-      "published": "2026-12-16T13:28:00Z",
-      "category": "email"
-    },
-    {
-      "title": "La CJUE ordonne aux banques de restituer immédiatement l'argent volé par « hameçonnage - Consejo General de la Abogacía Española",
-      "description": "",
-      "source": "Consejo General de la Abogacía Española",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVEJybEpNa1pLVllNSl84eEM5bVlnMzVxUTY3QkplWWJhbUUyZkZpTUhOSlNLNnlreWtvQXRzQ2QxY0xmQm1RX2NOVTJsUWJKaUd6cXYwYW1CNjJDQzhiUm9aa0hmdW5td3U0djV6Zm0wbGpyUGhnZ3gwT0VTaHlvV252OVFxYzVOcG5hTFhxbkFnckVWX3pUeWRnMzRhRC15QW1uUHNPYzFsWGJTeS1kWFZ3dXJPaVZRM0l2Z2pFWDA3QW45ZFplaUh0YlN3a3FHaU40eGFxZ2ZIdw?oc=5",
-      "published": "2026-12-16T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing : une nouvelle affaire met la pression sur les banques - Testachats",
-      "description": "",
-      "source": "Testachats",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdktQdVk5QU4xeW9qT3ZZbFRwcVJBMHJHMDBBVGlMS3cxbzNidGFReW5zVDNZR0lDSGhBRjVuZVcyTF9wTTdWWklHREt5LXhreVhXcFdoN2pmczdRRWRUVFFDb054bnFiellQWlc1NEdQUE02THdRekRqaGMyOWc1djlrc2pOOVcwLXRZQ0FoZTE?oc=5",
-      "published": "2026-12-16T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing : le ministère des Technologies de la communication appelle à la vigilance face aux liens suspects - La Presse de Tunisie",
-      "description": "",
-      "source": "La Presse de Tunisie",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORFRBYmxFYzh2NS1UZ0RIRmxsbllmNXd2aVRkSktUZ0VTaXpXWDFPUmE2Q04xcURYbkVkNUNuVW5vNG05Rl9TcmtXMHJtcDRTVlNQdzF1eHVTNjZYeE5xWWtaYjY0WDY1YzgzM0QzRVB6ZkVEWmxzX0JKMC0wazBCV0lwV25DZ09PbEVKa24xRWh6QnZENmF4eUJyczZRT04xVGF1blFBR0o0MUR1QWEyeW5fS1ltZkNuYkYyeWFab2dieTdIcUh4UTVpem1RNVYzWVNqUGlvN24?oc=5",
-      "published": "2026-12-15T23:31:58Z",
-      "category": "email"
-    },
-    {
-      "title": "Hameçonnage : le ministère met en garde contre les fraudes numériques (vidéo) - Webmanagercenter",
-      "description": "",
-      "source": "Webmanagercenter",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN0V2UUhpdy01d1NFdlNoTzJzU1VYbEx1em1kbXBtUWlTSWlaUDYzeEd4TF9fZ1FFVVQzVUxDTVVKWHlFWGZOLTZGRE9BOTBGaFFNMDdUT0V1NW90Ri1UNWNWUkRSLTA5QTdwWkVpS1ZWVzJHS0stWGw2dDF0N2U0eXRFRjNNNmV0cUY2RGJZNE5lU0YtYjRyeDBKRENqekUzVFNuYUtZMXdOd0hZcWVmbnU0OEItUFdWaGp2clhnVEZqUk0?oc=5",
-      "published": "2026-12-15T16:23:31Z",
       "category": "email"
     }
   ]
