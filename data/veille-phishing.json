@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-27T22:16:05.977551Z",
+  "generated_at": "2026-12-28T06:33:24.959739Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-27T22:16:05.977551Z",
+      "checked": "2026-12-28T06:33:24.959739Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-27T22:16:05.977551Z",
+      "checked": "2026-12-28T06:33:24.959739Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-27T22:16:05.977551Z",
+      "checked": "2026-12-28T06:33:24.959739Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Doja Cat attaque Square Enix avant d’avouer un phishing - Linformatique.org",
+      "description": "",
+      "source": "Linformatique.org",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS3g2Y1pGX292LUNDSG04Zk9hN1hhLTdJX0xWaUJGMW56RXhmZGZwVFFrcWJzdGNEMFFUWGxFZTFMSjZKMmxaalpITmZxd0NpU2ZGYXB0QkRENk51enhSTVQ0TnoweW1VM1g3NEFIUjVtdko1eGozWlBuUUpCRm03Z3I2NGhHZ0VRLUN2TkVONA?oc=5",
+      "published": "2026-12-28T04:48:00Z",
+      "category": "email"
+    },
+    {
+      "title": "« Je me suis fait hameçonner » : 12 heures après son coup de sang, Doja Cat s’excuse auprès de - pro-gamer.fr",
+      "description": "",
+      "source": "pro-gamer.fr",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRVpYajlsdG1UY1dHMWNWVEJYTWJwdl9BMnUxdldLR3k2QndlcXFWWVBoY0xrcVFVeEU1SEMxOUxKbklLYUZJSy1kU04wZU1kSkVWbUFkbEVGR0w4ektHSQ?oc=5",
+      "published": "2026-12-27T22:43:09Z",
+      "category": "general"
+    },
     {
       "title": "WalletConnect confirme une fuite de données : coordonnées exposées, prudence face aux messages d’hameçonnage - Cryptonaute",
       "description": "",
@@ -501,22 +517,6 @@
       "source": "Webmanagercenter",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN0V2UUhpdy01d1NFdlNoTzJzU1VYbEx1em1kbXBtUWlTSWlaUDYzeEd4TF9fZ1FFVVQzVUxDTVVKWHlFWGZOLTZGRE9BOTBGaFFNMDdUT0V1NW90Ri1UNWNWUkRSLTA5QTdwWkVpS1ZWVzJHS0stWGw2dDF0N2U0eXRFRjNNNmV0cUY2RGJZNE5lU0YtYjRyeDBKRENqekUzVFNuYUtZMXdOd0hZcWVmbnU0OEItUFdWaGp2clhnVEZqUk0?oc=5",
       "published": "2026-12-15T16:23:31Z",
-      "category": "email"
-    },
-    {
-      "title": "Cybersécurité : Attention à l'hameçonnage... - Mosaique FM",
-      "description": "",
-      "source": "Mosaique FM",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjJvanpVWDdabF9SeF9INVpDcTdwQmtHalhOTkZiNHNTN0FXQWh6bzczSHl1XzB3LTZSMnh3LUViSjc5Znc4U0lqSmQzVG5OMFVRdGxMcVVBQlYtaHBrdF92TXlsdF93VjdLSXNzY0FPbEJHXzh2SHpPUGFha0dLemEtTXhUbmw1SmtLd0FOVlZDMkV5d3ItX0hn?oc=5",
-      "published": "2026-12-15T15:42:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Microsoft 365 : une faille a permis d'usurper plus de 100 marques dans des mails de phishing sans alerte - Clubic.com",
-      "description": "",
-      "source": "Clubic.com",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzZWZGFyUmw4S1dCM3oxbWxDNzQ1cmpzUGJBR1EwMEFFNnktU0wySTE5a3drd3VUYUZ5d0Z3ZS10ZHZTUVNYQzFkbjJva3FxX2t3SDcycjR0SDZSOXJZLTZhUzVXblJraDlIVlBkdExlNTJHdkdOc1JrZzlQLXNGb2J5bTM1LWxjUVJTZnNUVXRnRHRZVHA3TnZ1N1RQbWQzUUxNazJHUEM3WTQ2RWpCbTM5RmVmS1NzTTdJR3YxeE80RHhaTFR6SGRRekFtVTBnOXYweXdiY2hXX01lQ1pJYg?oc=5",
-      "published": "2026-12-15T10:43:00Z",
       "category": "email"
     }
   ]
