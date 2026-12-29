@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-29T07:07:24.423893Z",
+  "generated_at": "2026-12-29T19:57:48.960599Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-29T07:07:24.423893Z",
+      "checked": "2026-12-29T19:57:48.960599Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-29T07:07:24.423893Z",
+      "checked": "2026-12-29T19:57:48.960599Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-29T07:07:24.423893Z",
+      "checked": "2026-12-29T19:57:48.960599Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Phishing : les partis politiques payent leur dépendance à Telegram - Le Média",
+      "description": "",
+      "source": "Le Média",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUQyNk9rMkRmVDRGZEVvajhRNHV1Zlh2MjRsQlZxb1pWemdFQWt3RXB1emZRcnk4MjJ4UGFHSHJ1azRFZ3VsbXBTMGd3T2M2Q1JNUnJDaVpsSThVVGJ4YlBtVXBEeWpwSHhRS2dwWWF6VUdGY000b1YyRnhPVy10TVdjOGUybGlSTW5YVTRRbi16YnVJN2NuQ0QyODRoSFE5RW15eDc4NVlFck84aml4VTZ6MWE2WjNTMEgwZUJrZkJnaVBf?oc=5",
+      "published": "2026-12-29T17:08:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Spear phishing sur Microsoft 365 et kit Kali365 : mesures de protection et notification CNIL en 72 heures - dpo partage",
+      "description": "",
+      "source": "dpo partage",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXhOc2VBOXR0RDJiQThZSlp1UkhKNF9ReE8xay1EUHVYRkMwU2NLcVRjTklEdlBzRWdvN2c0QzMzb3RJOGh3bEpBMUwxVXQzejZYZ3pvb3psVEphNFJ3LXJ6bHFyUGhZbE92ci1YaWtQSlVvNFR2bmRBWHVSWDVNUHJuYm9WM2M?oc=5",
+      "published": "2026-12-29T07:05:48Z",
+      "category": "email"
+    },
     {
       "title": "Victime de phishing, Doja Cat s’excuse d’avoir accusé Square Enix d’arnaque - Dexerto.fr",
       "description": "",
@@ -502,22 +518,6 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1hkVHpsckgtN2M2YktCd2l6QnVBaXBmQWE1dVlDN0JsLUthS2FwNElDUmt3X3ZiQjZ0ay1MYTVSLWZwRHo2LUU2ZENGTS1lMUU2RWJWZnp3MmNyUW1lNmVMVlNZcG1BcTJvQjh5NjJkWEtQVHlJYjVaTzVESTM4endaVEdiVGZjcVZMOVlxd24yMTZValpUUU1DQTVFNnFrTDloYQ?oc=5",
       "published": "2026-12-17T08:32:08Z",
       "category": "email"
-    },
-    {
-      "title": "Microsoft 365 : ce kit de phishing détourne un compte en 18 secondes chrono - Génération NT",
-      "description": "",
-      "source": "Génération NT",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNDJ0LUtvN1dqT2d1MVdabkJ0dzAyWVYxbHg5d3hZak1nQVo2UEJBR0U1S2lSc2pkRTJ5d1BrM1FuSzVQSzFhZjZVMjRxcDkxQkpEZnBEX3kwTGJOU0RITnZXX0ZQczF4OWdFSmxrblJnZk1kcHlIMTN6dUItYjZ4Y2hOenVqX0xhTzZ2UTRET1pfMXRTeWxrYWZn0gGfAUFVX3lxTE8zMFEyaDBoMVgzOFFKSkRRS3NpMU1TUC1DVWZza0hGUE9hcTU4V0VINFZvMFEwTEJ6cDQ0dVZpQWRJeFB0SXF1WThlSkROXzFuTEQzR0pEWFByMktGejhqOFZDeldkX2sxRDhzc3lOYWxNdjUybUF2bTdRc2M1dWRKVlNhRndZSEN5WkVGZzB3VFBfMF9GY3VhZ3liZUR1NA?oc=5",
-      "published": "2026-12-17T05:30:01Z",
-      "category": "email"
-    },
-    {
-      "title": "Le Gemini Titanium de Google suit deux décennies de travail sur la sécurité - fr.qz.com",
-      "description": "",
-      "source": "fr.qz.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2EtUWhESS0tRGEyaXFSYlNNdDgtQjVUT1ZibzhVNWhXWGE3ZW9WOVkxekNIMFJxZG5wMmFwMFR6US1nWVFDZ3lUT0lmaG1UQXJMRWkxejRJRnJZaENtZmg5YWZ2ZVBMVzM5Rm5IV3ZxS1RLWHN2dTdMQzlwM2ZvOFlVVjYzWEk?oc=5",
-      "published": "2026-12-16T21:13:44Z",
-      "category": "general"
     }
   ]
 }
