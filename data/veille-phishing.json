@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-28T22:28:14.177660Z",
+  "generated_at": "2026-12-29T07:07:24.423893Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-28T22:28:14.177660Z",
+      "checked": "2026-12-29T07:07:24.423893Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-28T22:28:14.177660Z",
+      "checked": "2026-12-29T07:07:24.423893Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-28T22:28:14.177660Z",
+      "checked": "2026-12-29T07:07:24.423893Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -44,7 +44,7 @@
       "description": "",
       "source": "Dexerto.fr",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0dmYVVTVUphZ1UycTNVZnFEQXpEVzZLOWw5MVhrYy15U2U1RFZCei0tcENCM0N6c3pVZ2M0Z1lCOFRfbnExRHVNYmlBaW04Zkg0Z1JpUk0zcUNiZjhhZHJwWkFyV3lsNnlSMUgwbXdPQ3JxMDJhN0dGckJiTC1KdHVlcDVlZnN6U3AyTVFFR0tGNFN5Q3lqMlZwQjR1MTd1UHVoQ21DdGZfY2g0dExqR21Ldk5TWHlG?oc=5",
-      "published": "2026-12-28T19:29:43Z",
+      "published": "2026-12-28T20:31:42Z",
       "category": "email"
     },
     {
@@ -94,6 +94,14 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRVpYajlsdG1UY1dHMWNWVEJYTWJwdl9BMnUxdldLR3k2QndlcXFWWVBoY0xrcVFVeEU1SEMxOUxKbklLYUZJSy1kU04wZU1kSkVWbUFkbEVGR0w4ektHSQ?oc=5",
       "published": "2026-12-27T22:43:09Z",
       "category": "general"
+    },
+    {
+      "title": "WalletConnect Discloses Data Breach, Warns Users of Phishing Attacks - TradingView",
+      "description": "",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3VBY3JDdkxOcTI2NDhaeDN6OV9MVHJKNGpzcl9PV2Q3TGRMRU43UF8xdHcyeDFXQm9EZzFjZFdhOTd0anZOVW54MWpSVkx0cHJTY2ZIWGRzNWExSEU5bXBodnBTSnF5ZkhkaXFKLTNzczRLV0hhaW9Hby16NFZRYmQtUERlNHBKc1B5c0FfeUJjOG5hNDRVajdQSkJUdHpyMzV5TTdHWXlYcVBqT09Vbno3bFFSNDFESUtyU21SZjNXemJ4a293Tg?oc=5",
+      "published": "2026-12-27T20:55:33Z",
+      "category": "email"
     },
     {
       "title": "WalletConnect confirme une fuite de données : coordonnées exposées, prudence face aux messages d’hameçonnage - Cryptonaute",
@@ -288,9 +296,9 @@
       "category": "email"
     },
     {
-      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - Franceinfo",
+      "title": "Fuites de données : en Belgique, un bouclier anti-phishing alimenté par les signalements des utilisateurs permet de protéger la population - franceinfo",
       "description": "",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOX0d2aXJoOW5KbHY0YXBpcG9reC1qRDVLT3I4YkZ1SjEyZFJnV0VKV2RFNEd0XzBMX1dZaFUwMGpwbTdTbmdFbGhqZVl4TDJtam9YRFIxQ3lDS3c4MG54bEZoYnp3OG9QOTdrLTdIZGI2N1psUkpMY1VjbVBWLV9PUTdraWVOOVFWQzBtUGFJX2phaVF3SVlQaWZmVUhvMWJ2bTdGZGRCcXVkeU9zVVhYaVhWeWZycUo4YWswZ1RtT2tNZk1jcTlhbEo0RmlHaE9haGt3LWJ1LTA2dE9qTmFRMWJ5TENTNVJqYndrMW5vbjR2Qk12bmtOdlBvVXBqZld6QWEyUUV2MWNKVlBtZkdZY09abkN4b2ViZlFqNHJGQ3pXbHRITElEaXFpQ3Q0Rllmd1FTcHpyckRFYW41UTRpaw?oc=5",
       "published": "2026-12-22T21:14:16Z",
       "category": "email"
@@ -510,14 +518,6 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2EtUWhESS0tRGEyaXFSYlNNdDgtQjVUT1ZibzhVNWhXWGE3ZW9WOVkxekNIMFJxZG5wMmFwMFR6US1nWVFDZ3lUT0lmaG1UQXJMRWkxejRJRnJZaENtZmg5YWZ2ZVBMVzM5Rm5IV3ZxS1RLWHN2dTdMQzlwM2ZvOFlVVjYzWEk?oc=5",
       "published": "2026-12-16T21:13:44Z",
       "category": "general"
-    },
-    {
-      "title": "Phishing: KBC imposera quatre heures d’attente pour tout premier virement à un nouveau bénéficiaire - L'Echo",
-      "description": "",
-      "source": "L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0o2R0lSbVFDYThpTGpWM005dEFrVmRpNFA1aUlubVp6Q05RWjJtZ0trMTg4YTdVcHdITXdEVFA1b0RoaHl0UnNxSFRGemFqYlZ5Y2lHSHZTMUptQk9zX1A4VVNXTHFsTXVjVW5Xa1A4OEFDekh3cFpmenhMQ2Rsd2dZVWR2RDc1SzQyOHJ0UTZlS1NxR3FSTFVXUHMta3JwOUN2MFBIR2JraUR2a01HeUhRekxYSGY1VmVhS0wwSXpxLXpUZWhYd1ZwMUticWVxR1h5WGN2WktzMVBzYktlaWRwc1JaU0pyNkJiSEtNSmxnVWxySkxR?oc=5",
-      "published": "2026-12-16T13:30:00Z",
-      "category": "email"
     }
   ]
 }
