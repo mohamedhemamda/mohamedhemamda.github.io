@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-30T06:27:20.449686Z",
+  "generated_at": "2026-12-30T23:40:13.324760Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-30T06:27:20.449686Z",
+      "checked": "2026-12-30T23:40:13.324760Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-30T06:27:20.449686Z",
+      "checked": "2026-12-30T23:40:13.324760Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-30T06:27:20.449686Z",
+      "checked": "2026-12-30T23:40:13.324760Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -40,12 +40,68 @@
   ],
   "items": [
     {
+      "title": "Une banque belge met ses clients en garde contre une nouvelle arnaque par e-mail - RTL Info",
+      "description": "",
+      "source": "RTL Info",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUtZaVE2Z3dvLVozNjVQM2sydmhEejNpT2FWTC0wZHR6eWRod1FGTDB1bWNZRjFCN01qd2tZcXZzdFROX3JiaTA2Skk2dWZZRjl1bzMzdlNYVmxRTmQtVUU2ejltSmRLTjNhTXhYdElOODVtdTNYZ2M1b0ZiazhkdUQydnV5N3RYVldOQloxWlVkMlZNeG9RTlotZmZwaEZ3VThQMUhoSkJ1WFRCcU9XaldoRWM5cDdjSzQ3Wnhad1ZpXzRTcHdDWWRBOUpzVDlUcUNSaFRwMUJ6Wm5UTUFxaQ?oc=5",
+      "published": "2026-12-30T19:51:18Z",
+      "category": "email"
+    },
+    {
+      "title": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques - Developpez.c",
+      "description": "",
+      "source": "Developpez.com",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNUVdCX3MxaFlxZFcya1NIMEFHTVV4bGFmNnpUbExNM1puN3VRUDllWHRKOEl3TGR2TGZPanBGU3hiamhrOXVQMHI5R0ZrbUFmMWRtUlJBbjFPSHVScGNJWkd5R3llVk5GdkRVckE2MXhQUmhLRm9MMXVPVVB5ZDZiMUw2OEtYeTBnVUV3dW5xaEhMUEFDVXBtMGQzTUE1MmE3b0FPbmJEMW5kbGV3eUJWS3kxSTNTY3hlN01xZVZ1bFhybjBiM3l0RHBnYndYMkVUZFJEV0ZRNlY1UWxDZmE5WDNPMGM1dlZJME9kX3ROcGhQSjlzTWRlRDAzQUhvMnFGWEtZZWxPY1g4VTAtNVNVbEdXRm0tNk8wc3V0WjhYUUJxZDRlbkFWWFlaLVd2VHYxR0sxU1dwQU52X2ttd1E3ZEZGbm0wVEVRTWxveDV1ejhhQklFcDZBM2Z5djJsenE3YXBYTmpwYmhxRUE1aURteEpwYTI4YlZUbzl0emc4RdIBhANBVV95cUxPbkltajdFS0FpS0lhWEpWY0wtRnc5X0tNRGMwdlJrc1dDaDhfVFRyakpTdVFKX3hNZWMtYVlLTXA5b0c1YXU1RFZiVHFWUi16bFg2ZlpWYUh4NW8xU1lwUFA2X0prM01CdjFRUlhROUtqaEIzS1ZrdTBpWE1kaUxXNWV1a25DbjdUc1pjMWxmeWd6WmF3UHJOWDVBclJEY0F0a2stREZXak54OVJZNEtlSVJYejI2WjhHSG5fUXYwRDZNRUhBa3lSUDVwNGFHSmJndElEOExYZmx1SzlOenRRanpwX3pvU0J6X0h6NWJQYzN4Y1dkWFV6WVlKQTMwUUk1VTlwWkNxaGUxZEJIcGNpR3lFOXRWM2VWM0xqWHV6cjJxMXlDMmN3bjZwcU5Zd2dOOGxNSVluc3o2TUZGQ1RMejZDTUtFWG03eEgwcGRlT2lOWnZfa1cxMEFVcWw1RGwxYnlKZC0xYzNXUThGclBYS0xDQjBURHVPaGlILVNnZ21Ua3hw?oc=5",
+      "published": "2026-12-30T16:21:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Google et Cloudflare hébergent un tiers du phishing gratuit - Linformatique.org",
+      "description": "",
+      "source": "Linformatique.org",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWstTktoUHA3SC1UVHh2SmlCX1lRcVVMOFN2TTRCSXdoNHhodnlaSnJ3YVkwckE3RzdVa2JDdjNQaWxvWmdNQ0E5SE4waUluem16Mk1sczB3cVhJNTlZVGlHd0c0Mmtmd1AtRXZZSUozQTUwMV9uTWppQlhzSlRaYkgwSlVTTlJpNjNzNm1TLUpYcnk2?oc=5",
+      "published": "2026-12-30T15:58:00Z",
+      "category": "email"
+    },
+    {
+      "title": "NordVPN a été mis à l’épreuve face à 1 000 sites de phishing : que vaut réellement sa protection anti-arnaques ? - PhonAndroid",
+      "description": "",
+      "source": "PhonAndroid",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mblMzQ1g1WWoxRUQ4d2QxVTJhczZtNHFOSUNtRUtFSUhiRWNqb2F0LXlOSnNCcHJ0aVBjZlpyQ3VKOTN0cHpaRHIzZWEyazg?oc=5",
+      "published": "2026-12-30T08:57:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Phishing DHL : comment le kit Kylin piège les destinataires en temps réel - PC Astuces",
+      "description": "",
+      "source": "PC Astuces",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVRGaVdKSFliWkltTGlxaUdaZnZoNWlJVFc1OHFPUTZ6V0FSQ0Vnck5KSkpaVWxGNXA4d2Vxc3ZycF9aZTV0ZlJ0MGUzMXZsQVE1UVl3TTB1S2Q2UjVvTzVoTlo1UFNkLTRDSWV6QmxoU2ZYNDdDc0hOdlVLU2tvWnRWelpEQ2hFclFQWENGLWtMekJVMDRqV29JdUdVT1YxY3doUkowYV9MZVkxb3Z4bG5R?oc=5",
+      "published": "2026-12-30T08:02:37Z",
+      "category": "email"
+    },
+    {
+      "title": "Attention phishing: on vous demande une avance pour une réservation au restaurant - Safeonweb",
+      "description": "",
+      "source": "Safeonweb",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVlrNnN2bFIzakh4bkpERkhmS0RKa3pJYWlTYkdIWHFtRUlOdnNEMVgwdEI5RU5neG53Zzc2UkZCWFBFQkhfbzhWMjZheTEwTy1aeTNtQmJpY2Zlc1ZIdmZVWWZLU3c1SXJ3Zlh5eDh1TDRRZEstZFFmdF9wbHFJUUNGX3hkSXNrZU1SUFdWQVZIX3BFazZWZTdZWnd1ZjVBR2ljdjNUbzI1OXBCRnBWWA?oc=5",
+      "published": "2026-12-29T20:02:08Z",
+      "category": "email"
+    },
+    {
       "title": "Phishing : les partis politiques payent leur dépendance à Telegram - Le Média",
       "description": "",
       "source": "Le Média",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUQyNk9rMkRmVDRGZEVvajhRNHV1Zlh2MjRsQlZxb1pWemdFQWt3RXB1emZRcnk4MjJ4UGFHSHJ1azRFZ3VsbXBTMGd3T2M2Q1JNUnJDaVpsSThVVGJ4YlBtVXBEeWpwSHhRS2dwWWF6VUdGY000b1YyRnhPVy10TVdjOGUybGlSTW5YVTRRbi16YnVJN2NuQ0QyODRoSFE5RW15eDc4NVlFck84aml4VTZ6MWE2WjNTMEgwZUJrZkJnaVBf?oc=5",
       "published": "2026-12-29T17:08:00Z",
       "category": "email"
+    },
+    {
+      "title": "Un site de réservation d'hôtel victime d'une cyberattaque : les clients déjà ciblés par des arnaques - 01net.com",
+      "description": "",
+      "source": "01net.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelRCb1VTYXQycXhxOW02NGhVUjlXT2dVWXZvcjR5SlNzbnNGTHpFM2Nmc3pPSFdGbFlBdmpuTkJ6QWcydlE0QXlRQWNYNnZLQkNvbHo0NzhPeWhDQXBCU3QyNllWUV9KOEs2WVc4eXhBZGlJRm5fTmd6U2piWXpKRm5QOUFIT3AwMWc1QmhPY040enpPdzBtMHF6bXc5QTU2VjRxSnVGMmwtaTUxeWF2R004bkJuUm5nYk1KOFpaWDExR2VpYnc5cjVMdENQTXc?oc=5",
+      "published": "2026-12-29T12:08:15Z",
+      "category": "general"
     },
     {
       "title": "Spear phishing sur Microsoft 365 et kit Kali365 : mesures de protection et notification CNIL en 72 heures - dpo partage",
@@ -461,62 +517,6 @@
       "source": "ZDNET",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLXhIMzZoT0c0X2hJbjdTQ0JKUTN4OTk0T091LUgtS1J0eUJrQ2JpT01PaVE5UDVjUENUUU1lc3NsOGtWaEFTT1JuX2ZGeXZfc0FuZW9iY21iWUtmSndjQWhISDEzanl5OV94Ml9STkpDZFZOZ2Z3eGN1aVY5c0ZqX0hEZ1NkWWs4ajZXb29Fc1V1alVseXZuWkh5dVpDNmpja016d3RHSDlMZXVFV0F4UmgxNWVHY1YwbXJ0cw?oc=5",
       "published": "2026-12-18T09:28:31Z",
-      "category": "email"
-    },
-    {
-      "title": "Club Med : les données de réservation compromises après une cyberattaque - Cyberattaque.org",
-      "description": "",
-      "source": "Cyberattaque.org",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlVPOFZublI3dGhxU3JrdG9vT1hrOFAweDdULWl0RC1WaV9CaURONGFEN0dJbm0zRTZWUUFidEFDLTQ0YTJkTXJYR25IcmszUmJ4YmdURUFaNnZIM181b2p4OHZJZEN5Y3R5NDZoV2lHdmJsZ3ZtcmdxOFpVbVA0UndJX0dCX2pMQmhpc0ZfSUxXbGNESG1wZElYeHBXSmVmS044bVJYZVlkajhMdnlvMXVQNmVScHd6Q3lpZk93?oc=5",
-      "published": "2026-12-18T08:29:45Z",
-      "category": "general"
-    },
-    {
-      "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
-      "published": "2026-12-18T08:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Bybit Card : fuite de données chez Thredd, gare à l’hameçonnage - CryptoTicker.io",
-      "description": "",
-      "source": "CryptoTicker.io",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MaXdVSFNJVFEtc0lzVl9sbkJVSnUzQUttRzd1ZWJFakZ1YnVrYTBKdGFpelI5UklCR1otVFZnRkpJbWlGMDkzQ3hJcjZEc2drbnhqN1lkaVN6NkdVVU9GWXNmSzkzbE5VNWxz?oc=5",
-      "published": "2026-12-17T22:17:51Z",
-      "category": "email"
-    },
-    {
-      "title": "Du phishing signé par Microsoft lui-même : ce que l'on sait sur SoftSeal - IT-Connect",
-      "description": "",
-      "source": "IT-Connect",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMHRFbGdaVklpMFRmMEpLZ0pRZVRiMFkyS3dIUEpILWZoTk5CM3lRY3VaTkY3UHNqQTdOT1l3R2Q5WUZqb2ZaUHlpblhRd0l2TXEwMnJ5NXZPa2VJRkxrOUtLNlZIVU9GMlZ4a1UxS3RGcnc?oc=5",
-      "published": "2026-12-17T15:08:21Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing Microsoft 365 : BigBear 2.0 a contourné le MFA de 258 entreprises - IT-Connect",
-      "description": "",
-      "source": "IT-Connect",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tMzhrbmNDbnpLRFBWMmZMa0ZCM2VnTWdEcTJJbVJLQWhneVEzc0Z4UFVoam82Tk1YbWI5eEJhaHVaMFkybU9XSldHM0RPSlUwa2U1NzhLajB3UTRvNml5NkhkTVJhMzFuZE5xZ0hva1lwdDQ?oc=5",
-      "published": "2026-12-17T15:08:21Z",
-      "category": "email"
-    },
-    {
-      "title": "Le kit d’hameçonnage Hostile Harbor lié à 286 identités Microsoft 365 - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNldwUmZPei00UXI2NlBjVmprb044U1EyNVRfQmh3RHRIa1M4WDlTNTNPTHcxUDZOOTkxXzlZZ3pOSlpxUEt5MjhRSXJaZFdYSFV3VDZtamZrOXdnM2RCb1F1ZS1qS1hYak1NSE1YTjVUa21BeGJhRDMyeUxoZUMtVUdOMExCY3ZJa1VZUmxpVDZzVm9aMEllZWxKSDcwUGNMU01LR1IzY1dmN2MzMXpxb3dB?oc=5",
-      "published": "2026-12-17T14:04:40Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing 2027 : l’attaquant ne se déguise plus, il emprunte vos clés - Solutions-Numeriques",
-      "description": "",
-      "source": "Solutions-Numeriques",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1hkVHpsckgtN2M2YktCd2l6QnVBaXBmQWE1dVlDN0JsLUthS2FwNElDUmt3X3ZiQjZ0ay1MYTVSLWZwRHo2LUU2ZENGTS1lMUU2RWJWZnp3MmNyUW1lNmVMVlNZcG1BcTJvQjh5NjJkWEtQVHlJYjVaTzVESTM4endaVEdiVGZjcVZMOVlxd24yMTZValpUUU1DQTVFNnFrTDloYQ?oc=5",
-      "published": "2026-12-17T08:32:08Z",
       "category": "email"
     }
   ]
