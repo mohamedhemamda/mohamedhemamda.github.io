@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-31T06:22:05.709262Z",
+  "generated_at": "2026-12-31T19:50:51.570387Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-31T06:22:05.709262Z",
+      "checked": "2026-12-31T19:50:51.570387Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-31T06:22:05.709262Z",
+      "checked": "2026-12-31T19:50:51.570387Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-31T06:22:05.709262Z",
+      "checked": "2026-12-31T19:50:51.570387Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Magic Pass confirme une cyberattaque et un risque de phishing - Linformatique.org",
+      "description": "",
+      "source": "Linformatique.org",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2lLd0FQNDV1MXphUFdsSm9OX3BiQWxveTVLTzBFRmpwRUs1cV9BVkZDYl84MkxrWUY3aEZzTzBuZ2xvVGhnc05aMERWb1lyZXl5UVpXZkFsanZhQ2hWd1RsanZ4MHoxMWdaOUZsZW9xZ0ptVzE2Mm1mRlJGVS1lVXAzck42Wkg0MVlCdHdGNA?oc=5",
+      "published": "2026-12-31T18:34:00Z",
+      "category": "email"
+    },
     {
       "title": "Une banque belge met ses clients en garde contre une nouvelle arnaque par e-mail - RTL Info",
       "description": "",
@@ -166,6 +174,14 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajYzX3Z2VnFJTjJ4Y1ZvRDMta1hmS2hHTnh1Q1FXRmVUQmRUV0M3UWI2TVFRU2JHLW9LSk1HVldKc2hraDR1dUdqMkFLZHNNVW41NngzcV9ReVQ5YkRrem93THJNUWZTbjV6SFdjNi1XSzkwR0hDZC00VEh5YzBoNzNUT3AySzBHcmU1Mzl3OWpZSTROWUNRYWdteFE?oc=5",
       "published": "2026-12-28T08:36:27Z",
       "category": "sms"
+    },
+    {
+      "title": "DentMaster : fuite de données de clients après un hameçonnage - Fuites Infos",
+      "description": "",
+      "source": "Fuites Infos",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ1MyaUhoMVZpcE91UW9KLW5BWUJCYVowZVM3dTEyZmJjUUROUVp2dWNfZXVBeEs0UmRRWGEyVkdQZmd5T01tSjF0cUc2N3NkN2hjUXdOYVo3dWg1NGd5Vkt3?oc=5",
+      "published": "2026-12-28T08:00:00Z",
+      "category": "email"
     },
     {
       "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
@@ -501,22 +517,6 @@
       "source": "Économie Matin",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYmYybXBQbEJLaHZXV3BMb1RtZWYxeFhMSWZNR0xfSm1UWmxhX09ucEQ4WENNcDlydjVEOXpaWWFjVHJxUWRrc2FwZTFCcjZGZnE2Nl9vaFZnRU1iU1VCYnBQbTJycl9fYlIzeg?oc=5",
       "published": "2026-12-19T07:30:00Z",
-      "category": "email"
-    },
-    {
-      "title": "StormBamboo Utilise les Inondations au Népal pour des Attaques de Hameçonnage Ciblé - SOC Prime",
-      "description": "",
-      "source": "SOC Prime",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWFGQVg2Zk5IMGJIakF1TUNjLXN6OFVGMHQ5Q1B1MUJIc2ZiOGIxenB0ejdqem1PY1N0SUg0OUFrZHhCN3l3YkNEVDFzT3oyZHVlaUFTRkc1b2pTU2M3ZzZodHl3cDlqeDJpZjNuUmFxOUR6NWRtUzZzRFRmcjFreGtFT0kxZ3dCNjFhU3hldVIyakUtWGtLR0hyUmNpUDZVaEU2VW1wVFc2X2tFckktNWtQd0w3V3NYZk4tTUZwY1h1MDd2bDl1ODctOHlSSWtDMW5OVQ?oc=5",
-      "published": "2026-12-18T13:21:22Z",
-      "category": "email"
-    },
-    {
-      "title": "Piratage chez Omega : les données clients de 2017 à 2021 exposées au phishing - Génération NT",
-      "description": "",
-      "source": "Génération NT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdIS2lpcTZkckg1OUllb05USGxvSmgzV2E4WkpUd3dDeG05QWd5WXhDS0lqRjg2c3JsbDlTZF94M2NHODBFeEJHa05iNzJ1X2RRdHZsQWVsdTVBYWNmbFNfM1FUR0FTMmJvSEpWWG43NjJEamlqVDdoYUh0dmZtT2VIMzl0SHRLWS1hcVFGVWtPZ3RqVTJtVnZobzF4a2fSAaQBQVVfeXFMUEJDNmFlZ29PazNRYjJEaGY5Q3JPUHlGc0N1Skh1WlgzVDByVVo2SmJEUjQ0N19oa3oyeS02SnN3NHhaLUIydVhjRTJtd19EUzZDeEh2YXBBemJIaEpySVVLdVdZdHBxVFp4LWZuSnRpSVJGN01Qa3NEV1BReGluWDBnRkg4dEVXLUFqYjZUdXFMNVc4VlRyTFJyZ0VzaVhSMlh0Y2Q?oc=5",
-      "published": "2026-12-18T10:55:01Z",
       "category": "email"
     }
   ]
