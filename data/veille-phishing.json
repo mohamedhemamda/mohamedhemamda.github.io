@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2026-12-31T19:50:51.570387Z",
+  "generated_at": "2027-01-01T06:55:08.303502Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2026-12-31T19:50:51.570387Z",
+      "checked": "2027-01-01T06:55:08.303502Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2026-12-31T19:50:51.570387Z",
+      "checked": "2027-01-01T06:55:08.303502Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2026-12-31T19:50:51.570387Z",
+      "checked": "2027-01-01T06:55:08.303502Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -48,6 +48,14 @@
       "category": "email"
     },
     {
+      "title": "Zoho confirme une violation de données après une attaque de phishing ayant compromis des comptes d'employés - CEO Economy",
+      "description": "",
+      "source": "CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc05faGZpcnVUQ3M5Tkd0YmFYR0dDdVZsSGZTV3FiVHBXdTBjdTY5d0JMMlctWm1QMU92Ym9VSzM0akZjV01fWHZSbGtFZ1BXVmRWQkE3TWRGejhoMF8taEdybl9reWduZWlIejRsTTBSek1uZmJWOEVsV3V2akdZYjB6RURkTHo2U0FWOEstNWtkS2VVeElRc1hqT1FJVTNvOVF5WkprTQ?oc=5",
+      "published": "2026-12-31T05:26:02Z",
+      "category": "email"
+    },
+    {
       "title": "Une banque belge met ses clients en garde contre une nouvelle arnaque par e-mail - RTL Info",
       "description": "",
       "source": "RTL Info",
@@ -69,6 +77,14 @@
       "source": "Linformatique.org",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUWstTktoUHA3SC1UVHh2SmlCX1lRcVVMOFN2TTRCSXdoNHhodnlaSnJ3YVkwckE3RzdVa2JDdjNQaWxvWmdNQ0E5SE4waUluem16Mk1sczB3cVhJNTlZVGlHd0c0Mmtmd1AtRXZZSUozQTUwMV9uTWppQlhzSlRaYkgwSlVTTlJpNjNzNm1TLUpYcnk2?oc=5",
       "published": "2026-12-30T15:58:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Attention phishing: on vous demande une avance pour une réservation au restaurant - Safeonweb",
+      "description": "",
+      "source": "Safeonweb",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVlrNnN2bFIzakh4bkpERkhmS0RKa3pJYWlTYkdIWHFtRUlOdnNEMVgwdEI5RU5neG53Zzc2UkZCWFBFQkhfbzhWMjZheTEwTy1aeTNtQmJpY2Zlc1ZIdmZVWWZLU3c1SXJ3Zlh5eDh1TDRRZEstZFFmdF9wbHFJUUNGX3hkSXNrZU1SUFdWQVZIX3BFazZWZTdZWnd1ZjVBR2ljdjNUbzI1OXBCRnBWWA?oc=5",
+      "published": "2026-12-30T11:16:10Z",
       "category": "email"
     },
     {
@@ -104,14 +120,6 @@
       "category": "email"
     },
     {
-      "title": "Attention phishing: on vous demande une avance pour une réservation au restaurant - Safeonweb",
-      "description": "",
-      "source": "Safeonweb",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVlrNnN2bFIzakh4bkpERkhmS0RKa3pJYWlTYkdIWHFtRUlOdnNEMVgwdEI5RU5neG53Zzc2UkZCWFBFQkhfbzhWMjZheTEwTy1aeTNtQmJpY2Zlc1ZIdmZVWWZLU3c1SXJ3Zlh5eDh1TDRRZEstZFFmdF9wbHFJUUNGX3hkSXNrZU1SUFdWQVZIX3BFazZWZTdZWnd1ZjVBR2ljdjNUbzI1OXBCRnBWWA?oc=5",
-      "published": "2026-12-29T20:02:08Z",
-      "category": "email"
-    },
-    {
       "title": "Phishing : les partis politiques payent leur dépendance à Telegram - Le Média",
       "description": "",
       "source": "Le Média",
@@ -126,6 +134,14 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelRCb1VTYXQycXhxOW02NGhVUjlXT2dVWXZvcjR5SlNzbnNGTHpFM2Nmc3pPSFdGbFlBdmpuTkJ6QWcydlE0QXlRQWNYNnZLQkNvbHo0NzhPeWhDQXBCU3QyNllWUV9KOEs2WVc4eXhBZGlJRm5fTmd6U2piWXpKRm5QOUFIT3AwMWc1QmhPY040enpPdzBtMHF6bXc5QTU2VjRxSnVGMmwtaTUxeWF2R004bkJuUm5nYk1KOFpaWDExR2VpYnc5cjVMdENQTXc?oc=5",
       "published": "2026-12-29T12:08:15Z",
       "category": "general"
+    },
+    {
+      "title": "Des hackers nord-coréens arment ChatGPT pour une attaque de phishing pilotée par l’IA - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1FCNlMyLWQ0Z0tmSEp2OTlEeDEyZHFENXlVMjFNTFZxX3dzQ0JFSFVpa0EzNnZST01ETGVfWW5Ua0hlNUJ2M2dfRWloUmNUbzgzSzh2MTktclRZb3BzN1Vlb3k2Uk5ra1hOakVXQmVOZzFiLVNDWnFsMVBGWnZrQ2VzZk00MnN4UE15VG1lVG1TQWNnUDFzcDE4ZVZfR2NBSW96YjFKcDZVR2RXNWI1bFZ2X3c4RVN1ZXF1alRiQlh5TnRhV3hN?oc=5",
+      "published": "2026-12-29T08:00:00Z",
+      "category": "email"
     },
     {
       "title": "Spear phishing sur Microsoft 365 et kit Kali365 : mesures de protection et notification CNIL en 72 heures - dpo partage",
@@ -180,6 +196,14 @@
       "description": "",
       "source": "Fuites Infos",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ1MyaUhoMVZpcE91UW9KLW5BWUJCYVowZVM3dTEyZmJjUUROUVp2dWNfZXVBeEs0UmRRWGEyVkdQZmd5T01tSjF0cUc2N3NkN2hjUXdOYVo3dWg1NGd5Vkt3?oc=5",
+      "published": "2026-12-28T08:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
       "published": "2026-12-28T08:00:00Z",
       "category": "email"
     },
@@ -285,14 +309,6 @@
       "source": "Tinynews",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDV3lkRmhLOHdVSGJrYmtRZTl1LU1JNFkxcTg0VUdaLWtRbHN2ZU9nSDEyWGhJVkFXdFBPdFZHbWhoNWJ4aFFFc2lxS1RfYUtIOUQ2SkZHSzBYY3dieFZyYTNFYmZ4X0NCLVhXX25FNll3REliUWJ0eA?oc=5",
       "published": "2026-12-25T10:43:12Z",
-      "category": "email"
-    },
-    {
-      "title": "Des hackers nord-coréens arment ChatGPT pour une attaque de phishing pilotée par l’IA - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1FCNlMyLWQ0Z0tmSEp2OTlEeDEyZHFENXlVMjFNTFZxX3dzQ0JFSFVpa0EzNnZST01ETGVfWW5Ua0hlNUJ2M2dfRWloUmNUbzgzSzh2MTktclRZb3BzN1Vlb3k2Uk5ra1hOakVXQmVOZzFiLVNDWnFsMVBGWnZrQ2VzZk00MnN4UE15VG1lVG1TQWNnUDFzcDE4ZVZfR2NBSW96YjFKcDZVR2RXNWI1bFZ2X3c4RVN1ZXF1alRiQlh5TnRhV3hN?oc=5",
-      "published": "2026-12-24T20:43:23Z",
       "category": "email"
     },
     {
@@ -501,22 +517,6 @@
       "source": "Les Smartgrids",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qWUM0TExqWTAyVDFkZkQyOXBEUGVTd05PX0U5ZnF0S0d1TDRPd3lFcDNfTzRMbXA5WTU3WUo4b0FDakRubUktY0tfNlN6ZWJ2cFY5ZzFRcXNzWS1ibktrdlNOWXVWTWl0QlRhQmVR?oc=5",
       "published": "2026-12-19T14:00:00Z",
-      "category": "email"
-    },
-    {
-      "title": "Face à la recrudescence des tentatives d’hameçonnage : précaution et vigilance doivent primer - Le Temps News",
-      "description": "",
-      "source": "Le Temps News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0RSNkJGUThVUjJZc284VkIzM01KalM4N2FlQThZSkVzMUROU1ZjVEJHdUNWc0hwcHM5WGs5MmxNWnI3RzRMdE9YbjJFX3gyQUhWLWh6bjVuQkQwWlFiS1dsMFlvLU1HN0ZfU0t5WkhlUDZsYjlNM1J1c2RtWjVlZXpoVGdVN0V3ZWFMTHNSeTBNTHVydWJaaFptSUMwTjBqN1lpTkNTUlZXYnFGQmh5NHNtSDJCNE1FT3JXUUN3Z1_SAcYBQVVfeXFMT2liVERBb3hJMWM2UlRGNVRPai1PZTl3V1hrc2hjVXZiSlRvTk1jUDhGdExBdUo0TUxwbWVzSFIwbFo1T0xKNnhXR05mbUthck10X2x0X1l3TzFoMnRKZXFualVUYW5DSjl1TUJHOXBGdnhjN18wT0Qxb2lSX0IycWpMeGQycVRNZlM2QW9oOVFQN2ZjYW5IcHhkR01FSlMtZ3NNY0ZyYUZjbW9PSWhQMWRlVFBsSm9XUmN0a2ExQ01PNU13ZU5R?oc=5",
-      "published": "2026-12-19T10:05:17Z",
-      "category": "email"
-    },
-    {
-      "title": "L’IA redéfinit les règles du phishing - Économie Matin",
-      "description": "L’IA redéfinit les règles du phishing Économie Matin",
-      "source": "Économie Matin",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYmYybXBQbEJLaHZXV3BMb1RtZWYxeFhMSWZNR0xfSm1UWmxhX09ucEQ4WENNcDlydjVEOXpaWWFjVHJxUWRrc2FwZTFCcjZGZnE2Nl9vaFZnRU1iU1VCYnBQbTJycl9fYlIzeg?oc=5",
-      "published": "2026-12-19T07:30:00Z",
       "category": "email"
     }
   ]
