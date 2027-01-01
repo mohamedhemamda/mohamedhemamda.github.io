@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2027-01-01T06:55:08.303502Z",
+  "generated_at": "2027-01-01T19:52:11.537509Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2027-01-01T06:55:08.303502Z",
+      "checked": "2027-01-01T19:52:11.537509Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2027-01-01T06:55:08.303502Z",
+      "checked": "2027-01-01T19:52:11.537509Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2027-01-01T06:55:08.303502Z",
+      "checked": "2027-01-01T19:52:11.537509Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -39,6 +39,14 @@
     }
   ],
   "items": [
+    {
+      "title": "La solution de facture électronique Clementine.fr serait victime d'une cyberattaque - Cyberattaque.org",
+      "description": "",
+      "source": "Cyberattaque.org",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDNmbGU1TXp4M3dMVUxBb1BNLWlGNF81Tkx3R3g1VTduNjFla0N2Y0M5Q1NlUWhiRW1KMGcyOE5QMVB1QkptY2JmTER3MUp2aG1wWnc4QmE2Y0MyejlRSnVHVlo0Wm5BRHVZOWJfeWs0cEo3SEtCdER1cC1zMEsyZ3Fpc2NReWhkSENjWThYc245c2p4ZndNVzZSRURLc0otd2dPYkV4OGZERnZseTlzTw?oc=5",
+      "published": "2027-01-01T15:00:32Z",
+      "category": "general"
+    },
     {
       "title": "Magic Pass confirme une cyberattaque et un risque de phishing - Linformatique.org",
       "description": "",
@@ -136,6 +144,14 @@
       "category": "general"
     },
     {
+      "title": "Une campagne d’hameçonnage visant HubSpot contourne les défenses des e-mails fiables - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHZBTWpaelNCbGdsM2d2NHFaN0RiNlI4eGc5NXA2NWg1XzIxTXFGLTVscjVqZG5vVGNjS2xQM0RkQ0RSRGVsMGlfak1pQS0tQWFyLXFtU0hISERJVGpnWncxa3Fka01oSUJQOUhDWUJEdFVFMXp4YTQ1d01McUFZSmVsUGszc1BxYlJYNDdoamtheVpNWHd4dDNLRW1yRWxxY1VnMXptcmVGZExkc21RN2xocnpYbEdIRUZIQUxDSkRyTVM5anc?oc=5",
+      "published": "2026-12-29T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Des hackers nord-coréens arment ChatGPT pour une attaque de phishing pilotée par l’IA - eSecurity Planet",
       "description": "",
       "source": "eSecurity Planet",
@@ -176,6 +192,14 @@
       "category": "email"
     },
     {
+      "title": "L'incroyable bêtise du site d’extrême gauche \"Les Jours\" qui, en voulant prévenir ses lecteurs d’un piratage de leurs données personnelles, dévoile les adresses mail de tous ses abonnés facilitant des tentatives d’hameço",
+      "description": "",
+      "source": "Jean-Marc Morandini",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPTzBQNmEtSHM0d0NZWkZNVzFyaDNaN1lRa1JILXlVRW10ajhnNmhSNnRYSlNVdk50V3FiM053ZmlfS2xDS3pnazVSbzJ6M01BcGdsSHZBVEVOSFdzT2ZkNzR4bExuNk5WMTY4bjlZYVRmd1VjclpCR1hVeUswUDBtckJxakhFR2loTkY3blpyNDhsX1plU0JIOW4wNWhiUVBOMHYtMVNzMlZESHBtOTRjRE9qRmRmMmRzUm1ZX0c4VHFuR0hUY3hKekRxY0dnbG1TOFFqc1hBamhhREJvTUVHWVpqOVRUY3Z6Wi0xdmpYdko2ci1PdjNRWk1CUEFfTnhSV0RQVjJHUlJJT0pyV1NrYXBWdDY4QXM0bkpHbzNUSmxJQWpwNDhncGdGbzN0OWJCLXp3bGg4dEE5OGM4TC05WWEzSkRqT2tYd1Y2UFBEQVp3SE80ZDlwSEtJN01tR2N3ZDJ5bUh0WnVZNVVwUEVkMGhWZWtUNkc0eldEbDFVMWpUb1ZtOEJEWEdiaw?oc=5",
+      "published": "2026-12-28T09:55:00Z",
+      "category": "email"
+    },
+    {
       "title": "Kit de Hameçonnage Demon Cookies AiTM Cible Microsoft 365 - SOC Prime",
       "description": "",
       "source": "SOC Prime",
@@ -192,14 +216,6 @@
       "category": "sms"
     },
     {
-      "title": "DentMaster : fuite de données de clients après un hameçonnage - Fuites Infos",
-      "description": "",
-      "source": "Fuites Infos",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ1MyaUhoMVZpcE91UW9KLW5BWUJCYVowZVM3dTEyZmJjUUROUVp2dWNfZXVBeEs0UmRRWGEyVkdQZmd5T01tSjF0cUc2N3NkN2hjUXdOYVo3dWg1NGd5Vkt3?oc=5",
-      "published": "2026-12-28T08:00:00Z",
-      "category": "email"
-    },
-    {
       "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
       "description": "",
       "source": "eSecurity Planet",
@@ -212,6 +228,14 @@
       "description": "",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYl9JMUduYmJ3anJPRTAzdlFsUGVCbFhXTllwcVRIV0txZnh6N1lXdERQTWpvaGdtWXpWaWRLUE93WlNVVzRZWERIUWlCRGxmb3hmOXFCa1NXOTNzaVEweS1FVlpFZWgzaEVac1M5M0RCM1A3UnZFbjhqcWpUamRQdEF1Sjg5eER5WG05V2pzYzA2VllYYmdBN0RlbUpuQ0R5UmJoVHR6dG02YmhOUmlfZkFuR05GcmJ3eEFYNHdGOHM?oc=5",
+      "published": "2026-12-28T08:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "DentMaster : fuite de données de clients après un hameçonnage - Fuites Infos",
+      "description": "",
+      "source": "Fuites Infos",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ1MyaUhoMVZpcE91UW9KLW5BWUJCYVowZVM3dTEyZmJjUUROUVp2dWNfZXVBeEs0UmRRWGEyVkdQZmd5T01tSjF0cUc2N3NkN2hjUXdOYVo3dWg1NGd5Vkt3?oc=5",
       "published": "2026-12-28T08:00:00Z",
       "category": "email"
     },
@@ -340,6 +364,14 @@
       "description": "",
       "source": "eSecurity Planet",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjVpYnJxN2lUdWtQbzBKTmdFNnlXTjZzM0VTTmVDMzVpLWR1X05NcS15akl3RE5WNTdJYmwxQVJEcFV2QkIybGVPRUJpQ1doN0E0RnZlaUNTcGVxWThLLVBRc1ZBVnZ2Qk5jdWhRcTg4Q0hYUjJBR3JqODMwVzhKQXZSaHhwZ3hiLUlMZVRzWlpXOGt2NlV4UVAwUW1fdTlZWnlEYjVJbmpkUWtPYW1Obng0Y3BiSTRjQTdfM1RZdE91eUZzSlVQLWhENWlSYmc5RmpEM1hB?oc=5",
+      "published": "2026-12-24T08:00:00Z",
+      "category": "email"
+    },
+    {
+      "title": "Les administrateurs WordPress ciblés par une arnaque par hameçonnage aux faux e-mails de renouvellement - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb2ZiVmpsdUIwWEZGT0pHc2llb2NaN015aEF3SmE1X0g3YWdBelhNTmtNWWh3TVIxQjhsRWxtTzd5S2xXalV5RXktMVg5VHdRM2ppTXJwa0w3YkFvTmNkMFBON2xjcldjMldTZENCNXlUTGhVR1pmS3lfRFZXdXpSdHg1RjliZE1zTXZ2TUV5LTRTNk1IRW1LQ3ZWS1QwUE5pRF85Rm1BM2Y0dXhzUEF2R0tOUlVuczJZWmN0ZnVrUnBTaDRuaGdDOFhpNzcyQjV0b1VVRmJQTjZwRzd6NmprTg?oc=5",
       "published": "2026-12-24T08:00:00Z",
       "category": "email"
     },
@@ -485,38 +517,6 @@
       "source": "L'Informaticien",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUFc2N1ZiRWlIem9ZRjhaY21udjBMcDkyRk1TVU9rVjJZalQ3TWdoMmxsZ3JJR0loMV9aU2NycUNzdXFJdEk4N3BaZE9NdWN1TjVDUm8zN2FEbWpoa3dmc3RqTlJkS1FmX1hEM2tvZVZHVUloSXdhd01OeE1vT2ZXS083VWswc2FrR3J3VFExeEF3T1VjZVhEQmI0aUdtM3BhR3puOFc2a04waXJjdEd4NDc3ckMzZnhs?oc=5",
       "published": "2026-12-21T15:54:01Z",
-      "category": "email"
-    },
-    {
-      "title": "Phishing: quand les escrocs vous volent bien plus que votre argent - L'Echo",
-      "description": "",
-      "source": "L'Echo",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVE5IenlqNm0teU9sVTJzaGpleUVkYURpS1VkZ1hJSjZFeks3R1VMOW1ZVTVYN3NrWlhaMzVNT1cweG14YkZGNnQ3Vms1Qm4tWnl4M2V0c1FOeHFTdGZZNUpWODRZSDNtei1KMmVjTmVpU1NoNndfaHVpaFh2dU5xSWJGaWx2VnpiSGlkQS1jYVo5WEZHNEdDeTVmRXpRTkR6ZER3eGtEQ194WTZXR1RYcFFVU0EtWnVKOHNIa0hUQ09ZSzlCemhaVDF5TQ?oc=5",
-      "published": "2026-12-21T02:48:35Z",
-      "category": "email"
-    },
-    {
-      "title": "Cyberattaque chez Leclerc : quelles sont les données personnelles et sensibles qui vous ont été volées ? - Actu.fr",
-      "description": "",
-      "source": "Actu.fr",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmNlMVNtamV5NFZ2X1pvcUVqWjJBR05wUFJSM1hBM2UzQmZBWFJTMXpGdTk2OFRyc2JXeWdYZWozaWNvMG5MMkVUQmVQcUI1RlZQS2wwcERYNjBGSU00UUpYb1BWU1cxSkRaRGlPN1Nqb09OYzBjTmVEQndyVklySmxsaUdVOXUxT0QzWVNHVmZaSFZGYmZZVDl1enRFb0FPN2lLdkVtbGxSaUVkVFR6NkdKRXdZc0lLeENMQU1BSW1sWDYyamNoWEZLMTRDVEpjNEt6cg?oc=5",
-      "published": "2026-12-20T07:11:17Z",
-      "category": "general"
-    },
-    {
-      "title": "Cyberattaque contre Retro Gamer : données clients exposées, alerte au phishing et changement des mots de passe - KarloBag.eu",
-      "description": "",
-      "source": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTjZjem95TzlnVkFKanowaVFPNzg5R191RTlYVUE3SzNtT2k3VE9qMW94OFZsNXBPRTFQRUV1S0tWNkR2TTlYNWxTUnpTbEVwdHU4djVUandEemQ4UVBwU2ZGd1pWVTdqbHBKa3lSV1N3dUd5MFZ4S3NjZ2s5LUhSWkNObkxtZFpNd0xyVlVjYmlody1MbUhLTDdxWG91clNOVmx4TGVwTzUwSW1NOHVYMkRnUHdiZHAxMlhhVjRVNA?oc=5",
-      "published": "2026-12-20T04:33:28Z",
-      "category": "email"
-    },
-    {
-      "title": "Barracuda anticipe 10 tactiques de phishing auxquelles se préparer en 2027 - Les Smartgrids",
-      "description": "",
-      "source": "Les Smartgrids",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qWUM0TExqWTAyVDFkZkQyOXBEUGVTd05PX0U5ZnF0S0d1TDRPd3lFcDNfTzRMbXA5WTU3WUo4b0FDakRubUktY0tfNlN6ZWJ2cFY5ZzFRcXNzWS1ibktrdlNOWXVWTWl0QlRhQmVR?oc=5",
-      "published": "2026-12-19T14:00:00Z",
       "category": "email"
     }
   ]
