@@ -1,25 +1,25 @@
 {
   "topic": "Hameçonnage : e-mail, SMS, appel, QR code",
-  "generated_at": "2027-01-01T19:52:11.537509Z",
+  "generated_at": "2027-01-02T06:15:48.772424Z",
   "sources": [
     {
       "name": "Google Actualités (hameçonnage)",
       "url": "https://news.google.com/rss/search?q=hame%C3%A7onnage+OR+phishing+OR+smishing+OR+vishing+OR+quishing&hl=fr&gl=FR&ceid=FR:fr",
-      "checked": "2027-01-01T19:52:11.537509Z",
+      "checked": "2027-01-02T06:15:48.772424Z",
       "status": "OK",
       "selected": "60 article(s) retenu(s)"
     },
     {
       "name": "CERT-FR – actualités",
       "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
-      "checked": "2027-01-01T19:52:11.537509Z",
+      "checked": "2027-01-02T06:15:48.772424Z",
       "status": "OK",
       "selected": "0 article(s) retenu(s)"
     },
     {
       "name": "Cybermalveillance.gouv.fr",
       "url": "https://www.cybermalveillance.gouv.fr/feed/",
-      "checked": "2027-01-01T19:52:11.537509Z",
+      "checked": "2027-01-02T06:15:48.772424Z",
       "status": "Indisponible",
       "selected": "Collecte impossible : HTTP Error 404: Not Found"
     },
@@ -144,6 +144,14 @@
       "category": "general"
     },
     {
+      "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
+      "description": "",
+      "source": "eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
+      "published": "2026-12-29T08:00:00Z",
+      "category": "email"
+    },
+    {
       "title": "Une campagne d’hameçonnage visant HubSpot contourne les défenses des e-mails fiables - eSecurity Planet",
       "description": "",
       "source": "eSecurity Planet",
@@ -214,14 +222,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajYzX3Z2VnFJTjJ4Y1ZvRDMta1hmS2hHTnh1Q1FXRmVUQmRUV0M3UWI2TVFRU2JHLW9LSk1HVldKc2hraDR1dUdqMkFLZHNNVW41NngzcV9ReVQ5YkRrem93THJNUWZTbjV6SFdjNi1XSzkwR0hDZC00VEh5YzBoNzNUT3AySzBHcmU1Mzl3OWpZSTROWUNRYWdteFE?oc=5",
       "published": "2026-12-28T08:36:27Z",
       "category": "sms"
-    },
-    {
-      "title": "Amazon SES détourné pour envoyer 50 000 e-mails de phishing - eSecurity Planet",
-      "description": "",
-      "source": "eSecurity Planet",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamszRklzZE4weV9MaTRmY0JTRVJyWXJyVnpreHRjM29IbWd6UkgxcEVkV1gyRnJ3LU9ad25ua3JCTVNDNnVXam9YQk1NVFdKdlFyWFlSWm52U2pDamdXX3pyLUlNRndTS0pMSDJDRS1VYTlJR0JVRS1Kek55dER5UFZCMmdrSDg2TE5CN0c3cVNVVUFReHNaLVNtT21WY3MzZXFkTXZuMA?oc=5",
-      "published": "2026-12-28T08:00:00Z",
-      "category": "email"
     },
     {
       "title": "L’hameçonnage aux clés d’accès de Microsoft 365 entraîne une compromission du cloud - eSecurity Planet",
